@@ -1,0 +1,41 @@
+{
+  "dataset_id": 87,
+  "issuer_query": "Tesla",
+  "cik": "0001318605",
+  "ticker": "TSLA",
+  "docs": [
+    {
+      "doc_id": "sec_TSLA_10-Q_2026-04-23_0",
+      "cik": "0001318605",
+      "issuer": "Tesla",
+      "form": "10-Q",
+      "filing_date": "2026-04-23",
+      "report_date": "2026-03-31",
+      "accession_number": "0001628280-26-026673",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026026673/tsla-20260331.htm",
+      "fetched_at": "2026-11-27T23:08:08.082749+00:00",
+      "raw_sha256": "6c92fd84e83ad85d9fb81f53634bf8e5c419b9da9ecc6458066d53c99bb120d9",
+      "text_sha256": "a86b7d4bf35d29235c10019d8561110b569acb4d24dbfb457d7c553ab0fb34a7",
+      "text_chars": 126081,
+      "local_text_path": "corpora\\task_087\\text\\sec_TSLA_10-Q_2026-04-23_0.txt"
+    },
+    {
+      "doc_id": "sec_TSLA_10-Q_2026-07-23_1",
+      "cik": "0001318605",
+      "issuer": "Tesla",
+      "form": "10-Q",
+      "filing_date": "2026-07-23",
+      "report_date": "2026-06-30",
+      "accession_number": "0001628280-26-049270",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm",
+      "fetched_at": "2026-11-27T23:08:08.666256+00:00",
+      "raw_sha256": "a3a420d1cc6b62c096d19a9b0386dea7d113a72e29bd9ba51a4306c58bcd9853",
+      "text_sha256": "b166ff4c4be0bd165085e08beb9ec928425e9a790a10624a69c36dc6e1496687",
+      "text_chars": 129227,
+      "local_text_path": "corpora\\task_087\\text\\sec_TSLA_10-Q_2026-07-23_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 132,
+  "chunks_sha256": "28ca1a015f7db2d298402dff5443fcaf400911bc5af8dcceefaf921d82487fdb"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 35,
+  "issuer_query": "MoonLake",
+  "cik": "0001821586",
+  "ticker": "MLTX",
+  "docs": [
+    {
+      "doc_id": "sec_MLTX_10-K_2026-02-25_0",
+      "cik": "0001821586",
+      "issuer": "MoonLake",
+      "form": "10-K",
+      "filing_date": "2026-02-25",
+      "report_date": "2025-12-31",
+      "accession_number": "0001821586-26-000002",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158626000002/mnlk-20251231.htm",
+      "fetched_at": "2026-11-27T23:07:55.400240+00:00",
+      "raw_sha256": "56a28802f44c6b1a4cfcf92bb2e0871823371923bf9631c8a0c4ffc32a5886f8",
+      "text_sha256": "05c6aa3cb705af104f6b5c81845e9702f3b409d3fbdd0e17e92f31cfce0c24fd",
+      "text_chars": 559636,
+      "local_text_path": "corpora\\task_035\\text\\sec_MLTX_10-K_2026-02-25_0.txt"
+    },
+    {
+      "doc_id": "sec_MLTX_10-Q_2026-05-11_1",
+      "cik": "0001821586",
+      "issuer": "MoonLake",
+      "form": "10-Q",
+      "filing_date": "2026-05-11",
+      "report_date": "2026-03-31",
+      "accession_number": "0001821586-26-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158626000007/mnlk-20260331.htm",
+      "fetched_at": "2026-11-27T23:07:55.800390+00:00",
+      "raw_sha256": "e0bedcda90f91fa5018176820c14017156d6d36892a5839a3ec97474cfa9d952",
+      "text_sha256": "6525b69236bef4cab491e6ce1001df835dc6697fe1301e852f9fe5c04721339a",
+      "text_chars": 153213,
+      "local_text_path": "corpora\\task_035\\text\\sec_MLTX_10-Q_2026-05-11_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 369,
+  "chunks_sha256": "fd34ae8751caef8c835ad8b78b8b7157320e63dbb849a63bd6ec5948d210d855"
+}

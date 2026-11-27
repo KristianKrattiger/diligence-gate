@@ -1,0 +1,41 @@
+{
+  "dataset_id": 20,
+  "issuer_query": "Amgen",
+  "cik": "0000318154",
+  "ticker": "AMGN",
+  "docs": [
+    {
+      "doc_id": "sec_AMGN_10-K_2023-02-09_0",
+      "cik": "0000318154",
+      "issuer": "Amgen",
+      "form": "10-K",
+      "filing_date": "2023-02-09",
+      "report_date": "2022-12-31",
+      "accession_number": "0000318154-23-000017",
+      "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000017/amgn-20221231.htm",
+      "fetched_at": "2026-11-27T23:07:31.903246+00:00",
+      "raw_sha256": "dd0b6714220a8d44456d77d2787469307f14c86f848abff731bd5169e76bf1a9",
+      "text_sha256": "4ab57f46f10ebddae3e652a3494327f51d73b0c264d82a88fa78bf91a7785cf6",
+      "text_chars": 596005,
+      "local_text_path": "corpora\\task_020\\text\\sec_AMGN_10-K_2023-02-09_0.txt"
+    },
+    {
+      "doc_id": "sec_AMGN_10-K_2021-02-09_1",
+      "cik": "0000318154",
+      "issuer": "Amgen",
+      "form": "10-K",
+      "filing_date": "2021-02-09",
+      "report_date": "2020-12-31",
+      "accession_number": "0000318154-21-000010",
+      "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815421000010/amgn-20201231.htm",
+      "fetched_at": "2026-11-27T23:07:34.035478+00:00",
+      "raw_sha256": "3eb01678b86c7a3afd141816df7f302d8bd81954f0a4bb1b48768037ecfd7013",
+      "text_sha256": "78b4eddc82e5c844225a1408948a526533b6461ab5f6d9b5d501312e7d401fe8",
+      "text_chars": 600600,
+      "local_text_path": "corpora\\task_020\\text\\sec_AMGN_10-K_2021-02-09_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 620,
+  "chunks_sha256": "346031923b9aed86448558920d54a1acecd3545cc4e7d6e8741445da968cfc08"
+}

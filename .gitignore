@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.env
+.env.local
+# Keep raw corpus texts out of git by default (manifests + sha256 stay committed)
+data/corpora/*/raw/
+data/corpora/*/text/
+data/runs/*.log

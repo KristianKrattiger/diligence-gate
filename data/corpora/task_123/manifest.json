@@ -1,0 +1,41 @@
+{
+  "dataset_id": 123,
+  "issuer_query": "Dave Inc.",
+  "cik": "0001841408",
+  "ticker": "DAVE",
+  "docs": [
+    {
+      "doc_id": "sec_DAVE_10-Q_2025-05-08_0",
+      "cik": "0001841408",
+      "issuer": "Dave Inc.",
+      "form": "10-Q",
+      "filing_date": "2025-05-08",
+      "report_date": "2025-03-31",
+      "accession_number": "0000950170-25-067073",
+      "url": "https://www.sec.gov/Archives/edgar/data/1841408/000095017025067073/dave-20250331.htm",
+      "fetched_at": "2026-11-27T23:08:22.257257+00:00",
+      "raw_sha256": "f6aba822d6beed985a30583047a93028bc2a475c4243bd45a9578c9e83cdbff0",
+      "text_sha256": "60c52f1f7c3091f2e6740963eb7f019305c3c0ce1261bd84633c4937b78b0564",
+      "text_chars": 181557,
+      "local_text_path": "corpora\\task_123\\text\\sec_DAVE_10-Q_2025-05-08_0.txt"
+    },
+    {
+      "doc_id": "sec_DAVE_10-Q_2025-08-06_1",
+      "cik": "0001841408",
+      "issuer": "Dave Inc.",
+      "form": "10-Q",
+      "filing_date": "2025-08-06",
+      "report_date": "2025-06-30",
+      "accession_number": "0000950170-25-103967",
+      "url": "https://www.sec.gov/Archives/edgar/data/1841408/000095017025103967/dave-20250630.htm",
+      "fetched_at": "2026-11-27T23:08:23.005394+00:00",
+      "raw_sha256": "b76ea5beede686337415a04dc702156bcc9636a545132440245cf62323a4b725",
+      "text_sha256": "b43a8f5413154a796b0b7dfe7a93a18d154dcd56752b43c4e066c9bd37a1a853",
+      "text_chars": 224203,
+      "local_text_path": "corpora\\task_123\\text\\sec_DAVE_10-Q_2025-08-06_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 214,
+  "chunks_sha256": "f1d85e9c6cd8ec03da60ec9059eb05c7ccf0cde0177ed3b5fc465d5645389bf5"
+}

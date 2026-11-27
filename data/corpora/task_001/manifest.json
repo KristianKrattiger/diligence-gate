@@ -1,0 +1,41 @@
+{
+  "dataset_id": 1,
+  "issuer_query": "Capital One",
+  "cik": "0000927628",
+  "ticker": "COF",
+  "docs": [
+    {
+      "doc_id": "sec_COF_10-Q_2021-05-07_0",
+      "cik": "0000927628",
+      "issuer": "Capital One",
+      "form": "10-Q",
+      "filing_date": "2021-05-07",
+      "report_date": "2021-03-31",
+      "accession_number": "0000927628-21-000175",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762821000175/cof-20210331.htm",
+      "fetched_at": "2026-11-27T23:07:26.087933+00:00",
+      "raw_sha256": "798a2fe45d8a9de973900ec372d67dee8374ee2adfacf3e347fa7a7bff7b1bb6",
+      "text_sha256": "6f72e3dd0899a15e00f2e978a3d7a733b70715730328be0044fe648cfc5bbaaa",
+      "text_chars": 350643,
+      "local_text_path": "corpora\\task_001\\text\\sec_COF_10-Q_2021-05-07_0.txt"
+    },
+    {
+      "doc_id": "sec_COF_10-Q_2020-05-01_1",
+      "cik": "0000927628",
+      "issuer": "Capital One",
+      "form": "10-Q",
+      "filing_date": "2020-05-01",
+      "report_date": "2020-03-31",
+      "accession_number": "0000927628-20-000173",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762820000173/cof-03312020x10q.htm",
+      "fetched_at": "2026-11-27T23:07:29.457207+00:00",
+      "raw_sha256": "91b6f1da5ea1980150d7e6ebc0f3ff984c86562db384421fddf5cec03bcd8fe3",
+      "text_sha256": "ae5331293242fa75be42c533b11e4e73600e1a4321729b47dc92a5214abb271c",
+      "text_chars": 426286,
+      "local_text_path": "corpora\\task_001\\text\\sec_COF_10-Q_2020-05-01_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 402,
+  "chunks_sha256": "607ed04f2cd7d938986123ec61da18766a388310751e813edb14ee97b27152e7"
+}

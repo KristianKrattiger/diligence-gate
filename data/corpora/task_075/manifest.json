@@ -1,0 +1,41 @@
+{
+  "dataset_id": 75,
+  "issuer_query": "Erie Indemnity",
+  "cik": "0000922621",
+  "ticker": "ERIE",
+  "docs": [
+    {
+      "doc_id": "sec_ERIE_10-Q_2023-10-26_0",
+      "cik": "0000922621",
+      "issuer": "Erie Indemnity",
+      "form": "10-Q",
+      "filing_date": "2023-10-26",
+      "report_date": "2023-09-30",
+      "accession_number": "0000922621-23-000022",
+      "url": "https://www.sec.gov/Archives/edgar/data/922621/000092262123000022/erie-20230930.htm",
+      "fetched_at": "2026-11-27T23:08:06.212344+00:00",
+      "raw_sha256": "0d30549b15e2bfc0a2619620881211be0a5d8f939459166f75b618bb3f8ae4ae",
+      "text_sha256": "ea5b3c757b67cb02d3c0ff3630a210719062ed0a026e58c15d10524dcd037a36",
+      "text_chars": 119290,
+      "local_text_path": "corpora\\task_075\\text\\sec_ERIE_10-Q_2023-10-26_0.txt"
+    },
+    {
+      "doc_id": "sec_ERIE_10-Q_2023-04-27_1",
+      "cik": "0000922621",
+      "issuer": "Erie Indemnity",
+      "form": "10-Q",
+      "filing_date": "2023-04-27",
+      "report_date": "2023-03-31",
+      "accession_number": "0000922621-23-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/922621/000092262123000011/erie-20230331.htm",
+      "fetched_at": "2026-11-27T23:08:06.836895+00:00",
+      "raw_sha256": "5d702a576721f1eadb5e01aa40ce58df1aee3bedd789b897d69e0b62b8cfdc5c",
+      "text_sha256": "ab70f1dfe2e8934d8824e3bd23357a9d8e590e75ffe5a9f06c03b3f62b9b2e62",
+      "text_chars": 106538,
+      "local_text_path": "corpora\\task_075\\text\\sec_ERIE_10-Q_2023-04-27_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 118,
+  "chunks_sha256": "13e2c566d1e0b2137e1b44fb49d0b5660e9557f6228482fa0797e7ef102eebe2"
+}

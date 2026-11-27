@@ -1,0 +1,41 @@
+{
+  "dataset_id": 53,
+  "issuer_query": "Par Pacific",
+  "cik": "0000821483",
+  "ticker": "PARR",
+  "docs": [
+    {
+      "doc_id": "sec_PARR_10-K_2025-02-28_0",
+      "cik": "0000821483",
+      "issuer": "Par Pacific",
+      "form": "10-K",
+      "filing_date": "2025-02-28",
+      "report_date": "2024-12-31",
+      "accession_number": "0000821483-25-000010",
+      "url": "https://www.sec.gov/Archives/edgar/data/821483/000082148325000010/parr-20241231.htm",
+      "fetched_at": "2026-11-27T23:08:00.715205+00:00",
+      "raw_sha256": "9ec437fbda5a251069be4929cee4461fe9897b41607807be85f368d09555b687",
+      "text_sha256": "9108e3c572d23a9680ce555cfe576ef27e8fa5d62dc97c30c8127f0b89ec4e54",
+      "text_chars": 490967,
+      "local_text_path": "corpora\\task_053\\text\\sec_PARR_10-K_2025-02-28_0.txt"
+    },
+    {
+      "doc_id": "sec_PARR_10-K_2023-02-27_1",
+      "cik": "0000821483",
+      "issuer": "Par Pacific",
+      "form": "10-K",
+      "filing_date": "2023-02-27",
+      "report_date": "2022-12-31",
+      "accession_number": "0000821483-23-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/821483/000082148323000008/parr-20221231.htm",
+      "fetched_at": "2026-11-27T23:08:01.881574+00:00",
+      "raw_sha256": "b07287a7b595aadfc5c0e45ca2476c35b6a802ab21849613692f26bf732e15cd",
+      "text_sha256": "82158155543bfa11875835a885d4303b8c1f26093543ede78736a300f1cbe0bf",
+      "text_chars": 511540,
+      "local_text_path": "corpora\\task_053\\text\\sec_PARR_10-K_2023-02-27_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 522,
+  "chunks_sha256": "23a5980ef2a04f26057054f41714f74d5769a6ebfa939626e3bc4e8704494706"
+}

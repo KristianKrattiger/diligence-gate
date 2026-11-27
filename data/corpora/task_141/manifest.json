@@ -1,0 +1,41 @@
+{
+  "dataset_id": 141,
+  "issuer_query": "PG&E Corporation",
+  "cik": "0001004980",
+  "ticker": "PCG",
+  "docs": [
+    {
+      "doc_id": "sec_PCG_10-Q_2026-07-23_0",
+      "cik": "0001004980",
+      "issuer": "PG&E Corporation",
+      "form": "10-Q",
+      "filing_date": "2026-07-23",
+      "report_date": "2026-06-30",
+      "accession_number": "0001004980-26-000048",
+      "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498026000048/pcg-20260630.htm",
+      "fetched_at": "2026-11-27T23:08:27.521872+00:00",
+      "raw_sha256": "0b9210dd30f5a80d5b9cd7e65e5b0ab649564fc44084c9a9ac924e4d5da9defc",
+      "text_sha256": "4df04dc07f39708e0c21629e37cd9eb606f2fe202f8995a3a203b132444bf68d",
+      "text_chars": 253992,
+      "local_text_path": "corpora\\task_141\\text\\sec_PCG_10-Q_2026-07-23_0.txt"
+    },
+    {
+      "doc_id": "sec_PCG_10-Q_2025-07-31_1",
+      "cik": "0001004980",
+      "issuer": "PG&E Corporation",
+      "form": "10-Q",
+      "filing_date": "2025-07-31",
+      "report_date": "2025-06-30",
+      "accession_number": "0001004980-25-000132",
+      "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498025000132/pcg-20250630.htm",
+      "fetched_at": "2026-11-27T23:08:28.223108+00:00",
+      "raw_sha256": "ef72c157a2a33914e1436307270120b0f75e6c50c0b55e34485debd94b392a3f",
+      "text_sha256": "a070d8b2a5119f94a041ced496f71efe233a7c26d458e9a76ad2d6689c594af0",
+      "text_chars": 283926,
+      "local_text_path": "corpora\\task_141\\text\\sec_PCG_10-Q_2025-07-31_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 278,
+  "chunks_sha256": "e45c003485e8a7d78edb7297f3857979e7dda5b4537a0a9fd1df88e2b738cdcc"
+}

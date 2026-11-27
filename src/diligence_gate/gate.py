@@ -1,0 +1,457 @@
+"""Hybrid deterministic grounding gate:
+1. Assay-style verbatim byte-offset quote anchor check.
+2. SEAR v2 verbatim name & number check (strict + arithmetic-aware).
+3. Latch-style safe deterministic arithmetic evaluator for derived financial metrics.
+4. Optional frozen DeBERTa-v3 NLI entailment/contradiction verifier.
+"""
+
+from __future__ import annotations
+
+import ast
+import logging
+import operator
+import re
+from collections import Counter
+from typing import Protocol
+
+from .schema import (
+    AnchorResult,
+    ClaimVerdict,
+    DenialCode,
+    Derivation,
+    GateReport,
+    ModelProposalResponse,
+    PinnedChunk,
+)
+
+NUMBER_RE = re.compile(r"\d(?:[\d,.]*\d)?")
+NAME_RE = re.compile(r"\b[A-Z][A-Za-z0-9&'\u2019.\-]*(?:\s+[A-Z][A-Za-z0-9&'\u2019.\-]*)*\b")
+POSSESSIVE_RE = re.compile(r"['\u2019]s\b")
+SENT_SPLIT_RE = re.compile(r"(?<=[.!?])\s+")
+
+OPENERS = {
+    "a", "an", "the", "this", "that", "these", "those", "in", "on", "at", "by", "for",
+    "from", "with", "over", "under", "during", "between", "while", "however", "overall",
+    "although", "despite", "given", "based", "additionally", "furthermore", "moreover",
+    "notably", "specifically", "importantly", "consequently", "therefore", "thus", "yet",
+    "total", "average", "net", "gross", "adjusted", "operating", "interest", "cash",
+    "capital", "credit", "deposit", "deposits", "debt", "revenue", "margin", "margins",
+    "share", "shares", "fiscal", "quarter", "year", "management", "company", "both",
+    "first", "second", "third", "fourth", "higher", "lower", "strong", "weak", "modest",
+    "sharp", "key", "primary", "structural", "material", "estimated", "reported",
+}
+
+# Common financial/domain acronyms & calendar terms that are structural vocabulary, not named entities.
+FIN_VOCAB = {
+    "gaap", "non-gaap", "sec", "edgar", "10-k", "10-q", "8-k", "20-f", "ebitda", "ebit",
+    "nii", "nim", "cet1", "roa", "roe", "roce", "fcf", "ocf", "capex", "bps", "yoy",
+    "qoq", "fy", "q1", "q2", "q3", "q4", "usd", "us", "u.s.", "rou", "vie", "rsu", "rsus",
+    "eps", "pe", "ev", "ltm", "ntm", "cagr", "irr", "npv", "wacc", "dso", "dio", "dpo",
+    "january", "february", "march", "april", "may", "june", "july", "august", "september",
+    "october", "november", "december", "jan", "feb", "mar", "apr", "jun", "jul", "aug",
+    "sep", "sept", "oct", "nov", "dec", "level", "rule", "board", "cfo", "ceo", "coo", "cro",
+    "million", "billion", "thousand", "percent",
+}
+
+
+class NLIScorer(Protocol):
+    def scores(self, premise: str, hypothesis: str) -> dict[str, float]:
+        ...
+
+
+class DebertaNLIScorer:
+    """Lazy wrapper around frozen cross-encoder/nli-deberta-v3-base (CPU)."""
+
+    def __init__(self, model_name: str = "cross-encoder/nli-deberta-v3-base", device: str = "cpu"):
+        from transformers import pipeline
+
+        logging.getLogger("transformers.tokenization_utils_base").setLevel(logging.ERROR)
+        self._pipe = pipeline("text-classification", model=model_name, top_k=None, device=device)
+
+    def scores(self, premise: str, hypothesis: str) -> dict[str, float]:
+        out = self._pipe({"text": premise, "text_pair": hypothesis})
+        return {s["label"].lower(): float(s["score"]) for s in out}
+
+
+def anchor_quote(chunk_id: str, quote: str, chunks_by_id: dict[str, PinnedChunk]) -> AnchorResult:
+    """Re-derive quote verbatim from pinned chunk text (Assay byte-offset discipline)."""
+    chunk = chunks_by_id.get(chunk_id)
+    if chunk is None:
+        return AnchorResult(chunk_id=chunk_id, quote=quote, status="CHUNK_UNKNOWN")
+
+    q = quote.strip()
+    if not q:
+        return AnchorResult(chunk_id=chunk_id, quote=quote, status="NOT_FOUND")
+
+    pos = chunk.text.find(q)
+    if pos != -1:
+        b_rel_start = len(chunk.text[:pos].encode("utf-8"))
+        b_rel_end = b_rel_start + len(q.encode("utf-8"))
+        return AnchorResult(
+            chunk_id=chunk_id,
+            quote=quote,
+            status="EXACT",
+            char_start=chunk.char_start + pos,
+            char_end=chunk.char_start + pos + len(q),
+            byte_start=chunk.byte_start + b_rel_start,
+            byte_end=chunk.byte_start + b_rel_end,
+        )
+
+    # Secondary check: exact match after collapsing whitespace only (logged separately, never silently EXACT)
+    norm_q = re.sub(r"\s+", " ", q)
+    norm_chunk = re.sub(r"\s+", " ", chunk.text)
+    if norm_q in norm_chunk:
+        return AnchorResult(chunk_id=chunk_id, quote=quote, status="WHITESPACE_ONLY")
+
+    return AnchorResult(chunk_id=chunk_id, quote=quote, status="NOT_FOUND")
+
+
+def corpus_names(texts: list[str]) -> set[str]:
+    """Words capitalized mid-sentence across the pinned corpus (SEAR v2 convention)."""
+    names: set[str] = set()
+    for text in texts:
+        for sent in SENT_SPLIT_RE.split(text):
+            start = re.search(r"\w", sent)
+            for m in NAME_RE.finditer(sent):
+                if start and m.start() == start.start():
+                    continue
+                for w in POSSESSIVE_RE.sub("", m.group()).split():
+                    names.add(w.lower())
+    return names
+
+
+def _normalize_number_variants(num_str: str) -> set[str]:
+    """Return exact string + comma-stripped/trailing-zero variants for numeric matching."""
+    raw = num_str.strip()
+    clean = raw.replace(",", "")
+    variants = {raw, clean}
+    try:
+        val = float(clean)
+        if val.is_integer():
+            variants.add(str(int(val)))
+        else:
+            variants.add(f"{val:g}")
+    except ValueError:
+        pass
+    return variants
+
+
+def ungrounded_terms(
+    claim_text: str,
+    evidence_text: str,
+    known_names: set[str] = frozenset(),
+    exempt_numbers: set[float] | None = None,
+) -> list[str]:
+    """Names and numbers in `claim_text` absent from `evidence_text` (SEAR v2 verify.py port)."""
+    pool_lower = POSSESSIVE_RE.sub("", evidence_text).lower()
+    pool_numbers: set[str] = set()
+    for m in NUMBER_RE.findall(evidence_text):
+        pool_numbers.update(_normalize_number_variants(m))
+
+    def seen_word(term: str) -> bool:
+        return re.search(r"(?<!\w)" + re.escape(term.lower()) + r"(?!\w)", pool_lower) is not None
+
+    def number_is_exempt(num_str: str) -> bool:
+        if not exempt_numbers:
+            return False
+        try:
+            v = float(num_str.replace(",", ""))
+        except ValueError:
+            return False
+        for ex in exempt_numbers:
+            tol = max(0.015 * max(abs(ex), 1.0), 0.05)
+            if abs(v - ex) <= tol or abs(v - abs(ex)) <= tol:
+                return True
+            # Handle percentage <-> basis points (e.g. 0.82% vs 82 bps or 0.0082 vs 82)
+            if abs(v - ex * 100.0) <= tol or abs(v - ex * 10000.0) <= tol:
+                return True
+        return False
+
+    missing: list[str] = []
+    for sent in SENT_SPLIT_RE.split(claim_text):
+        start = re.search(r"\w", sent)
+        for m in NAME_RE.finditer(sent):
+            for i, part in enumerate(POSSESSIVE_RE.split(m.group())):
+                words = [w for w in part.split() if w]
+                if not words:
+                    continue
+                if start and m.start() == start.start() and i == 0:
+                    if len(words) == 1 and (
+                        words[0].lower() in OPENERS or (known_names and words[0].lower() not in known_names)
+                    ):
+                        continue
+                    while words and words[0].lower() in OPENERS:
+                        words = words[1:]
+                term = " ".join(words).strip(".,;:")
+                if not term or len(term) <= 1:
+                    continue
+                if term.lower() in FIN_VOCAB or term.lower() in OPENERS:
+                    continue
+                # Skip pure quarter/year labels like Q1, FY2022 if components appear or are standard
+                if re.fullmatch(r"(?:FY|Q[1-4])\d{2,4}", term, re.IGNORECASE):
+                    continue
+                if not seen_word(term):
+                    missing.append(term)
+
+        for n in NUMBER_RE.findall(sent):
+            variants = _normalize_number_variants(n)
+            if not (variants & pool_numbers) and not number_is_exempt(n):
+                missing.append(n)
+
+    return list(dict.fromkeys(missing))
+
+
+_SAFE_BINOPS = {
+    ast.Add: operator.add,
+    ast.Sub: operator.sub,
+    ast.Mult: operator.mul,
+    ast.Div: operator.truediv,
+    ast.Pow: operator.pow,
+}
+_SAFE_UNARY = {ast.UAdd: operator.pos, ast.USub: operator.neg}
+_SAFE_FUNCS = {"abs": abs, "round": round, "min": min, "max": max}
+
+
+def safe_eval_formula(formula: str, operands: dict[str, float]) -> float:
+    """Safely evaluate a pure arithmetic AST expression over named float operands."""
+    tree = ast.parse(formula, mode="eval")
+
+    def _eval(node: ast.AST) -> float:
+        if isinstance(node, ast.Expression):
+            return _eval(node.body)
+        if isinstance(node, ast.Constant) and isinstance(node.value, (int, float)):
+            return float(node.value)
+        if isinstance(node, ast.Name):
+            if node.id not in operands:
+                raise ValueError(f"Unknown operand '{node.id}'")
+            return float(operands[node.id])
+        if isinstance(node, ast.UnaryOp) and type(node.op) in _SAFE_UNARY:
+            return float(_SAFE_UNARY[type(node.op)](_eval(node.operand)))
+        if isinstance(node, ast.BinOp) and type(node.op) in _SAFE_BINOPS:
+            left = _eval(node.left)
+            right = _eval(node.right)
+            if isinstance(node.op, ast.Div) and right == 0:
+                raise ValueError("Division by zero")
+            return float(_SAFE_BINOPS[type(node.op)](left, right))
+        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id in _SAFE_FUNCS:
+            fn = _SAFE_FUNCS[node.func.id]
+            args = [_eval(a) for a in node.args]
+            return float(fn(*args))
+        raise ValueError(f"Disallowed expression node: {type(node).__name__}")
+
+    return _eval(tree)
+
+
+def verify_derivation(derivation: Derivation, evidence_text: str) -> tuple[bool, float | None, str]:
+    """Deterministically check that derivation operands exist in evidence and formula matches claimed_result."""
+    pool_numbers: set[float] = set()
+    for m in NUMBER_RE.findall(evidence_text):
+        try:
+            pool_numbers.add(float(m.replace(",", "")))
+        except ValueError:
+            pass
+
+    missing_ops: list[str] = []
+    for name, val in derivation.operands.items():
+        # Match raw value, absolute value, or unit-scaled (millions <-> billions: 1000x)
+        candidates = {abs(val), abs(val) * 1000.0, abs(val) / 1000.0, abs(val) * 100.0}
+        matched = any(
+            any(abs(p - c) <= max(0.01 * max(c, 1.0), 0.05) for c in candidates)
+            for p in pool_numbers
+        )
+        if not matched:
+            missing_ops.append(f"{name}={val}")
+
+    try:
+        computed = safe_eval_formula(derivation.formula, derivation.operands)
+    except (SyntaxError, ValueError, TypeError, ZeroDivisionError, OverflowError) as exc:
+        return False, None, f"formula_error: {exc}"
+
+    claimed = derivation.claimed_result
+    tol = max(0.02 * max(abs(computed), 1.0), 0.05)
+    # Allow exact match OR sign-flip/bps-scaled equivalence when unit says bps/percent
+    value_matches = (
+        abs(computed - claimed) <= tol
+        or abs(abs(computed) - abs(claimed)) <= tol
+        or (derivation.unit and "bp" in derivation.unit.lower() and abs(abs(computed) * 100.0 - abs(claimed)) <= tol)
+        or (derivation.unit and "%" in derivation.unit.lower() and abs(abs(computed) * 100.0 - abs(claimed)) <= tol)
+    )
+
+    if missing_ops:
+        return False, computed, f"ungrounded_operands: {', '.join(missing_ops)}"
+    if not value_matches:
+        return False, computed, f"computed={computed:.6g} != claimed={claimed:.6g}"
+    return True, computed, "ok"
+
+
+def _nli_windows(text: str) -> list[str]:
+    sents = [s.strip() for s in SENT_SPLIT_RE.split(text) if s.strip()]
+    windows = [text]
+    for k in (1, 2, 3):
+        for i in range(max(0, len(sents) - k + 1)):
+            windows.append(" ".join(sents[i : i + k]))
+    return list(dict.fromkeys(windows))[:16]
+
+
+def score_nli_support(
+    scorer: NLIScorer,
+    claim_text: str,
+    evidence_texts: list[str],
+) -> tuple[float, float]:
+    """Return (max_entailment, max_contradiction) over cited evidence windows."""
+    premises: list[str] = []
+    for ev in evidence_texts:
+        premises.extend(_nli_windows(ev))
+    if len(evidence_texts) > 1:
+        premises.append(" ".join(evidence_texts))
+    best_ent = 0.0
+    max_con = 0.0
+    for p in premises:
+        sc = scorer.scores(p, claim_text)
+        ent = next((v for k, v in sc.items() if k.startswith("entail")), 0.0)
+        con = next((v for k, v in sc.items() if k.startswith("contradict")), 0.0)
+        best_ent = max(best_ent, ent)
+        max_con = max(max_con, con)
+    return best_ent, max_con
+
+
+def verify_response(
+    dataset_id: int,
+    model_arm: str,
+    response: ModelProposalResponse,
+    chunks: list[PinnedChunk],
+    nli_scorer: NLIScorer | None = None,
+    nli_tau: float = 0.5,
+    phi_abstain: float = 0.5,
+) -> GateReport:
+    """Run the full deterministic verification gate on a structured model proposal."""
+    chunks_by_id = {c.chunk_id: c for c in chunks}
+    known_names = corpus_names([c.text for c in chunks])
+    verdicts: list[ClaimVerdict] = []
+    denial_counts: Counter[str] = Counter()
+
+    for claim in response.claims:
+        codes: list[DenialCode] = []
+        anchors: list[AnchorResult] = []
+
+        if not claim.citations:
+            codes.append(DenialCode.UNCITED)
+            anchors = []
+            cited_chunks: list[PinnedChunk] = []
+        else:
+            cited_chunks = []
+            for cite in claim.citations:
+                ar = anchor_quote(cite.chunk_id, cite.quote, chunks_by_id)
+                anchors.append(ar)
+                if ar.status == "CHUNK_UNKNOWN":
+                    codes.append(DenialCode.CHUNK_UNKNOWN)
+                elif ar.status == "NOT_FOUND":
+                    codes.append(DenialCode.ANCHOR_NOT_FOUND)
+                elif ar.status == "WHITESPACE_ONLY":
+                    codes.append(DenialCode.ANCHOR_WHITESPACE_ONLY)
+                if cite.chunk_id in chunks_by_id:
+                    cited_chunks.append(chunks_by_id[cite.chunk_id])
+
+        anchor_exact_ok = bool(anchors) and all(a.status == "EXACT" for a in anchors)
+        anchor_ws_ok = bool(anchors) and all(a.status in {"EXACT", "WHITESPACE_ONLY"} for a in anchors)
+
+        evidence_text = "\n".join(c.text for c in cited_chunks)
+        strict_missing = ungrounded_terms(claim.text, evidence_text, known_names=known_names) if cited_chunks else ["<no_evidence>"]
+
+        deriv_ok: bool | None = None
+        deriv_computed: float | None = None
+        deriv_detail: str | None = None
+        exempt_nums: set[float] = set()
+        if claim.kind == "derived" and claim.derivation is not None and cited_chunks:
+            deriv_ok, deriv_computed, deriv_detail = verify_derivation(claim.derivation, evidence_text)
+            if deriv_ok and deriv_computed is not None:
+                exempt_nums.add(claim.derivation.claimed_result)
+                exempt_nums.add(deriv_computed)
+            else:
+                codes.append(DenialCode.ARITHMETIC_MISMATCH)
+
+        arith_missing = (
+            ungrounded_terms(claim.text, evidence_text, known_names=known_names, exempt_numbers=exempt_nums)
+            if cited_chunks
+            else ["<no_evidence>"]
+        )
+        if arith_missing:
+            codes.append(DenialCode.UNGROUNDED_TERM)
+
+        nli_ent: float | None = None
+        nli_con: float | None = None
+        nli_ok: bool | None = None
+        if nli_scorer is not None and cited_chunks:
+            # Score against exact anchored quotes when available, else full cited chunks
+            ev_texts = [a.quote for a in anchors if a.status in {"EXACT", "WHITESPACE_ONLY"}] or [c.text for c in cited_chunks]
+            nli_ent, nli_con = score_nli_support(nli_scorer, claim.text, ev_texts)
+            nli_ok = nli_ent >= nli_tau
+            if not nli_ok:
+                codes.append(DenialCode.NLI_NOT_ENTAILED)
+
+        nli_pass = True if nli_ok is None else nli_ok
+        strict_admitted = anchor_exact_ok and (len(strict_missing) == 0) and nli_pass
+        arith_admitted = (
+            anchor_exact_ok
+            and (len(arith_missing) == 0)
+            and (deriv_ok is not False)
+            and nli_pass
+        )
+
+        unique_codes = list(dict.fromkeys(codes))
+        if arith_admitted and not unique_codes:
+            unique_codes = [DenialCode.ADMITTED]
+        for code in unique_codes:
+            denial_counts[code.value] += 1
+
+        verdicts.append(
+            ClaimVerdict(
+                claim_id=claim.claim_id,
+                kind=claim.kind,
+                text=claim.text,
+                anchors=anchors,
+                anchor_exact_ok=anchor_exact_ok,
+                anchor_ws_ok=anchor_ws_ok,
+                strict_new_terms=strict_missing,
+                arith_aware_new_terms=arith_missing,
+                derivation_ok=deriv_ok,
+                derivation_computed=deriv_computed,
+                derivation_detail=deriv_detail,
+                nli_entailment=nli_ent,
+                nli_contradiction=nli_con,
+                nli_ok=nli_ok,
+                strict_admitted=strict_admitted,
+                arith_aware_admitted=arith_admitted,
+                denial_codes=unique_codes,
+            )
+        )
+
+    total = len(verdicts)
+    strict_cnt = sum(1 for v in verdicts if v.strict_admitted)
+    arith_cnt = sum(1 for v in verdicts if v.arith_aware_admitted)
+    strict_rate = strict_cnt / total if total else 0.0
+    arith_rate = arith_cnt / total if total else 0.0
+    abstained = (total == 0) or (arith_rate < phi_abstain)
+
+    if abstained:
+        gated_answer = (
+            "ABSTAIN: Pinned SEC filings did not support enough verified claims "
+            f"({arith_cnt}/{total} admitted, threshold {phi_abstain:.2f})."
+        )
+    else:
+        admitted_lines = [v.text for v in verdicts if v.arith_aware_admitted]
+        gated_answer = " ".join(admitted_lines)
+
+    return GateReport(
+        dataset_id=dataset_id,
+        model_arm=model_arm,
+        total_claims=total,
+        strict_admitted_count=strict_cnt,
+        arith_aware_admitted_count=arith_cnt,
+        strict_survival_rate=round(strict_rate, 4),
+        arith_aware_survival_rate=round(arith_rate, 4),
+        abstained=abstained,
+        denial_code_counts=dict(denial_counts),
+        verdicts=verdicts,
+        gated_answer=gated_answer,
+    )

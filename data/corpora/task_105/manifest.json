@@ -1,0 +1,41 @@
+{
+  "dataset_id": 105,
+  "issuer_query": "Prestige Consumer Healthcare",
+  "cik": "0001295947",
+  "ticker": "PBH",
+  "docs": [
+    {
+      "doc_id": "sec_PBH_10-K_2023-05-05_0",
+      "cik": "0001295947",
+      "issuer": "Prestige Consumer Healthcare",
+      "form": "10-K",
+      "filing_date": "2023-05-05",
+      "report_date": "2023-03-31",
+      "accession_number": "0001295947-23-000017",
+      "url": "https://www.sec.gov/Archives/edgar/data/1295947/000129594723000017/pbh-20230331.htm",
+      "fetched_at": "2026-11-27T23:08:16.011306+00:00",
+      "raw_sha256": "1b9354c6d0cdb8a33af1eb49ef11d833e36364ebf06a85b7d955744e165ca0ec",
+      "text_sha256": "8d0ef080b4ffc6bdbd9323e14baa3793d7f4e37f69257fdf6edf8d487c7988ba",
+      "text_chars": 335806,
+      "local_text_path": "corpora\\task_105\\text\\sec_PBH_10-K_2023-05-05_0.txt"
+    },
+    {
+      "doc_id": "sec_PBH_10-K_2021-05-07_1",
+      "cik": "0001295947",
+      "issuer": "Prestige Consumer Healthcare",
+      "form": "10-K",
+      "filing_date": "2021-05-07",
+      "report_date": "2021-03-31",
+      "accession_number": "0001295947-21-000021",
+      "url": "https://www.sec.gov/Archives/edgar/data/1295947/000129594721000021/pbh-20210331.htm",
+      "fetched_at": "2026-11-27T23:08:17.232723+00:00",
+      "raw_sha256": "4b5f9759a11f237c922bc0028e22a0f11af920d0cd3b897f7bc1b33d011e9c04",
+      "text_sha256": "6394dd8b1dec00c9c7c1ca584f5da23b1cafd095e4c35a35693bac83ce942801",
+      "text_chars": 343037,
+      "local_text_path": "corpora\\task_105\\text\\sec_PBH_10-K_2021-05-07_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 357,
+  "chunks_sha256": "a88ffa850715477df1937d12b81e4ef4e791ad6fb233d4968cc5103c7ef49093"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 49,
+  "issuer_query": "Valaris",
+  "cik": "0000314808",
+  "ticker": "VAL",
+  "docs": [
+    {
+      "doc_id": "sec_VAL_10-Q_2024-10-31_0",
+      "cik": "0000314808",
+      "issuer": "Valaris",
+      "form": "10-Q",
+      "filing_date": "2024-10-31",
+      "report_date": "2024-09-30",
+      "accession_number": "0000314808-24-000167",
+      "url": "https://www.sec.gov/Archives/edgar/data/314808/000031480824000167/val-20240930.htm",
+      "fetched_at": "2026-11-27T23:07:57.373345+00:00",
+      "raw_sha256": "2ceaa767117cc604672c31f905370467194ae5d0c63fbdca938b8e6409e4ce22",
+      "text_sha256": "20b2c640e2aa61694ca3b1f085924f71819d20d8993918e59bb9c0222e8a4af6",
+      "text_chars": 149224,
+      "local_text_path": "corpora\\task_049\\text\\sec_VAL_10-Q_2024-10-31_0.txt"
+    },
+    {
+      "doc_id": "sec_VAL_10-Q_2023-11-07_1",
+      "cik": "0000314808",
+      "issuer": "Valaris",
+      "form": "10-Q",
+      "filing_date": "2023-11-07",
+      "report_date": "2023-09-30",
+      "accession_number": "0000314808-23-000130",
+      "url": "https://www.sec.gov/Archives/edgar/data/314808/000031480823000130/val-20230930.htm",
+      "fetched_at": "2026-11-27T23:07:58.334835+00:00",
+      "raw_sha256": "d0fca8227c7e0141afbf39390c3f6943bad922abe2538695684a09d057ae7f9e",
+      "text_sha256": "f15320500e2a692ba3b729508fcdc0a886a2e87843dff66e0285a311b98ee457",
+      "text_chars": 150133,
+      "local_text_path": "corpora\\task_049\\text\\sec_VAL_10-Q_2023-11-07_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 156,
+  "chunks_sha256": "cb95efd813b3e2c8d9bade1339c48027c222619cf07a2800b799268f07b0f864"
+}

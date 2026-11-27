@@ -1,0 +1,54 @@
+{
+  "source_dataset": "paperinstruments/diligence-bench",
+  "raw_file": "data/raw/diligence_bench.jsonl",
+  "raw_sha256": "86ed239ffb611f4ae0dbe885ddfd572121bf28b1c3a73c72adca9adc64bb8f2f",
+  "raw_rows": 150,
+  "dataset_summary": {
+    "total_rows": 150,
+    "total_criteria": 5428,
+    "mean_criteria_per_task": 36.19,
+    "min_criteria": 23,
+    "max_criteria": 50,
+    "total_negative_criteria": 672,
+    "rows_with_negative_criteria": 150,
+    "top_sections": [
+      [
+        "factual-accuracy",
+        150
+      ],
+      [
+        "analytical-reasoning",
+        150
+      ],
+      [
+        "risk-awareness",
+        150
+      ]
+    ]
+  },
+  "dev_seed": 20261127,
+  "dev_file": "data/splits/dev.jsonl",
+  "dev_sha256": "c98ea5ceac5cf9ef61d3582d1be6ba0d85a48cfb5be12f23291c3592237a3a90",
+  "dev_count": 15,
+  "dev_dataset_ids": [
+    1,
+    20,
+    25,
+    35,
+    49,
+    53,
+    63,
+    75,
+    87,
+    94,
+    105,
+    112,
+    123,
+    138,
+    141
+  ],
+  "pool_remaining_file": "data/splits/pool_remaining.jsonl",
+  "pool_remaining_sha256": "596f2401b39b24079c097234e34cc3ad7ffb2c8df6c115064621d5775b08f921",
+  "pool_remaining_count": 135,
+  "note": "dev.jsonl is SPENT for Stage 1 engineering/calibration and MUST be excluded from Stage 3 confirmatory runs. Test split will be drawn from pool_remaining.jsonl using the Stage 2 PREREG.md registration commit SHA."
+}

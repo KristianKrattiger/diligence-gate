@@ -1,0 +1,41 @@
+{
+  "dataset_id": 63,
+  "issuer_query": "AAR CORP.",
+  "cik": "0000001750",
+  "ticker": "AIR",
+  "docs": [
+    {
+      "doc_id": "sec_AIR_10-Q_2024-03-21_0",
+      "cik": "0000001750",
+      "issuer": "AAR CORP.",
+      "form": "10-Q",
+      "filing_date": "2024-03-21",
+      "report_date": "2024-02-29",
+      "accession_number": "0001104659-24-037408",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465924037408/air-20240229x10q.htm",
+      "fetched_at": "2026-11-27T23:08:03.403337+00:00",
+      "raw_sha256": "f605b89369152cd1c10b2f58db3fd6f4fcbdd385bf94c71347e17ed283859b31",
+      "text_sha256": "dbc7c5277b3443534c6749403b427d2f213afca722ae2349296ac588653787eb",
+      "text_chars": 133975,
+      "local_text_path": "corpora\\task_063\\text\\sec_AIR_10-Q_2024-03-21_0.txt"
+    },
+    {
+      "doc_id": "sec_AIR_10-Q_2024-09-24_1",
+      "cik": "0000001750",
+      "issuer": "AAR CORP.",
+      "form": "10-Q",
+      "filing_date": "2024-09-24",
+      "report_date": "2024-08-31",
+      "accession_number": "0001410578-24-001617",
+      "url": "https://www.sec.gov/Archives/edgar/data/1750/000141057824001617/air-20240831x10q.htm",
+      "fetched_at": "2026-11-27T23:08:03.854004+00:00",
+      "raw_sha256": "e86b91532f53aeb379c2b79aba84e5533f45579e59cf55d90d405a0d6cdac71e",
+      "text_sha256": "77a22901107d79bf509f791cf24e5c50bdb08b6a76fe84a0d12bc86044515e84",
+      "text_chars": 115021,
+      "local_text_path": "corpora\\task_063\\text\\sec_AIR_10-Q_2024-09-24_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 132,
+  "chunks_sha256": "4af72693b421a42547a15c32a67ec0663bd8eff2ead515955cb9d37fc1a3871c"
+}

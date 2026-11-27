@@ -1,0 +1,41 @@
+{
+  "dataset_id": 138,
+  "issuer_query": "Rubicon Project",
+  "cik": "0001595974",
+  "ticker": "MGNI",
+  "docs": [
+    {
+      "doc_id": "sec_MGNI_10-Q_2020-05-06_0",
+      "cik": "0001595974",
+      "issuer": "Rubicon Project",
+      "form": "10-Q",
+      "filing_date": "2020-05-06",
+      "report_date": "2020-03-31",
+      "accession_number": "0001595974-20-000058",
+      "url": "https://www.sec.gov/Archives/edgar/data/1595974/000159597420000058/rubiq12020.htm",
+      "fetched_at": "2026-11-27T23:08:24.180352+00:00",
+      "raw_sha256": "854d8fbff1a945c6e1ec4f0ff939e265f4b1c0b40330cf47000cf832dddd7b71",
+      "text_sha256": "6c9bba4dce644a4c6d5ee61292bd66d9c6c8b7133b1aedc1264f8a72459cd85d",
+      "text_chars": 150888,
+      "local_text_path": "corpora\\task_138\\text\\sec_MGNI_10-Q_2020-05-06_0.txt"
+    },
+    {
+      "doc_id": "sec_MGNI_10-Q_2020-08-10_1",
+      "cik": "0001595974",
+      "issuer": "Rubicon Project",
+      "form": "10-Q",
+      "filing_date": "2020-08-10",
+      "report_date": "2020-06-30",
+      "accession_number": "0001595974-20-000130",
+      "url": "https://www.sec.gov/Archives/edgar/data/1595974/000159597420000130/rubi-20200630.htm",
+      "fetched_at": "2026-11-27T23:08:25.593044+00:00",
+      "raw_sha256": "6cbb5cf278ce117118f82eac5d3feffb24d5629b0f782564655098a5cac65109",
+      "text_sha256": "aa08030a63a082d6e80d18e99fb86eef9adb54d9845c3b97cb14d16a268db99b",
+      "text_chars": 192205,
+      "local_text_path": "corpora\\task_138\\text\\sec_MGNI_10-Q_2020-08-10_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 178,
+  "chunks_sha256": "8dc51ee43bd4b064fa79086c8414739e14bb40a0859b5369168614022a8d154b"
+}
