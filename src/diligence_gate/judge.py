@@ -116,7 +116,7 @@ class GeminiRubricJudge:
         api_key: str | None = None,
         temperature: float = 0.0,
     ):
-        self.model_id = model_id or os.getenv("GEMINI_JUDGE_MODEL", "gemini-2.5-pro")
+        self.model_id = model_id or os.getenv("GEMINI_JUDGE_MODEL", "gemini-3.8-flash")
         self.api_key = api_key or os.getenv("GEMINI_API_KEY", "") or os.getenv("GOOGLE_API_KEY", "")
         self.temperature = temperature
         self.cache_dir = cache_dir / f"judge_{self.model_id.replace('/', '_')}"

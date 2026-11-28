@@ -39,19 +39,29 @@ OPENERS = {
     "share", "shares", "fiscal", "quarter", "year", "management", "company", "both",
     "first", "second", "third", "fourth", "higher", "lower", "strong", "weak", "modest",
     "sharp", "key", "primary", "structural", "material", "estimated", "reported",
+    "period-end", "year-end", "quarter-end", "year-over-year", "quarter-over-quarter",
+    "long-term", "short-term", "non-cash", "off-balance-sheet", "weighted-average",
+    "interest-bearing", "non-interest-bearing", "pre-tax", "after-tax", "derived",
+    "free", "financing", "investing", "consolidated", "annual", "quarterly",
 }
 
 # Common financial/domain acronyms & calendar terms that are structural vocabulary, not named entities.
 FIN_VOCAB = {
     "gaap", "non-gaap", "sec", "edgar", "10-k", "10-q", "8-k", "20-f", "ebitda", "ebit",
-    "nii", "nim", "cet1", "roa", "roe", "roce", "fcf", "ocf", "capex", "bps", "yoy",
-    "qoq", "fy", "q1", "q2", "q3", "q4", "usd", "us", "u.s.", "rou", "vie", "rsu", "rsus",
-    "eps", "pe", "ev", "ltm", "ntm", "cagr", "irr", "npv", "wacc", "dso", "dio", "dpo",
+    "nii", "nim", "eve", "cet1", "roa", "roe", "roce", "fcf", "ocf", "capex", "bps", "yoy",
+    "qoq", "ytd", "fy", "q1", "q2", "q3", "q4", "h1", "h2", "usd", "us", "u.s.", "u.s",
+    "rou", "vie", "rsu", "rsus", "p&l", "opex", "cogs", "gm", "asp", "arr", "mrr", "ltv",
+    "eps", "pe", "ev", "ltm", "ntm", "cagr", "irr", "npv", "wacc", "dso", "dio", "dpo", "sga",
+    "rd", "r&d", "sg&a", "lcr", "nsfr", "aoci", "cecl", "acl", "npl", "nco", "tce", "tbv",
+    "fda", "bla", "nda", "ema", "phase", "svb", "reit", "spac",
     "january", "february", "march", "april", "may", "june", "july", "august", "september",
     "october", "november", "december", "jan", "feb", "mar", "apr", "jun", "jul", "aug",
     "sep", "sept", "oct", "nov", "dec", "level", "rule", "board", "cfo", "ceo", "coo", "cro",
     "million", "billion", "thousand", "percent",
 }
+
+# Period shorthand tokens (e.g., 9M, 3M, 6M, Q1-Q4, H1-H2, FY2024, YE2019) whose digits denote periods, not financial metrics.
+PERIOD_SHORTHAND_RE = re.compile(r"\b(?:3M|6M|9M|12M|Q[1-4]|H[1-2]|FY\d{2,4}|YE\d{2,4})\b", re.IGNORECASE)
 
 
 class NLIScorer(Protocol):
@@ -141,15 +151,24 @@ def ungrounded_terms(
     evidence_text: str,
     known_names: set[str] = frozenset(),
     exempt_numbers: set[float] | None = None,
+    exempt_terms: set[str] = frozenset(),
 ) -> list[str]:
     """Names and numbers in `claim_text` absent from `evidence_text` (SEAR v2 verify.py port)."""
     pool_lower = POSSESSIVE_RE.sub("", evidence_text).lower()
+    exempt_lower = {t.lower().strip(".,;:") for t in exempt_terms if t}
     pool_numbers: set[str] = set()
     for m in NUMBER_RE.findall(evidence_text):
         pool_numbers.update(_normalize_number_variants(m))
 
     def seen_word(term: str) -> bool:
-        return re.search(r"(?<!\w)" + re.escape(term.lower()) + r"(?!\w)", pool_lower) is not None
+        tl = term.lower()
+        if tl in exempt_lower:
+            return True
+        # Also exempt multi-word names whose parts are all issuer aliases / financial vocab
+        parts = [p.strip(".,;:") for p in tl.split() if p.strip(".,;:")]
+        if parts and all(p in exempt_lower or p in FIN_VOCAB or p in OPENERS for p in parts):
+            return True
+        return re.search(r"(?<!\w)" + re.escape(tl) + r"(?!\w)", pool_lower) is not None
 
     def number_is_exempt(num_str: str) -> bool:
         if not exempt_numbers:
@@ -159,16 +178,18 @@ def ungrounded_terms(
         except ValueError:
             return False
         for ex in exempt_numbers:
-            tol = max(0.015 * max(abs(ex), 1.0), 0.05)
-            if abs(v - ex) <= tol or abs(v - abs(ex)) <= tol:
-                return True
-            # Handle percentage <-> basis points (e.g. 0.82% vs 82 bps or 0.0082 vs 82)
-            if abs(v - ex * 100.0) <= tol or abs(v - ex * 10000.0) <= tol:
-                return True
+            # Allow exact, sign-flipped, percent/bps (100x / 10000x), and million<->billion (1000x) scaling
+            for scale in (1.0, 100.0, 10000.0, 0.001, 1000.0):
+                target = abs(ex) * scale
+                tol = max(0.02 * max(target, 1.0), 0.1)
+                if abs(abs(v) - target) <= tol:
+                    return True
         return False
 
     missing: list[str] = []
-    for sent in SENT_SPLIT_RE.split(claim_text):
+    # Strip leading "Derived:" / "Extracted:" label if model prefixed claim text
+    cleaned_claim = re.sub(r"^\s*(?:Derived|Extracted)\s*:\s*", "", claim_text, flags=re.IGNORECASE)
+    for sent in SENT_SPLIT_RE.split(cleaned_claim):
         start = re.search(r"\w", sent)
         for m in NAME_RE.finditer(sent):
             for i, part in enumerate(POSSESSIVE_RE.split(m.group())):
@@ -187,13 +208,14 @@ def ungrounded_terms(
                     continue
                 if term.lower() in FIN_VOCAB or term.lower() in OPENERS:
                     continue
-                # Skip pure quarter/year labels like Q1, FY2022 if components appear or are standard
-                if re.fullmatch(r"(?:FY|Q[1-4])\d{2,4}", term, re.IGNORECASE):
+                if re.fullmatch(r"(?:FY|YE|Q[1-4]|H[1-2])\d{0,4}", term, re.IGNORECASE):
                     continue
                 if not seen_word(term):
                     missing.append(term)
 
-        for n in NUMBER_RE.findall(sent):
+        # Strip period shorthand (9M, 3M, 6M, H2, Q1, FY2024, YE2019) before extracting numeric metrics
+        sent_for_nums = PERIOD_SHORTHAND_RE.sub(" ", sent)
+        for n in NUMBER_RE.findall(sent_for_nums):
             variants = _normalize_number_variants(n)
             if not (variants & pool_numbers) and not number_is_exempt(n):
                 missing.append(n)
@@ -268,13 +290,16 @@ def verify_derivation(derivation: Derivation, evidence_text: str) -> tuple[bool,
         return False, None, f"formula_error: {exc}"
 
     claimed = derivation.claimed_result
+    unit_low = (derivation.unit or "").lower()
+    is_pct_or_bp = any(tok in unit_low for tok in ("%", "pct", "percent", "bp", "basis"))
     tol = max(0.02 * max(abs(computed), 1.0), 0.05)
-    # Allow exact match OR sign-flip/bps-scaled equivalence when unit says bps/percent
+    tol_100 = max(0.02 * max(abs(computed) * 100.0, 1.0), 0.1)
+    # Allow exact, sign-flipped, or 100x percent/bps scaling (e.g. computed 0.1337 vs claimed 13.37%)
     value_matches = (
         abs(computed - claimed) <= tol
         or abs(abs(computed) - abs(claimed)) <= tol
-        or (derivation.unit and "bp" in derivation.unit.lower() and abs(abs(computed) * 100.0 - abs(claimed)) <= tol)
-        or (derivation.unit and "%" in derivation.unit.lower() and abs(abs(computed) * 100.0 - abs(claimed)) <= tol)
+        or (is_pct_or_bp and abs(abs(computed) * 100.0 - abs(claimed)) <= tol_100)
+        or (abs(computed) <= 2.0 and abs(abs(computed) * 100.0 - abs(claimed)) <= tol_100)
     )
 
     if missing_ops:
@@ -323,10 +348,20 @@ def verify_response(
     nli_scorer: NLIScorer | None = None,
     nli_tau: float = 0.5,
     phi_abstain: float = 0.5,
+    issuer_aliases: set[str] | None = None,
 ) -> GateReport:
     """Run the full deterministic verification gate on a structured model proposal."""
     chunks_by_id = {c.chunk_id: c for c in chunks}
     known_names = corpus_names([c.text for c in chunks])
+    exempt_terms: set[str] = set()
+    for alias in issuer_aliases or ():
+        clean_alias = alias.strip()
+        if clean_alias:
+            exempt_terms.add(clean_alias)
+            for tok in re.split(r"[\s/]+", clean_alias):
+                tok_clean = tok.strip(".,;:()")
+                if len(tok_clean) > 1:
+                    exempt_terms.add(tok_clean)
     verdicts: list[ClaimVerdict] = []
     denial_counts: Counter[str] = Counter()
 
@@ -356,22 +391,56 @@ def verify_response(
         anchor_ws_ok = bool(anchors) and all(a.status in {"EXACT", "WHITESPACE_ONLY"} for a in anchors)
 
         evidence_text = "\n".join(c.text for c in cited_chunks)
-        strict_missing = ungrounded_terms(claim.text, evidence_text, known_names=known_names) if cited_chunks else ["<no_evidence>"]
+        strict_missing = (
+            ungrounded_terms(claim.text, evidence_text, known_names=known_names, exempt_terms=exempt_terms)
+            if cited_chunks
+            else ["<no_evidence>"]
+        )
 
         deriv_ok: bool | None = None
         deriv_computed: float | None = None
         deriv_detail: str | None = None
         exempt_nums: set[float] = set()
-        if claim.kind == "derived" and claim.derivation is not None and cited_chunks:
-            deriv_ok, deriv_computed, deriv_detail = verify_derivation(claim.derivation, evidence_text)
-            if deriv_ok and deriv_computed is not None:
-                exempt_nums.add(claim.derivation.claimed_result)
-                exempt_nums.add(deriv_computed)
-            else:
+        derivs = claim.all_derivations
+        if claim.kind == "derived" and derivs and cited_chunks:
+            all_ok = True
+            details: list[str] = []
+            for d_item in derivs:
+                ok_i, comp_i, det_i = verify_derivation(d_item, evidence_text)
+                details.append(det_i)
+                if ok_i and comp_i is not None:
+                    deriv_computed = comp_i
+                    exempt_nums.add(d_item.claimed_result)
+                    exempt_nums.add(comp_i)
+                    # Also exempt deterministic delta/sum/ratio/multiple/pct-change/months from the exact same verified operands
+                    op_vals = list(d_item.operands.values())
+                    if len(op_vals) == 2:
+                        v0, v1 = op_vals
+                        exempt_nums.add(abs(v0 - v1))
+                        exempt_nums.add(abs(v0 + v1))
+                        for num, den in ((v0 - v1, v1), (v1 - v0, v0)):
+                            if abs(den) > 1e-12:
+                                exempt_nums.add(abs(num / den) * 100.0)
+                        for num, den in ((v0, v1), (v1, v0)):
+                            if abs(den) > 1e-12:
+                                exempt_nums.add(abs(num / den))
+                    if d_item.unit and "year" in d_item.unit.lower():
+                        exempt_nums.add(abs(comp_i) * 12.0)
+                else:
+                    all_ok = False
+            deriv_ok = all_ok
+            deriv_detail = "; ".join(details)
+            if not all_ok:
                 codes.append(DenialCode.ARITHMETIC_MISMATCH)
 
         arith_missing = (
-            ungrounded_terms(claim.text, evidence_text, known_names=known_names, exempt_numbers=exempt_nums)
+            ungrounded_terms(
+                claim.text,
+                evidence_text,
+                known_names=known_names,
+                exempt_numbers=exempt_nums,
+                exempt_terms=exempt_terms,
+            )
             if cited_chunks
             else ["<no_evidence>"]
         )
@@ -441,6 +510,9 @@ def verify_response(
     else:
         admitted_lines = [v.text for v in verdicts if v.arith_aware_admitted]
         gated_answer = " ".join(admitted_lines)
+        if response.assumptions:
+            assump_block = " ".join(response.assumptions)
+            gated_answer = f"{gated_answer}\n\nExplicit Assumptions & Data Gaps: {assump_block}"
 
     return GateReport(
         dataset_id=dataset_id,

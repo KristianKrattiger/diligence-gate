@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -77,44 +78,87 @@ def cmd_run(args: argparse.Namespace) -> None:
     for arm_name in arms:
         cfg = arm_from_env(arm_name)
         client = CachedProposerClient(cfg, cache_dir=cache_dir)
-        reports: list[dict] = []
-        for t in tasks:
+
+        def _run_one(t: DiligenceTask, _client: CachedProposerClient = client, _arm: str = arm_name) -> tuple[int, dict | None]:
             all_chunks = load_task_chunks(corpora_dir, t.dataset_id)
             if not all_chunks:
-                print(f"[{arm_name} | task {t.dataset_id:>3}] SKIP (no pinned chunks; run `pin` first)")
-                continue
+                print(f"[{_arm} | task {t.dataset_id:>3}] SKIP (no pinned chunks; run `pin` first)", flush=True)
+                return t.dataset_id, None
             selected = retrieve_top_chunks(t.query, all_chunks, top_k=args.top_k)
-            rec = client.propose(t.dataset_id, t.query, selected, cache_only=args.cache_only)
+            try:
+                rec = _client.propose(t.dataset_id, t.query, selected, cache_only=args.cache_only)
+            except Exception as exc:  # noqa: BLE001
+                print(f"[{_arm} | task {t.dataset_id:>3}] API_ERROR: {type(exc).__name__}: {exc}", flush=True)
+                return t.dataset_id, {"dataset_id": t.dataset_id, "arm": _arm, "api_error": f"{type(exc).__name__}: {exc}"}
+
             if rec["parse_error"] or not rec["parsed"]:
-                print(f"[{arm_name} | task {t.dataset_id:>3}] PARSE_ERROR: {rec['parse_error']}")
-                reports.append({"dataset_id": t.dataset_id, "arm": arm_name, "parse_error": rec["parse_error"]})
-                continue
+                print(
+                    f"[{_arm} | task {t.dataset_id:>3}] PARSE_ERROR (finish={rec.get('finish_reason')}): {rec['parse_error']}",
+                    flush=True,
+                )
+                return t.dataset_id, {
+                    "dataset_id": t.dataset_id,
+                    "arm": _arm,
+                    "finish_reason": rec.get("finish_reason"),
+                    "usage": rec.get("usage"),
+                    "parse_error": rec["parse_error"],
+                }
 
             proposal = ModelProposalResponse.model_validate(rec["parsed"])
+            manifest_path = corpora_dir / f"task_{t.dataset_id:03d}" / "manifest.json"
+            issuer_aliases: set[str] = set()
+            if manifest_path.exists():
+                m_obj = json.loads(manifest_path.read_text(encoding="utf-8"))
+                for field in ("issuer_query", "ticker"):
+                    if m_obj.get(field):
+                        issuer_aliases.add(str(m_obj[field]))
+                for doc in m_obj.get("docs", []):
+                    if doc.get("issuer"):
+                        issuer_aliases.add(str(doc["issuer"]))
+
             gate_rep = verify_response(
                 dataset_id=t.dataset_id,
-                model_arm=arm_name,
+                model_arm=_arm,
                 response=proposal,
                 chunks=selected,
                 nli_scorer=nli_scorer,
                 nli_tau=args.nli_tau,
                 phi_abstain=args.phi,
+                issuer_aliases=issuer_aliases,
             )
             print(
-                f"[{arm_name} | task {t.dataset_id:>3}] claims={gate_rep.total_claims} "
-                f"strict={gate_rep.strict_survival_rate:.0%} arith={gate_rep.arith_aware_survival_rate:.0%} "
-                f"abstain={gate_rep.abstained} cache={rec['cache_hit']}"
+                f"[{_arm} | task {t.dataset_id:>3}] claims={gate_rep.total_claims:>2} "
+                f"strict={gate_rep.strict_survival_rate:>4.0%} arith={gate_rep.arith_aware_survival_rate:>4.0%} "
+                f"abstain={gate_rep.abstained} cache={rec['cache_hit']} ms={rec.get('elapsed_ms')}",
+                flush=True,
             )
-            reports.append(
-                {
-                    "dataset_id": t.dataset_id,
-                    "arm": arm_name,
-                    "raw_answer": proposal.answer,
-                    "usage": rec.get("usage"),
-                    "logprobs_present": rec.get("logprobs_present"),
-                    "gate_report": gate_rep.model_dump(),
-                }
-            )
+            return t.dataset_id, {
+                "dataset_id": t.dataset_id,
+                "arm": _arm,
+                "raw_answer": proposal.answer,
+                "usage": rec.get("usage"),
+                "elapsed_ms": rec.get("elapsed_ms"),
+                "logprobs_present": rec.get("logprobs_present"),
+                "logprobs_summary": rec.get("logprobs_summary"),
+                "gate_report": gate_rep.model_dump(),
+            }
+
+        results_map: dict[int, dict] = {}
+        workers = max(1, int(args.concurrency))
+        if workers == 1:
+            for t in tasks:
+                tid, item = _run_one(t)
+                if item is not None:
+                    results_map[tid] = item
+        else:
+            with ThreadPoolExecutor(max_workers=workers) as pool:
+                futs = [pool.submit(_run_one, t) for t in tasks]
+                for fut in as_completed(futs):
+                    tid, item = fut.result()
+                    if item is not None:
+                        results_map[tid] = item
+
+        reports = [results_map[t.dataset_id] for t in tasks if t.dataset_id in results_map]
         (out_dir / f"{arm_name}_gate.json").write_text(json.dumps(reports, indent=2) + "\n", encoding="utf-8")
 
 
@@ -126,39 +170,58 @@ def cmd_grade(args: argparse.Namespace) -> None:
     for arm_name in [a.strip() for a in args.arms.split(",") if a.strip()]:
         gate_file = run_dir / f"{arm_name}_gate.json"
         if not gate_file.exists():
-            print(f"Missing {gate_file}; run `diligence-gate run` first.")
+            print(f"Missing {gate_file}; run `diligence-gate run` first.", flush=True)
             continue
         rows = json.loads(gate_file.read_text(encoding="utf-8"))
-        graded: list[dict] = []
-        for row in rows:
-            if row.get("parse_error"):
-                continue
+        valid_rows = [r for r in rows if not r.get("parse_error") and not r.get("api_error")]
+
+        def _grade_one(row: dict, _arm: str = arm_name) -> tuple[int, dict | None]:
             tid = row["dataset_id"]
             task = tasks_by_id[tid]
-            raw_grade = judge.grade(
-                tid, f"{arm_name}_raw", task.query, row["raw_answer"], task.rubric, cache_only=args.cache_only
-            )
-            gated_ans = row["gate_report"]["gated_answer"]
-            gated_grade = judge.grade(
-                tid, f"{arm_name}_gated", task.query, gated_ans, task.rubric, cache_only=args.cache_only
-            )
+            try:
+                raw_grade = judge.grade(
+                    tid, f"{_arm}_raw", task.query, row["raw_answer"], task.rubric, cache_only=args.cache_only
+                )
+                gated_ans = row["gate_report"]["gated_answer"]
+                gated_grade = judge.grade(
+                    tid, f"{_arm}_gated", task.query, gated_ans, task.rubric, cache_only=args.cache_only
+                )
+            except Exception as exc:  # noqa: BLE001
+                print(f"[{_arm} | task {tid:>3}] JUDGE_ERROR: {type(exc).__name__}: {exc}", flush=True)
+                return tid, None
             print(
-                f"[{arm_name} | task {tid:>3}] raw_rubric={raw_grade['summary']['normalized_score']:.3f} "
+                f"[{_arm} | task {tid:>3}] raw_rubric={raw_grade['summary']['normalized_score']:.3f} "
                 f"(neg={raw_grade['summary']['active_error_count']}) | "
                 f"gated_rubric={gated_grade['summary']['normalized_score']:.3f} "
-                f"(neg={gated_grade['summary']['active_error_count']})"
+                f"(neg={gated_grade['summary']['active_error_count']})",
+                flush=True,
             )
-            graded.append(
-                {
-                    "dataset_id": tid,
-                    "arm": arm_name,
-                    "raw_summary": raw_grade["summary"],
-                    "gated_summary": gated_grade["summary"],
-                    "gate_survival_arith": row["gate_report"]["arith_aware_survival_rate"],
-                    "gate_survival_strict": row["gate_report"]["strict_survival_rate"],
-                    "abstained": row["gate_report"]["abstained"],
-                }
-            )
+            return tid, {
+                "dataset_id": tid,
+                "arm": _arm,
+                "raw_summary": raw_grade["summary"],
+                "gated_summary": gated_grade["summary"],
+                "gate_survival_arith": row["gate_report"]["arith_aware_survival_rate"],
+                "gate_survival_strict": row["gate_report"]["strict_survival_rate"],
+                "abstained": row["gate_report"]["abstained"],
+            }
+
+        graded_map: dict[int, dict] = {}
+        workers = max(1, int(args.concurrency))
+        if workers == 1:
+            for row in valid_rows:
+                tid, item = _grade_one(row)
+                if item is not None:
+                    graded_map[tid] = item
+        else:
+            with ThreadPoolExecutor(max_workers=workers) as pool:
+                futs = [pool.submit(_grade_one, row) for row in valid_rows]
+                for fut in as_completed(futs):
+                    tid, item = fut.result()
+                    if item is not None:
+                        graded_map[tid] = item
+
+        graded = [graded_map[r["dataset_id"]] for r in valid_rows if r["dataset_id"] in graded_map]
         (run_dir / f"{arm_name}_graded.json").write_text(json.dumps(graded, indent=2) + "\n", encoding="utf-8")
 
 
@@ -220,6 +283,7 @@ def main() -> None:
     p_run.add_argument("--nli-tau", type=float, default=0.5)
     p_run.add_argument("--phi", type=float, default=0.5)
     p_run.add_argument("--limit", type=int, default=None)
+    p_run.add_argument("--concurrency", type=int, default=3)
     p_run.add_argument("--skip-nli", action="store_true")
     p_run.add_argument("--cache-only", action="store_true")
     p_run.set_defaults(func=cmd_run)
@@ -229,6 +293,7 @@ def main() -> None:
     p_grade.add_argument("--arms", default="glm_base,ultramarine")
     p_grade.add_argument("--run-id", default="stage1_dev")
     p_grade.add_argument("--judge-model", default=None)
+    p_grade.add_argument("--concurrency", type=int, default=3)
     p_grade.add_argument("--cache-only", action="store_true")
     p_grade.set_defaults(func=cmd_grade)
 

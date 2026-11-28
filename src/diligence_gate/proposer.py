@@ -17,7 +17,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-from openai import APIError, OpenAI
+from openai import BadRequestError, OpenAI
 from pydantic import ValidationError
 
 from .schema import ModelProposalResponse, PinnedChunk
@@ -51,18 +51,23 @@ Rules:
       "citations": [
         {"chunk_id": "<exact chunk_id>", "quote": "<EXACT verbatim substring containing operand(s)>"}
       ],
-      "derivation": {
-        "formula": "a - b",
-        "operands": {"a": 1.21, "b": 0.39},
-        "claimed_result": 0.82,
-        "unit": "percentage points (82 bps)"
-      }
+      "derivations": [
+        {
+          "formula": "a - b",
+          "operands": {"a": 1.21, "b": 0.39},
+          "claimed_result": 0.82,
+          "unit": "percentage points"
+        }
+      ]
     }
   ],
   "assumptions": ["<explicit material assumption or data gap>"]
 }
 
-CRITICAL: Every `quote` MUST be an exact, unmodified verbatim substring of its cited chunk text—do not paraphrase, add ellipses, or alter punctuation."""
+CRITICAL:
+- Output STRICT valid JSON only (never unquoted math expressions like `0.47 - 0.22` as JSON values).
+- Every `quote` MUST be an exact, unmodified verbatim substring of its cited chunk text—do not paraphrase, add ellipses, or alter punctuation.
+- For `kind == "derived"`, put each separate calculation as its own entry in `derivations` with a single Python arithmetic expression (`formula`), numeric `operands`, and a single JSON number for `claimed_result` (never a string)."""
 
 
 @dataclass(frozen=True)
@@ -191,6 +196,7 @@ class CachedProposerClient:
             "temperature": self.config.temperature,
             "seed": self.config.seed,
             "max_tokens": self.config.max_tokens,
+            "response_format": {"type": "json_object"},
         }
         if self.config.request_logprobs:
             kwargs["logprobs"] = True
@@ -204,11 +210,12 @@ class CachedProposerClient:
         t0 = time.monotonic()
         try:
             completion = self._client.chat.completions.create(**kwargs)
-        except APIError:
-            # Fallback retry without logprobs/extra_body if provider rejects optional params; record explicitly!
+        except BadRequestError:
+            # Fallback retry without optional params only if provider returns HTTP 400 rejecting them
             kwargs.pop("logprobs", None)
             kwargs.pop("top_logprobs", None)
             kwargs.pop("extra_body", None)
+            kwargs.pop("response_format", None)
             completion = self._client.chat.completions.create(**kwargs)
         elapsed_ms = int((time.monotonic() - t0) * 1000)
 
@@ -219,12 +226,24 @@ class CachedProposerClient:
         if reasoning_content is None and hasattr(msg, "model_extra") and msg.model_extra:
             reasoning_content = msg.model_extra.get("reasoning_content") or msg.model_extra.get("reasoning")
 
-        logprobs_dump = None
+        logprobs_summary = None
         if getattr(choice, "logprobs", None) is not None:
             try:
-                logprobs_dump = choice.logprobs.model_dump()
+                lp_dump = choice.logprobs.model_dump()
+                lp_items = lp_dump.get("content") or []
+                vals = [float(x["logprob"]) for x in lp_items if isinstance(x, dict) and x.get("logprob") is not None]
+                if vals:
+                    vals_sorted = sorted(vals)
+                    p10_idx = max(0, int(len(vals_sorted) * 0.10) - 1)
+                    logprobs_summary = {
+                        "token_count": len(vals),
+                        "mean_logprob": round(sum(vals) / len(vals), 5),
+                        "min_logprob": round(vals_sorted[0], 5),
+                        "p10_logprob": round(vals_sorted[p10_idx], 5),
+                        "max_logprob": round(vals_sorted[-1], 5),
+                    }
             except (AttributeError, TypeError, ValueError):
-                logprobs_dump = None
+                logprobs_summary = None
 
         parse_error: str | None = None
         parsed: dict[str, Any] | None = None
@@ -252,8 +271,8 @@ class CachedProposerClient:
             "raw_content": content,
             "parsed": parsed,
             "parse_error": parse_error,
-            "logprobs_present": logprobs_dump is not None,
-            "logprobs": logprobs_dump,
+            "logprobs_present": logprobs_summary is not None,
+            "logprobs_summary": logprobs_summary,
             "chunk_ids": [c.chunk_id for c in chunks],
         }
         cache_path.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

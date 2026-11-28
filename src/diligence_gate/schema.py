@@ -108,6 +108,14 @@ class ClaimProposal(BaseModel):
     kind: Literal["extracted", "derived"] = "extracted"
     citations: list[Citation] = Field(default_factory=list)
     derivation: Derivation | None = None
+    derivations: list[Derivation] = Field(default_factory=list)
+
+    @property
+    def all_derivations(self) -> list[Derivation]:
+        items = list(self.derivations)
+        if self.derivation is not None:
+            items.insert(0, self.derivation)
+        return items
 
 
 class ModelProposalResponse(BaseModel):

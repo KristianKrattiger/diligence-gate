@@ -180,3 +180,88 @@ def test_stats_utilities():
     assert hb["H3"]["significant"] is False
     assert cohens_kappa([1, 0, 1, 0], [1, 0, 1, 0]) == 1.0
     assert ungrounded_terms("Deposit cost was 1.21%.", "Deposit cost was 1.21%.") == []
+
+
+def test_stage1_calibrated_false_alarm_regressions():
+    """Regression tests for false-alarm classes discovered during Stage 1 dev audit."""
+    text = (
+        "Average interest-bearing deposits were $241,115 million in the first quarter of 2020 "
+        "and $273,358 million in the first quarter of 2021. Net cash provided by operating "
+        "activities was $230.8 million for the nine months ended September 30, 2024 and "
+        "$170.8 million for the nine months ended September 30, 2023. Capital expenditures "
+        "were $343.4 million and $233.1 million, respectively."
+    )
+    chunk = PinnedChunk(
+        chunk_id="test_10q::c0000",
+        doc_id="test_10q",
+        byte_start=0,
+        byte_end=len(text.encode("utf-8")),
+        char_start=0,
+        char_end=len(text),
+        text=text,
+    )
+    resp = ModelProposalResponse(
+        answer="Deposits grew and FCF widened.",
+        claims=[
+            # Issuer alias + period shorthand (9M) must not false-alarm when 10-Q says "we" / "nine months"
+            ClaimProposal(
+                claim_id="c1",
+                text="Valaris operating cash flow was $230.8 million in 9M 2024 vs. $170.8 million in 9M 2023.",
+                kind="extracted",
+                citations=[
+                    Citation(
+                        chunk_id="test_10q::c0000",
+                        quote="was $230.8 million for the nine months ended September 30, 2024 and $170.8 million for the nine months ended September 30, 2023",
+                    )
+                ],
+            ),
+            # Percent unit scaling ("percent") + numerator delta ($32,243 million / $32.2 billion)
+            ClaimProposal(
+                claim_id="c2",
+                text="Period-end and average deposits grew $32,243 million (~$32.2 billion, +13.4%) YoY.",
+                kind="derived",
+                citations=[
+                    Citation(
+                        chunk_id="test_10q::c0000",
+                        quote="$241,115 million in the first quarter of 2020 and $273,358 million in the first quarter of 2021",
+                    )
+                ],
+                derivations=[
+                    Derivation(
+                        formula="(a - b) / b",
+                        operands={"a": 273358.0, "b": 241115.0},
+                        claimed_result=13.37,
+                        unit="percent",
+                    )
+                ],
+            ),
+            # Multi-derivation comparative claim (FCF 2024 & FCF 2023)
+            ClaimProposal(
+                claim_id="c3",
+                text="Free cash flow was negative $112.6 million in 9M 2024 vs. negative $62.3 million in 9M 2023.",
+                kind="derived",
+                citations=[
+                    Citation(
+                        chunk_id="test_10q::c0000",
+                        quote="$230.8 million for the nine months ended September 30, 2024 and $170.8 million for the nine months ended September 30, 2023. Capital expenditures were $343.4 million and $233.1 million, respectively.",
+                    )
+                ],
+                derivations=[
+                    Derivation(formula="ocf - capex", operands={"ocf": 230.8, "capex": 343.4}, claimed_result=-112.6, unit="USD millions"),
+                    Derivation(formula="ocf - capex", operands={"ocf": 170.8, "capex": 233.1}, claimed_result=-62.3, unit="USD millions"),
+                ],
+            ),
+        ],
+        assumptions=["9M seasonality assumed consistent across periods."],
+    )
+    rep = verify_response(
+        dataset_id=49,
+        model_arm="ultramarine",
+        response=resp,
+        chunks=[chunk],
+        nli_scorer=MockNLIScorer(0.95),
+        issuer_aliases={"Valaris", "VAL"},
+    )
+    assert rep.arith_aware_admitted_count == 3
+    assert rep.abstained is False
+    assert "Explicit Assumptions & Data Gaps:" in rep.gated_answer

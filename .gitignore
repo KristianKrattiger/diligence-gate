@@ -13,3 +13,7 @@ build/
 data/corpora/*/raw/
 data/corpora/*/text/
 data/runs/*.log
+
+data/cache/
+data/corpora/*/chunks.jsonl
+
