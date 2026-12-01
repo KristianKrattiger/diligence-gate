@@ -82,7 +82,26 @@ Replaying Gate v2 (`--gate-version v2 --skip-nli --cache-only`) on the cached St
 
 ---
 
-## 6. Exploratory Interpretation & Next Step (`reserve.jsonl`, `N = 55`)
+## 6. Gate v2.1 In-Place Narrative Redaction (`--reconstruct redact`, 20-Task Spot-Check)
+
+To solve the remaining atomic-concatenation reconstruction tax (`analytical-reasoning ~0.015`, `risk-awareness < 0`) without changing `SYSTEM_PROMPT`, Gate v2.1 (`gate_v2.py::reconstruct_redacted_answer`) applies a deterministic 2-pass sentence redactor to `proposal.answer`:
+- **Pass 1 (Denied-Claim Suppression):** Removes sentences carrying ungrounded figures/entities (absent from the admitted-only envelope) or dominant lexical overlap with a denied claim.
+- **Pass 2 (Anti-Smuggling Provenance Guard):** Verifies every surviving prose sentence against the admitted-only evidence envelope (`admitted_claims + admitted_cited_chunks + admitted_derivations`), blocking `61` smuggled prose numbers on `glm_base` and `101` on `ultramarine` (`1.66×` higher) across all `159` cached Stage 3 proposals (`82.6%` / `78.1%` sentences kept, `0` concat fallbacks).
+
+**Seeded 20-Task Gemini Spot-Check on Spent `test.jsonl` (`seed = 42`, `40` calls, [`data/runs/stage4_gate_v2_1_redact/spotcheck_20.json`](../data/runs/stage4_gate_v2_1_redact/spotcheck_20.json)):**
+
+| Metric (`N = 20` paired) | Arm | Raw | Gate v2.0 (`concat`) | Gate v2.1 (`redact`) | v2.1 vs. v2.0 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Overall Normalized Rubric** | `glm_base` / `ultramarine` | `0.2654` / `0.3022` | `0.1217` / `0.1347` | **`0.2125` / `0.2199`** | **`+9.08` / `+8.52 pp`** |
+| **`factual-accuracy` (`G1b` ret.)** | `glm_base` / `ultramarine` | `0.2908` / `0.3328` | `0.2205` (`75.8%`) / `0.2445` (`73.5%`) | **`0.2551` (`87.7%`) / `0.2488` (`74.8%`)** | **`+11.9` / `+1.3 pp` ret.** |
+| **`analytical-reasoning`** | `glm_base` / `ultramarine` | `0.2674` / `0.2833` | `0.0073` / `0.0024` | **`0.1967` / `0.2480`** | **`27×` / `103×` recovery** |
+| **`risk-awareness`** | `glm_base` / `ultramarine` | `0.1542` / `0.1958` | `−0.0331` / `−0.0405` | **`+0.0792` / `+0.0675`** | **Both swing positive (`+11 pp`)** |
+| **Active Errors (`neg` criteria)** | `glm_base` / `ultramarine` | `5` / `5` | `6` / `10` | **`6` / `6`** | **Cuts RL penalties `10 → 6`** |
+| **Delta (`B − A`) Overall / Factual** | `B − A` | `+3.68` / `+4.20 pp` | `+1.30` / `+2.40 pp` | **`+0.74` / `−0.63 pp`** | **RL factual lead vanishes under verified gating** |
+
+---
+
+## 7. Exploratory Interpretation & Next Step (`reserve.jsonl`, `N = 55`)
 
 - Removing lexical false-alarm noise lifts `G1a` abstention from `25.3% / 28.7%` to **`0.0% / 3.8%`** and `G2b` precision from `23.3%` to **`86.7%`** (unseen sample), while **unmasking a `−4.28 pp` grounding survival deficit on `Ultramarine-1-Flash`** (`85.8%` vs. `90.1%`, paired permutation `p = 0.0280`) driven by higher `ANCHOR_NOT_FOUND` (`38` vs `17`), `CHUNK_UNKNOWN` (`6` vs `2`), and cross-chunk operand omissions (`150` vs `97` total denied claims).
 - **Discipline reminder:** Because `test.jsonl` (`N = 80`) was used to diagnose and calibrate Gate v2, this `−4.28 pp` (`p = 0.0280`) result is **exploratory**. Any confirmatory claim requires locking Gate v2 in `study/PREREG_V2.md` and running prospectively on the sealed `data/splits/reserve.jsonl` (`N = 55`) split.

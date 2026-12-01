@@ -30,7 +30,7 @@ import ast
 import operator
 import re
 from collections import Counter
-from typing import Literal
+from typing import Any, Literal
 
 from .gate import (
     FIN_VOCAB,
@@ -55,6 +55,318 @@ from .schema import (
 )
 
 NLIMode = Literal["off", "contradiction_only", "hybrid", "strict_all"]
+ReconstructMode = Literal["concat", "redact"]
+
+_ABBREV_PROTECT_RE = re.compile(
+    r"\b(?:Inc|Corp|Ltd|Co|No|Nos|Fig|Figs|vs|approx|Jan|Feb|Mar|Apr|Aug|Sep|Sept|Oct|Nov|Dec|St|Dr|Mr|Ms|Sec|Art|Est|Ref|Vol|Rev|Sr|Jr|Mt|Ave|Blvd|U\.S|U\.K|L\.P|N\.A|e\.g|i\.e)\.",
+    re.IGNORECASE,
+)
+_SENT_BOUNDARY_RE = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9(\[\"'•\-–—])")
+_LEADING_LIST_MARKER_RE = re.compile(r"^\s*(?:[#>*•\-–—]+\s*|\(?\d+[.)]\s+|\([a-zA-Z]\)\s+)+")
+_MARKDOWN_DECOR_RE = re.compile(r"[*_`]+")
+_CONTENT_TOK_RE = re.compile(r"[a-zA-Z]{4,}")
+_STOPWORDS_REDACT = {
+    "that", "this", "with", "from", "have", "were", "been", "they", "their", "them",
+    "there", "these", "those", "which", "while", "where", "when", "what", "will",
+    "would", "could", "should", "about", "after", "before", "between", "through",
+    "during", "under", "over", "into", "onto", "only", "also", "more", "most", "less",
+    "such", "than", "then", "both", "each", "other", "some", "many", "very", "just",
+    "because", "however", "therefore", "although", "though", "since", "still", "even",
+    "within", "without", "across", "against", "among", "around", "being", "does",
+    "did", "not", "and", "for", "the", "are", "was", "has", "had", "its", "per",
+}
+
+# Pure qualitative heading / risk-rating / analytical prose words that often appear
+# capitalized or ALL-CAPS in narrative answers (never proper nouns or tickers).
+REDACT_HEADING_VOCAB = {
+    "executive", "summary", "overall", "assessment", "conclusion", "conclusions",
+    "verdict", "bottom", "line", "key", "takeaways", "takeaway", "findings", "finding",
+    "implications", "implication", "recommendation", "recommendations", "overview",
+    "analysis", "analytical", "risk", "risks", "awareness", "dilution", "counterparty",
+    "governance", "regulatory", "operational", "financial", "strategic", "commercial",
+    "execution", "liquidity", "solvency", "credit", "market", "valuation", "margin",
+    "margins", "growth", "durability", "durable", "sustainability", "sustainable",
+    "quality", "earnings", "cash", "flow", "capital", "allocation", "leverage",
+    "balance", "sheet", "guidance", "outlook", "caveats", "caveat", "limitations",
+    "limitation", "gaps", "gap", "data", "missing", "unavailable", "absent", "absence",
+    "material", "structural", "moderate", "elevated", "high", "low", "none", "minimal",
+    "negligible", "critical", "severe", "significant", "substantial", "limited",
+    "partial", "partially", "mixed", "neutral", "positive", "negative", "favorable",
+    "unfavorable", "uncertain", "uncertainty", "headwind", "headwinds", "tailwind",
+    "tailwinds", "driver", "drivers", "mechanism", "mechanisms", "impact", "impacts",
+    "exposure", "exposures", "mitigant", "mitigants", "mitigating", "factors", "factor",
+    "transactions", "transaction", "structure", "terms", "pricing", "timeline",
+    "background", "context", "synthesis", "comparison", "comparative", "trend",
+    "trends", "trajectory", "sensitivity", "scenario", "scenarios", "downside",
+    "upside", "catalyst", "catalysts", "watchpoints", "watch", "items", "item",
+    "section", "part", "point", "points", "note", "notes", "detail", "details",
+    "evidence", "source", "sources", "filing", "filings", "disclosure", "disclosures",
+    "short", "medium", "long", "near", "term", "bull", "bear", "base", "case",
+    "primary", "secondary", "direct", "indirect", "net", "gross", "core", "adjusted",
+    "reported", "recurring", "non-recurring", "one-time", "organic", "inorganic",
+    "yes", "no", "true", "false", "likely", "unlikely", "plausible", "possible",
+    "clear", "unclear", "ambiguous", "confirmed", "unconfirmed", "supported",
+    "unsupported", "adequate", "inadequate", "strong", "weak", "solid", "fragile",
+    "stable", "volatile", "improving", "deteriorating", "declining", "rising",
+    "concentrated", "diversified", "aligned", "misaligned", "embedded", "ongoing",
+    "temporary", "permanent", "cyclical", "secular", "acute", "chronic",
+}
+
+
+def _split_narrative_sentences(line: str) -> list[str]:
+    """Split a single narrative line/bullet into sentences while protecting abbreviations."""
+    if not line.strip():
+        return []
+    placeholders: dict[str, str] = {}
+
+    def _mask(m: re.Match[str]) -> str:
+        key = f"__ABBR{len(placeholders)}__"
+        placeholders[key] = m.group(0)
+        return key
+
+    masked = _ABBREV_PROTECT_RE.sub(_mask, line)
+    parts = [p.strip() for p in _SENT_BOUNDARY_RE.split(masked) if p.strip()]
+    out: list[str] = []
+    for p in parts:
+        for k, v in placeholders.items():
+            p = p.replace(k, v)
+        out.append(p)
+    return out
+
+
+def _content_tokens(text: str) -> set[str]:
+    return {t.lower() for t in _CONTENT_TOK_RE.findall(text) if t.lower() not in _STOPWORDS_REDACT}
+
+
+def _normalize_prose_for_check(sentence: str) -> str:
+    """Strip bullet markers and markdown decorators before provenance checking."""
+    s = _LEADING_LIST_MARKER_RE.sub("", sentence)
+    s = _MARKDOWN_DECOR_RE.sub("", s)
+    # Remove mid-sentence list/section markers like "2) " or "(1) " only if followed by a word
+    s = re.sub(r"(?:^|\s)\(?[1-9]\)\s+(?=[A-Za-z])", " ", s)
+    return s.strip()
+
+
+def _extract_non_numeric_query_terms(query_text: str) -> set[str]:
+    """Extract non-numeric words/entities from the user query for Pass 2 prose exemption."""
+    if not query_text:
+        return set()
+    terms: set[str] = set()
+    for tok in re.findall(r"[A-Za-z][A-Za-z0-9&.\-]*", query_text):
+        tl = tok.strip(".,;:()").lower()
+        if len(tl) > 1 and not any(ch.isdigit() for ch in tl):
+            terms.add(tl)
+    return terms
+
+
+def reconstruct_redacted_answer(
+    raw_answer: str,
+    verdicts: list[ClaimVerdict],
+    *,
+    admitted_evidence_text: str,
+    known_names: set[str],
+    admitted_exempt_nums: set[float],
+    exempt_terms: set[str],
+    query_text: str = "",
+    admitted_ctx_years: set[float] | None = None,
+) -> tuple[str, dict[str, Any]]:
+    """Gate v2.1 deterministic 2-pass in-place narrative redaction.
+
+    Pass 1 suppresses sentences matching denied claims (ungrounded tokens or dominant lexical overlap).
+    Pass 2 enforces strict admitted-only provenance on every surviving sentence so unverified
+    numbers or entities cannot be smuggled into ``proposal.answer`` outside ``claims[]``.
+    """
+    admitted_verdicts = [v for v in verdicts if v.arith_aware_admitted]
+    denied_verdicts = [v for v in verdicts if not v.arith_aware_admitted]
+
+    # Collect numeric strings & lowercased text of the admitted-only evidence envelope
+    # so Pass 1 does not collateral-redact unrelated admitted sentences over shared years/dates (e.g. "31", "2026").
+    admitted_num_floats: set[float] = set()
+    admitted_tok_sets: list[set[str]] = []
+    for v in admitted_verdicts:
+        admitted_num_floats.update(_extract_floats(v.text, include_words=False))
+        admitted_tok_sets.append(_content_tokens(v.text))
+    admitted_env_floats = set(_extract_floats(admitted_evidence_text, include_words=True)) | set(admitted_exempt_nums)
+    admitted_env_lower = admitted_evidence_text.lower()
+
+    def _is_in_admitted_env_num(val: float) -> bool:
+        return any(
+            abs(val - a) <= max(1e-6, 0.005 * max(abs(val), abs(a)))
+            for a in admitted_env_floats
+        )
+
+    def _is_small_or_year(val: float) -> bool:
+        return (val == int(val) and 0.0 <= abs(val) <= 31.0) or (1900.0 <= val <= 2099.0 and val == int(val))
+
+    # Precompute fingerprints for each denied claim
+    denied_fps: list[dict[str, Any]] = []
+    for d in denied_verdicts:
+        ungrounded_nums: list[float] = []
+        ungrounded_words: list[str] = []
+        for term in d.arith_aware_new_terms:
+            if term == "<no_evidence>":
+                continue
+            nums = _extract_floats(term, include_words=False)
+            if nums:
+                # Only treat as a Pass 1a trigger if NOT grounded in the admitted-only envelope
+                for x in nums:
+                    if not _is_in_admitted_env_num(x):
+                        ungrounded_nums.append(x)
+            elif len(term.strip()) >= 3:
+                tl = term.strip().lower()
+                if re.search(r"(?<!\w)" + re.escape(tl) + r"(?!\w)", admitted_env_lower) is None:
+                    ungrounded_words.append(tl)
+
+        # Also capture distinctive financial numbers unique to this denied claim
+        d_all_nums = _extract_floats(d.text, include_words=False)
+        unique_d_nums = [
+            x for x in d_all_nums
+            if not _is_small_or_year(x)
+            and not any(abs(x - a) <= max(1e-6, 0.005 * max(abs(x), abs(a))) for a in admitted_num_floats)
+        ]
+        denied_fps.append(
+            {
+                "ungrounded_nums": ungrounded_nums,
+                "unique_d_nums": unique_d_nums,
+                "ungrounded_words": ungrounded_words,
+                "tokens": _content_tokens(d.text),
+            }
+        )
+
+    prose_exempt_terms = set(exempt_terms) | REDACT_HEADING_VOCAB | _extract_non_numeric_query_terms(query_text)
+
+    total_sentences = 0
+    kept_sentences = 0
+    redacted_pass1 = 0
+    redacted_pass2 = 0
+    smuggled_terms_blocked = 0
+    smuggled_numbers_blocked = 0
+
+    rebuilt_lines: list[str] = []
+    for raw_line in raw_answer.splitlines():
+        if not raw_line.strip():
+            rebuilt_lines.append("")
+            continue
+        sents = _split_narrative_sentences(raw_line)
+        kept_in_line: list[str] = []
+        line_had_redaction = False
+        for sent in sents:
+            total_sentences += 1
+            s_check = _normalize_prose_for_check(sent)
+            s_lower = s_check.lower()
+            s_toks = _content_tokens(s_check)
+            s_nums = _extract_floats(s_check, include_words=False)
+
+            # Pass 1: Denied-claim suppression
+            hit_pass1 = False
+            if denied_fps:
+                best_adm_overlap = max((len(s_toks & at) for at in admitted_tok_sets), default=0)
+                for fp in denied_fps:
+                    d_toks = fp["tokens"]
+                    overlap = len(s_toks & d_toks)
+                    # 1a) Shares an explicitly ungrounded numeric token (absent from admitted envelope)
+                    if fp["ungrounded_nums"] and s_nums:
+                        matched_un = [
+                            un for un in fp["ungrounded_nums"]
+                            if any(abs(sn - un) <= max(1e-6, 0.005 * max(abs(sn), abs(un))) for sn in s_nums)
+                        ]
+                        if matched_un and (
+                            any(not _is_small_or_year(u) for u in matched_un) or overlap >= 2
+                        ):
+                            hit_pass1 = True
+                            break
+                    # 1b) Shares a distinctive unique number from a denied claim + topic overlap
+                    if fp["unique_d_nums"] and s_nums and overlap >= 2 and overlap >= best_adm_overlap:
+                        if any(
+                            abs(sn - un) <= max(1e-6, 0.005 * max(abs(sn), abs(un)))
+                            for sn in s_nums
+                            for un in fp["unique_d_nums"]
+                        ):
+                            hit_pass1 = True
+                            break
+                    # 1c) Shares an explicitly ungrounded named entity (absent from admitted envelope)
+                    if fp["ungrounded_words"]:
+                        if any(
+                            re.search(r"(?<!\w)" + re.escape(uw) + r"(?!\w)", s_lower)
+                            for uw in fp["ungrounded_words"]
+                        ):
+                            hit_pass1 = True
+                            break
+                    # 1d) Dominant lexical overlap with a denied claim (catches ANCHOR_NOT_FOUND / CHUNK_UNKNOWN)
+                    denom = min(len(s_toks), len(d_toks))
+                    if denom >= 4 and (overlap / denom) >= 0.55 and overlap > best_adm_overlap:
+                        hit_pass1 = True
+                        break
+
+            if hit_pass1:
+                redacted_pass1 += 1
+                line_had_redaction = True
+                continue
+
+            # Pass 2: Anti-smuggling provenance guard against admitted-only evidence envelope
+            if s_check:
+                # Split on structural heading delimiters (: / —) so sub-clause openers
+                # like "Counterparty risk: LOW" are evaluated cleanly without false entity flags.
+                subclauses = [sc.strip() for sc in re.split(r"\s*(?::\s+|\s+—\s+)\s*", s_check) if sc.strip()]
+                missing_all: list[str] = []
+                for sc in subclauses or [s_check]:
+                    m_sc = ungrounded_terms_v2(
+                        sc,
+                        admitted_evidence_text,
+                        known_names=known_names,
+                        exempt_numbers=admitted_exempt_nums,
+                        exempt_terms=prose_exempt_terms,
+                        query_text=query_text,
+                        context_years=admitted_ctx_years,
+                    )
+                    missing_all.extend(m_sc)
+                if missing_all:
+                    redacted_pass2 += 1
+                    smuggled_terms_blocked += len(set(missing_all))
+                    smuggled_numbers_blocked += sum(
+                        1 for t in set(missing_all) if NUMBER_RE.fullmatch(t.strip())
+                    )
+                    line_had_redaction = True
+                    continue
+
+            kept_sentences += 1
+            kept_in_line.append(sent)
+
+        if kept_in_line:
+            rebuilt_lines.append(" ".join(kept_in_line))
+        elif line_had_redaction:
+            # Collapse fully redacted line cleanly without leaving dangling blank bullets
+            continue
+
+    # Collapse consecutive blank lines
+    collapsed_lines: list[str] = []
+    for ln in rebuilt_lines:
+        if not ln and (not collapsed_lines or not collapsed_lines[-1]):
+            continue
+        collapsed_lines.append(ln)
+    while collapsed_lines and not collapsed_lines[-1]:
+        collapsed_lines.pop()
+
+    redacted_text = "\n".join(collapsed_lines).strip()
+    fallback_to_concat = False
+    if not redacted_text and admitted_verdicts:
+        redacted_text = " ".join(v.text for v in admitted_verdicts)
+        fallback_to_concat = True
+
+    stats = {
+        "reconstruct_mode": "redact",
+        "total_sentences": total_sentences,
+        "kept_sentences": kept_sentences,
+        "redacted_pass1_denied": redacted_pass1,
+        "redacted_pass2_smuggled": redacted_pass2,
+        "smuggled_terms_blocked": smuggled_terms_blocked,
+        "smuggled_numbers_blocked": smuggled_numbers_blocked,
+        "raw_chars": len(raw_answer),
+        "redacted_chars": len(redacted_text),
+        "char_retention_ratio": round(len(redacted_text) / len(raw_answer), 4) if raw_answer else 0.0,
+        "fallback_to_concat": fallback_to_concat,
+    }
+    return redacted_text, stats
 
 # Negative lookbehind prevents `$672.9M` from matching `9M` and leaving `672`!
 PERIOD_SHORTHAND_V2_RE = re.compile(
@@ -755,6 +1067,7 @@ def verify_response_v2(
     phi_abstain: float = 0.50,
     issuer_aliases: set[str] | None = None,
     query_text: str = "",
+    reconstruct_mode: ReconstructMode = "concat",
 ) -> GateReport:
     """Run Gate v2 verification on a structured model proposal."""
     chunks_by_id = {c.chunk_id: c for c in chunks}
@@ -771,6 +1084,8 @@ def verify_response_v2(
 
     verdicts: list[ClaimVerdict] = []
     denial_counts: Counter[str] = Counter()
+    admitted_chunk_ids: set[str] = set()
+    admitted_exempt_nums: set[float] = set()
 
     for claim in response.claims:
         codes: list[DenialCode] = []
@@ -884,6 +1199,10 @@ def verify_response_v2(
             and (deriv_ok is not False)
             and nli_pass
         )
+        if arith_admitted:
+            for ch in cited_chunks:
+                admitted_chunk_ids.add(ch.chunk_id)
+            admitted_exempt_nums.update(exempt_nums)
 
         unique_codes = list(dict.fromkeys(codes))
         if arith_admitted and not unique_codes:
@@ -921,10 +1240,26 @@ def verify_response_v2(
     arith_rate = arith_cnt / total if total else 0.0
     abstained = (total == 0) or (arith_rate < phi_abstain)
 
+    redaction_stats: dict[str, Any] | None = None
     if abstained:
         gated_answer = (
             "ABSTAIN: Pinned SEC filings did not support enough verified claims "
             f"({arith_cnt}/{total} admitted, threshold {phi_abstain:.2f})."
+        )
+    elif reconstruct_mode == "redact":
+        admitted_chunks = [chunks_by_id[cid] for cid in sorted(admitted_chunk_ids) if cid in chunks_by_id]
+        admitted_claims_text = "\n".join(v.text for v in verdicts if v.arith_aware_admitted)
+        admitted_evidence_text = admitted_claims_text + "\n" + "\n".join(c.text for c in admitted_chunks)
+        admitted_ctx_years = _filing_context_years(admitted_chunks, chunks_by_id) if admitted_chunks else set()
+        gated_answer, redaction_stats = reconstruct_redacted_answer(
+            response.answer,
+            verdicts,
+            admitted_evidence_text=admitted_evidence_text,
+            known_names=known_names,
+            admitted_exempt_nums=admitted_exempt_nums,
+            exempt_terms=exempt_terms,
+            query_text=query_text,
+            admitted_ctx_years=admitted_ctx_years,
         )
     else:
         admitted_lines = [v.text for v in verdicts if v.arith_aware_admitted]
@@ -942,4 +1277,5 @@ def verify_response_v2(
         denial_code_counts=dict(denial_counts),
         verdicts=verdicts,
         gated_answer=gated_answer,
+        redaction_stats=redaction_stats,
     )

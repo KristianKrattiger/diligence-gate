@@ -7,7 +7,7 @@ explicitly tracks pinned document hashes and missing sources.
 from __future__ import annotations
 
 from enum import Enum
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import BaseModel, Field
 
@@ -179,3 +179,4 @@ class GateReport(BaseModel):
     denial_code_counts: dict[str, int] = Field(default_factory=dict)
     verdicts: list[ClaimVerdict] = Field(default_factory=list)
     gated_answer: str
+    redaction_stats: dict[str, Any] | None = None

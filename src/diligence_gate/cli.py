@@ -174,6 +174,7 @@ def cmd_run(args: argparse.Namespace) -> None:
                     phi_abstain=args.phi,
                     issuer_aliases=issuer_aliases,
                     query_text=t.query,
+                    reconstruct_mode=args.reconstruct,
                 )
             else:
                 gate_rep = verify_response(
@@ -447,6 +448,7 @@ def main() -> None:
     p_run.add_argument("--run-id", default="stage1_dev")
     p_run.add_argument("--top-k", type=int, default=40)
     p_run.add_argument("--gate-version", choices=("v1", "v2"), default="v1")
+    p_run.add_argument("--reconstruct", choices=("concat", "redact"), default="concat")
     p_run.add_argument("--nli-mode", choices=("off", "contradiction_only", "hybrid", "strict_all"), default="off")
     p_run.add_argument("--nli-tau", type=float, default=0.5)
     p_run.add_argument("--phi", type=float, default=0.5)
