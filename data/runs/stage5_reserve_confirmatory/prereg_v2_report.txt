@@ -1,0 +1,30 @@
+DILIGENCE-GATE PREREG_V2 REPORT — run_id=stage5_reserve_confirmatory
+==============================================================================
+VERDICT: GUARDRAIL FAILED — RESULT NOT CLEAN
+Paired analyzable tasks: 55 (resamples=10000, seed=42)
+
+1. PRIMARY CONFIRMATORY HYPOTHESES (PREREG_V2 §2, Holm-Bonferroni alpha=0.05)
+------------------------------------------------------------------------------
+  H1_v2_overall_raw_rubric     (one_sided_B_gt_A      ): A=0.2890  B=0.3091  diff=+0.0201 95% CI [-0.0065, +0.0455]  p=0.0692  adj_p=0.2076  [null]
+  H2_v2_factual_gating_did     (one_sided_dropB_gt_dropA): A=0.0961  B=0.0862  diff=-0.0099 95% CI [-0.0451, +0.0261]  p=0.7026  adj_p=0.7026  [null]
+  H3_v2_gate_v2_1_survival     (one_sided_B_lt_A      ): A=0.8500  B=0.8324  diff=-0.0176 95% CI [-0.0528, +0.0148]  p=0.1585  adj_p=0.3170  [null]
+
+2. HARD GUARDRAILS (PREREG_V2 §4)
+------------------------------------------------------------------------------
+  G-API [PASS]: glm_base=100.0%, ultramarine=100.0%, gap=0.0%, paired=55
+  G1    [FAIL]: glm_base abstain=1.8%, fact_ret=71.1% (all_ret=69.7%) | ultramarine abstain=5.5%, fact_ret=76.4% (all_ret=73.9%)
+  G2    [FAIL]: G2a kappa=0.9399 (PASS) | G2b fa_rate=0.4667 prec=0.5333 (FAIL)
+
+3. SECONDARY & DIAGNOSTIC ENDPOINTS (PREREG_V2 §5)
+------------------------------------------------------------------------------
+  Overall GATED rubric : A=0.2014 B=0.2227 diff=+0.0213 [-0.0123, +0.0517]
+  Strict survival      : A=0.6477 B=0.6070 diff=-0.0407 [-0.0787, -0.0033]
+  Pooled claim denial  : OR=1.0772, Fisher p=0.656790
+  factual-accuracy       RAW  : A=0.3330 B=0.3398 diff=+0.0068 [-0.0223, +0.0339]
+  factual-accuracy       GATE : A=0.2369 B=0.2536 diff=+0.0167 [-0.0235, +0.0522]
+  analytical-reasoning   RAW  : A=0.2681 B=0.2960 diff=+0.0279 [-0.0296, +0.0855]
+  analytical-reasoning   GATE : A=0.1980 B=0.2011 diff=+0.0032 [-0.0468, +0.0528]
+  risk-awareness         RAW  : A=0.1551 B=0.2149 diff=+0.0598 [-0.0027, +0.1213]
+  risk-awareness         GATE : A=0.0640 B=0.1414 diff=+0.0774 [+0.0127, +0.1430]
+  glm_base    : denied=96/657 (14.6%) | anchors={'EXACT': 1023, 'NOT_FOUND': 23, 'WHITESPACE_ONLY': 23} | active_err=9->16 | redaction={'kept_sentences': 668, 'total_sentences': 869, 'pass1_denied_sentences': 91, 'pass2_smuggled_sentences': 110, 'smuggled_numbers_blocked': 64} | reas=2561.6 ms=46719.4 | spearman_lp={'rho': 0.129, 'p': 0.347819}
+  ultramarine : denied=120/771 (15.6%) | anchors={'NOT_FOUND': 39, 'EXACT': 1279, 'WHITESPACE_ONLY': 36} | active_err=11->17 | redaction={'kept_sentences': 896, 'total_sentences': 1124, 'pass1_denied_sentences': 82, 'pass2_smuggled_sentences': 146, 'smuggled_numbers_blocked': 84} | reas=2562.6 ms=51432.5 | spearman_lp={'rho': -0.0776, 'p': 0.573356}

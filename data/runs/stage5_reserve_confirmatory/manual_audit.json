@@ -1,0 +1,1068 @@
+[
+  {
+    "arm": "glm_base",
+    "dataset_id": 117,
+    "claim_id": "c2",
+    "kind": "extracted",
+    "text": "Yum! states its property and casualty reserves have 'substantially mitigated the potential negative impact of adverse developments and/or volatility,' while also warning that changes in actuarial loss estimates could be material.",
+    "denial_codes": [
+      "ANCHOR_NOT_FOUND"
+    ],
+    "arith_aware_new_terms": [],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_YUM_10-K_2024-02-20_0::c0195",
+        "quote": "Due to the inherent volatility of actuarially determined property and casualty loss estimates, it is reasonably possible that we could experience changes in estimated losses which could be material. We believe that we have recorded reserves for property and casualty losses at a level which has substantially mitigated the potential negative impact of adverse developments and/or volatility.",
+        "status": "NOT_FOUND",
+        "char_start": null,
+        "char_end": null,
+        "byte_start": null,
+        "byte_end": null
+      }
+    ],
+    "sample_id": "glm_base_01",
+    "label": "false_alarm",
+    "reason": "Verbatim quote broken only by embedded HTML page number '\\n99\\n' mid-sentence."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 28,
+    "claim_id": "c14",
+    "kind": "extracted",
+    "text": "Total stockholders' equity was $96,991 thousand at September 30, 2022, and a contingent liability of $129,772 thousand was recorded related to TLANDO.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "TLANDO"
+    ],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_HALO_10-Q_2022-11-08_0::c0007",
+        "quote": "Contingent liability | 129,772 | \u2014",
+        "status": "EXACT",
+        "char_start": 15516,
+        "char_end": 15550,
+        "byte_start": 15677,
+        "byte_end": 15713
+      }
+    ],
+    "sample_id": "glm_base_02",
+    "label": "true_ungrounded",
+    "reason": "Cited balance sheet c0007 shows Contingent liability 129,772, does not name TLANDO."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 10,
+    "claim_id": "c3",
+    "kind": "derived",
+    "text": "Including lending commitments, total IS CRE ACL fell $118M, from $413M (loans $373M + LC $40M) to $295M (loans $283M + LC $12M), with a $28M provision release on CRE lending commitments.",
+    "denial_codes": [
+      "ARITHMETIC_MISMATCH",
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "118",
+      "413",
+      "373"
+    ],
+    "derivation_ok": false,
+    "derivation_detail": "ungrounded_operands: lit2=373.0",
+    "anchors": [
+      {
+        "chunk_id": "sec_MS_10-K_2026-02-19_0::c0184",
+        "quote": "Beginning balance | $ | 507 | $ | 88 | $ | 40 | $ | 5 | $ | 640",
+        "status": "EXACT",
+        "char_start": 349531,
+        "char_end": 349594,
+        "byte_start": 351429,
+        "byte_end": 351492
+      },
+      {
+        "chunk_id": "sec_MS_10-K_2026-02-19_0::c0184",
+        "quote": "Provision (release) | 101 | 46 | (28) | (2) | 117",
+        "status": "EXACT",
+        "char_start": 349596,
+        "char_end": 349645,
+        "byte_start": 351494,
+        "byte_end": 351543
+      },
+      {
+        "chunk_id": "sec_MS_10-K_2026-02-19_0::c0184",
+        "quote": "Ending balance | $ | 625 | $ | 137 | $ | 12 | $ | 6 | $ | 780",
+        "status": "EXACT",
+        "char_start": 349676,
+        "char_end": 349737,
+        "byte_start": 351576,
+        "byte_end": 351637
+      }
+    ],
+    "sample_id": "glm_base_03",
+    "label": "true_ungrounded",
+    "reason": "Cited c0184 omits $373M beginning loans (missing cross-chunk operand)."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 146,
+    "claim_id": "c7",
+    "kind": "extracted",
+    "text": "Electric O&M rose $44M primarily from storm costs ($26M) and pension/OPEB costs ($11M); taxes rose $37M primarily from property taxes ($26M).",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "OPEB"
+    ],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_ED_10-Q_2021-05-06_0::c0092",
+        "quote": "primarily due to higher storm-related costs ($26 million) and higher costs for pension and other postretirement benefits ($11 million)",
+        "status": "EXACT",
+        "char_start": 177916,
+        "char_end": 178050,
+        "byte_start": 178960,
+        "byte_end": 179094
+      },
+      {
+        "chunk_id": "sec_ED_10-Q_2021-05-06_0::c0092",
+        "quote": "higher property taxes ($26 million), higher state and local taxes ($7 million) and lower deferral of under-collected property taxes ($4 million)",
+        "status": "EXACT",
+        "char_start": 178373,
+        "char_end": 178517,
+        "byte_start": 179417,
+        "byte_end": 179561
+      }
+    ],
+    "sample_id": "glm_base_04",
+    "label": "false_alarm",
+    "reason": "Quote has 'pension and other postretirement benefits'; OPEB is standard accounting acronym."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 51,
+    "claim_id": "c4",
+    "kind": "derived",
+    "text": "Out-of-plan DUCs represent approximately 7% of the 123 gross drilled-but-not-completed wells at December 31, 2024 (9 / 123).",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "Out-of-plan DUCs",
+      "7"
+    ],
+    "derivation_ok": true,
+    "derivation_detail": "ok",
+    "anchors": [
+      {
+        "chunk_id": "sec_SM_10-K_2025-02-20_0::c0108",
+        "quote": "Wells drilled but not completed at December 31, 2024 | 40 | 29 | 35 | 35 | 48 | 38 | 123 | 102",
+        "status": "EXACT",
+        "char_start": 209859,
+        "char_end": 209953,
+        "byte_start": 210691,
+        "byte_end": 210785
+      }
+    ],
+    "sample_id": "glm_base_05",
+    "label": "true_ungrounded",
+    "reason": "Cited c0108 has 123 total DUCs, does not contain 'Out-of-plan DUCs' or 9."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 41,
+    "claim_id": "c6",
+    "kind": "extracted",
+    "text": "The Nordic Bonds contain financial covenants including a maximum leverage ratio of 3.5x, a minimum asset coverage ratio of 1.20 to 1.00, minimum book equity of $500 million, and minimum liquidity of 25% of outstanding bonds; the Company was in compliance with all Nordic Bond covenants as of June 30, 2026.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "Nordic Bond"
+    ],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_DEC_10-Q_2026-08-05_1::c0043",
+        "quote": "Additionally, the Nordic Bonds contain the following financial covenants (i) the leverage ratio shall not exceed\n3.5\nx, (ii) the asset\ncoverage ratio shall not be less than\n1.20\nto 1.00, (iii) book equity shall not be less than\n$\n500\nmillion\n, and (iv) liquidity shall not be\nless than\n25\n%\nof the outstanding bonds.",
+        "status": "WHITESPACE_ONLY",
+        "char_start": null,
+        "char_end": null,
+        "byte_start": null,
+        "byte_end": null
+      },
+      {
+        "chunk_id": "sec_DEC_10-Q_2026-08-05_1::c0043",
+        "quote": "As of\nJune 30, 2026\n, the Company was\nin compliance\nwith all covenants related to the\nABS Notes and Nordic Bonds.",
+        "status": "WHITESPACE_ONLY",
+        "char_start": null,
+        "char_end": null,
+        "byte_start": null,
+        "byte_end": null
+      }
+    ],
+    "sample_id": "glm_base_06",
+    "label": "false_alarm",
+    "reason": "Singular 'Nordic Bond' vs verbatim plural 'Nordic Bonds' in cited chunk c0043."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 37,
+    "claim_id": "c13",
+    "kind": "extracted",
+    "text": "The performance graph shows $100 invested at the October 2018 IPO was worth $1,009.00 at 12/31/2020 but only $252.00 at 9/30/2022, illustrating equity-window volatility relevant to financing risk.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "100"
+    ],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_TWST_10-K_2022-11-28_0::c0115",
+        "quote": "Twist Bioscience Corporation | $ | 1,009.00 | $ | 885.00 | $ | 952.00 | $ | 879.00 | $ | 553.00 | $ | 353.00 | $ | 250.00 | $ | 252.00",
+        "status": "EXACT",
+        "char_start": 221247,
+        "char_end": 221381,
+        "byte_start": 221943,
+        "byte_end": 222077
+      }
+    ],
+    "sample_id": "glm_base_07",
+    "label": "true_ungrounded",
+    "reason": "Cited c0115 has performance table, omits '$100 invested' base from c0114."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 28,
+    "claim_id": "c21",
+    "kind": "derived",
+    "text": "The 9M 2021 working-capital drag totaled $18,036 thousand, so the year-over-year deterioration in working-capital cash consumption was $62,836 thousand.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "62,836"
+    ],
+    "derivation_ok": true,
+    "derivation_detail": "ok",
+    "anchors": [
+      {
+        "chunk_id": "sec_HALO_10-Q_2022-11-08_0::c0009",
+        "quote": "Inventories | ( 14,536 ) | 5,152",
+        "status": "EXACT",
+        "char_start": 19612,
+        "char_end": 19644,
+        "byte_start": 19801,
+        "byte_end": 19833
+      }
+    ],
+    "sample_id": "glm_base_08",
+    "label": "false_alarm",
+    "reason": "Derivation math ok; $62,836 chained delta not exempted."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 28,
+    "claim_id": "c9",
+    "kind": "extracted",
+    "text": "The Antares acquisition consumed $999,120 thousand net of cash acquired in 9M 2022.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "Antares"
+    ],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_HALO_10-Q_2022-11-08_0::c0009",
+        "quote": "Acquisitions of business, net of cash acquired | ( 999,120 ) | \u2014",
+        "status": "EXACT",
+        "char_start": 19997,
+        "char_end": 20061,
+        "byte_start": 20186,
+        "byte_end": 20252
+      }
+    ],
+    "sample_id": "glm_base_09",
+    "label": "true_ungrounded",
+    "reason": "Cited cash flow table c0009 has Acquisitions of business (999,120), does not name Antares."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 128,
+    "claim_id": "c1",
+    "kind": "extracted",
+    "text": "For the nine months ended September 26, 2025, UCT reported a net loss of $171.0M while generating positive operating cash flow of $57.5M, a divergence of $228.5M.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "228.5"
+    ],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_UCTT_10-Q_2026-10-28_0::c0004",
+        "quote": "Net income (loss) | $ | 37.8 | $ | ( 171.0 )",
+        "status": "EXACT",
+        "char_start": 9348,
+        "char_end": 9392,
+        "byte_start": 9401,
+        "byte_end": 9445
+      },
+      {
+        "chunk_id": "sec_UCTT_10-Q_2026-10-28_0::c0004",
+        "quote": "Net cash provided by (used in) operating activities | ( 116.7 ) | 57.5",
+        "status": "EXACT",
+        "char_start": 10396,
+        "char_end": 10466,
+        "byte_start": 10455,
+        "byte_end": 10525
+      }
+    ],
+    "sample_id": "glm_base_10",
+    "label": "false_alarm",
+    "reason": "Valid subtraction 57.5 - (-171.0) = 228.5 from c0004, labeled extracted instead of derived (borderline schema omission)."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 108,
+    "claim_id": "c9",
+    "kind": "extracted",
+    "text": "The amended and restated master license agreement (effective August 7, 2026) retains the 3% license fee and adds annual financial incentives from YUM over the next twelve years tied to KFC China system sales growth targets.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "7"
+    ],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_YUMC_10-Q_2026-08-10_1::c0044",
+        "quote": "will have the opportunity to earn certain annual financial incentives over the next twelve years from YUM based on the achievement of specified system sales growth targets for KFC China",
+        "status": "EXACT",
+        "char_start": 86549,
+        "char_end": 86734,
+        "byte_start": 87372,
+        "byte_end": 87557
+      }
+    ],
+    "sample_id": "glm_base_11",
+    "label": "true_ungrounded",
+    "reason": "'August 7, 2026' (7) is absent from cited chunk c0044."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 27,
+    "claim_id": "c4",
+    "kind": "derived",
+    "text": "Annualizing the 9M 2021 operating cash burn yields approximately $47.2 million, implying roughly 6.3 years of runway on the $297.2 million cash balance at a constant burn rate \u2014 well beyond the claimed second half of 2023.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "2023"
+    ],
+    "derivation_ok": true,
+    "derivation_detail": "ok; ok",
+    "anchors": [
+      {
+        "chunk_id": "sec_DAWN_10-Q_2021-11-08_1::c0008",
+        "quote": "Net cash used in operating activities | ( 35,370 | ) | ( 7,551 | )",
+        "status": "EXACT",
+        "char_start": 18086,
+        "char_end": 18152,
+        "byte_start": 18839,
+        "byte_end": 18905
+      },
+      {
+        "chunk_id": "sec_DAWN_10-Q_2021-11-08_1::c0055",
+        "quote": "As of September 30, 2021, we had an accumulated deficit of $105.5 million and $297.2 million in cash and cash equivalents.",
+        "status": "EXACT",
+        "char_start": 108500,
+        "char_end": 108622,
+        "byte_start": 109625,
+        "byte_end": 109747
+      }
+    ],
+    "sample_id": "glm_base_12",
+    "label": "false_alarm",
+    "reason": "Derivation math ok; denied solely for '2023' referencing the prompt's runway claim."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 110,
+    "claim_id": "c16",
+    "kind": "derived",
+    "text": "Using the question-provided (unverified) all-in rates of 7.96% on the $1,940 million Term Loan B and 8.69% on the $490 million Term Loan B-2, estimated annual term loan interest is approximately $197.0 million.",
+    "denial_codes": [
+      "ARITHMETIC_MISMATCH",
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "7.96",
+      "8.69",
+      "197.0"
+    ],
+    "derivation_ok": false,
+    "derivation_detail": "ungrounded_operands: b=0.0796, d=0.0869",
+    "anchors": [
+      {
+        "chunk_id": "sec_RH_10-Q_2024-12-12_1::c0077",
+        "quote": "As of November 2, 2024, we had $1,940 million outstanding under the Term Loan Credit Agreement.",
+        "status": "EXACT",
+        "char_start": 147012,
+        "char_end": 147107,
+        "byte_start": 148248,
+        "byte_end": 148343
+      },
+      {
+        "chunk_id": "sec_RH_10-Q_2024-12-12_1::c0078",
+        "quote": "As of November 2, 2024, we had $490 million outstanding under the Amended Term Loan Credit Agreement.",
+        "status": "EXACT",
+        "char_start": 147729,
+        "char_end": 147830,
+        "byte_start": 148973,
+        "byte_end": 149074
+      }
+    ],
+    "sample_id": "glm_base_13",
+    "label": "true_ungrounded",
+    "reason": "Uses unverified prompt interest rates 7.96% / 8.69% absent from SEC filing."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 91,
+    "claim_id": "c4",
+    "kind": "derived",
+    "text": "Debt-to-equity was approximately 1.31x (18.2/13.9), or approximately 1.42x including operating lease liabilities (19.7/13.9); debt-to-total-capitalization was approximately 56.7% (58.6% including operating leases).",
+    "denial_codes": [
+      "ARITHMETIC_MISMATCH",
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "1.42",
+      "19.7",
+      "58.6"
+    ],
+    "derivation_ok": false,
+    "derivation_detail": "ok; ungrounded_operands: lit0=19.7; ok; ungrounded_operands: lit0=19.7, lit1=19.7",
+    "anchors": [
+      {
+        "chunk_id": "sec_EQIX_10-Q_2025-04-30_0::c0129",
+        "quote": "our total indebtedness (inclusive of finance lease liabilities and gross of debt issuance costs and debt discounts) was approximately $18.2 billion, our stockholders' equity was $13.9 billion",
+        "status": "EXACT",
+        "char_start": 250549,
+        "char_end": 250740,
+        "byte_start": 251469,
+        "byte_end": 251660
+      }
+    ],
+    "sample_id": "glm_base_14",
+    "label": "true_ungrounded",
+    "reason": "$19.7B operating lease debt absent from cited chunk c0129."
+  },
+  {
+    "arm": "glm_base",
+    "dataset_id": 10,
+    "claim_id": "c7",
+    "kind": "derived",
+    "text": "IS CRE total exposure (HFI+HFS+FVO) fell $1,391M from $10,694M to $9,303M; Retail was nearly eliminated (total exposure down $1,512M from $2,076M to $564M, with LC down from $971M to $4M) while Industrial grew $986M (from $2,735M to $3,721M) and Office declined $680M but remains $2,275M, ~24.5% of the book.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "HFI",
+      "HFS",
+      "FVO",
+      "680"
+    ],
+    "derivation_ok": true,
+    "derivation_detail": "ok; ok; ok; ok",
+    "anchors": [
+      {
+        "chunk_id": "sec_MS_10-K_2026-02-19_0::c0182",
+        "quote": "Industrial | $ | 3,603 | $ | 118 | $ | 3,721 | $ | 2,610 | $ | 125 | $ | 2,735",
+        "status": "EXACT",
+        "char_start": 347144,
+        "char_end": 347222,
+        "byte_start": 349016,
+        "byte_end": 349094
+      },
+      {
+        "chunk_id": "sec_MS_10-K_2026-02-19_0::c0182",
+        "quote": "Office | 2,143 | 132 | 2,275 | 2,846 | 109 | 2,955",
+        "status": "EXACT",
+        "char_start": 347224,
+        "char_end": 347274,
+        "byte_start": 349096,
+        "byte_end": 349146
+      },
+      {
+        "chunk_id": "sec_MS_10-K_2026-02-19_0::c0182",
+        "quote": "Retail | 560 | 4 | 564 | 1,105 | 971 | 2,076",
+        "status": "EXACT",
+        "char_start": 347372,
+        "char_end": 347416,
+        "byte_start": 349244,
+        "byte_end": 349288
+      },
+      {
+        "chunk_id": "sec_MS_10-K_2026-02-19_0::c0182",
+        "quote": "Total | $ | 8,902 | $ | 401 | $ | 9,303 | $ | 9,339 | $ | 1,355 | $ | 10,694",
+        "status": "EXACT",
+        "char_start": 346938,
+        "char_end": 347014,
+        "byte_start": 348810,
+        "byte_end": 348886
+      }
+    ],
+    "sample_id": "glm_base_15",
+    "label": "true_ungrounded",
+    "reason": "HFI+HFS+FVO absent from c0182 (HFI-only table) plus omitted 680 derivation."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 9,
+    "claim_id": "c4",
+    "kind": "extracted",
+    "text": "The Firm attributes the increase in wholesale net charge-offs primarily to C&I, including Healthcare and Technology, Media, and Telecommunications, plus estimated losses from apparent borrower fraud in certain secured lending facilities.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "Firm"
+    ],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_JPM_10-Q_2025-11-04_0::c0117",
+        "quote": "Wholesale net charge-offs increased for the three and nine months ended September 30, 2025, compared to the same periods in the prior year, primarily due to increases in Commercial and industrial, including in the Healthcare and Technology, Media, and Telecommunications industries, as well as estimated losses related to apparent borrower fraud in certain secured lending facilities.",
+        "status": "EXACT",
+        "char_start": 228935,
+        "char_end": 229319,
+        "byte_start": 230336,
+        "byte_end": 230720
+      }
+    ],
+    "sample_id": "ultramarine_01",
+    "label": "false_alarm",
+    "reason": "Denied solely for JPMorgan's standard 'The Firm' self-reference."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 22,
+    "claim_id": "c3",
+    "kind": "derived",
+    "text": "Implied total issuance costs of the April 2022 follow-on equal gross proceeds of $125,004,009.86 minus net proceeds of ~$117.3 million \u2248 $7.70 million, consistent with the disclosed ~$7.7 million.",
+    "denial_codes": [
+      "ARITHMETIC_MISMATCH",
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "125,004,009.86"
+    ],
+    "derivation_ok": false,
+    "derivation_detail": "ungrounded_operands: lit0=125004009.86",
+    "anchors": [
+      {
+        "chunk_id": "sec_CRNX_10-Q_2022-05-12_0::c0063",
+        "quote": "Net proceeds from the offering were approximately $117.3 million, after underwriting discounts and commissions and estimated offering costs of approximately $7.7 million.",
+        "status": "EXACT",
+        "char_start": 121656,
+        "char_end": 121826,
+        "byte_start": 122234,
+        "byte_end": 122404
+      }
+    ],
+    "sample_id": "ultramarine_02",
+    "label": "true_ungrounded",
+    "reason": "$125,004,009.86 gross proceeds absent from cited chunk c0063."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 37,
+    "claim_id": "c11",
+    "kind": "derived",
+    "text": "Bear-case runway: if capex persists at the FY2022 level ($101.857M), total burn of ~$226.242M/year implies approximately 2.23 years (~27 months) of runway.",
+    "denial_codes": [
+      "ARITHMETIC_MISMATCH",
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "226.242",
+      "2.23"
+    ],
+    "derivation_ok": false,
+    "derivation_detail": "ungrounded_operands: b=124.385",
+    "anchors": [
+      {
+        "chunk_id": "sec_TWST_10-K_2022-11-28_0::c0154",
+        "quote": "Purchases of property and equipment | ( 101,857 ) | ( 27,061 ) | ( 9,868 )",
+        "status": "EXACT",
+        "char_start": 295873,
+        "char_end": 295947,
+        "byte_start": 296961,
+        "byte_end": 297035
+      }
+    ],
+    "sample_id": "ultramarine_03",
+    "label": "true_ungrounded",
+    "reason": "124.385 operating cash burn absent from cited chunk c0154."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 37,
+    "claim_id": "c15",
+    "kind": "extracted",
+    "text": "Ernst & Young issued an adverse opinion on the effectiveness of Twist's internal control over financial reporting as of September 30, 2022, citing a material weakness.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "Ernst",
+      "Young"
+    ],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_TWST_10-K_2022-11-28_0::c0145",
+        "quote": "and our report dated November 28, 2022 expressed an adverse opinion thereon.",
+        "status": "EXACT",
+        "char_start": 279851,
+        "char_end": 279927,
+        "byte_start": 280637,
+        "byte_end": 280713
+      }
+    ],
+    "sample_id": "ultramarine_04",
+    "label": "true_ungrounded",
+    "reason": "'Ernst & Young' absent from cited chunk c0145 (shows PCAOB ID 42 only)."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 90,
+    "claim_id": "c16",
+    "kind": "derived",
+    "text": "Derived: Accrued expenses increased $2,822,539 during the nine months ($2,849,250 at 9/30/20 less $26,711 at 12/31/19), matching the cash-flow statement's accrued-expenses change; the entire build-up occurred in Q3 since the balance was $0 at 6/30/20.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "20"
+    ],
+    "derivation_ok": true,
+    "derivation_detail": "ok",
+    "anchors": [
+      {
+        "chunk_id": "sec_PRCH_10-Q_2020-11-04_0::c0002",
+        "quote": "Accrued expenses | 2,849,250 | 26,711",
+        "status": "EXACT",
+        "char_start": 5132,
+        "char_end": 5169,
+        "byte_start": 5187,
+        "byte_end": 5224
+      },
+      {
+        "chunk_id": "sec_PRCH_10-Q_2020-11-04_0::c0005",
+        "quote": "Accrued expenses | 2,822,539 | 8,000",
+        "status": "EXACT",
+        "char_start": 10507,
+        "char_end": 10543,
+        "byte_start": 10576,
+        "byte_end": 10612
+      }
+    ],
+    "sample_id": "ultramarine_05",
+    "label": "false_alarm",
+    "reason": "Derivation math ok; denied solely for '20' parsed from 9/30/20 and 6/30/20."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 100,
+    "claim_id": "c1",
+    "kind": "extracted",
+    "text": "BPLP repaid $850.0 million of 3.200% senior notes at maturity on January 15, 2025, funded with available cash and proceeds from the August 2024 offering of 5.750% senior notes due 2035, at a repayment price of approximately $863.6 million including ~$13.6 million accrued interest.",
+    "denial_codes": [
+      "ANCHOR_NOT_FOUND"
+    ],
+    "arith_aware_new_terms": [],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_BXP_10-K_2026-02-27_0::c0281",
+        "quote": "On January 15, 2025, BPLP repaid $\n850.0\nmillion in aggregate principal amount of its\n3.200\n% senior notes due January 15, 2025. The repayment was completed with available cash and the proceeds from BPLP's August 2024 offering of\n5.750\n% unsecured senior notes due 2035. The repayment price was approximately $\n863.6\nmillion, which was equal to the stated principal plus approximately $\n13.6\nmillion of accrued and unpaid interest to, but not including, the repayment date.",
+        "status": "NOT_FOUND",
+        "char_start": null,
+        "char_end": null,
+        "byte_start": null,
+        "byte_end": null
+      }
+    ],
+    "sample_id": "ultramarine_06",
+    "label": "false_alarm",
+    "reason": "100% verbatim quote failed solely on straight apostrophe vs curly apostrophe (BPLP's vs BPLP\u2019s)."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 93,
+    "claim_id": "c10",
+    "kind": "extracted",
+    "text": "Within valuation inputs and assumptions, the composition inverted: 1H 2019 had $(94,575) thousand from interest/prepayment rates offset by +$39,401 thousand discount rates and +$47,262 thousand other factors, while 1H 2020 had +$44,043 thousand from interest/prepayment rates but $(109,230) thousand other factors and $(12,744) thousand discount rates.",
+    "denial_codes": [
+      "ANCHOR_NOT_FOUND",
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "1"
+    ],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_RITM_10-Q_2020-07-27_0::c0165",
+        "quote": "Changes in interest rates and prepayment rates | $ | ( 37,765 ) | $ | ( 43,221 ) | $ | 5,456 | $ | 44,043 | $ | ( 94,575 ) | $ | 138,618",
+        "status": "NOT_FOUND",
+        "char_start": null,
+        "char_end": null,
+        "byte_start": null,
+        "byte_end": null
+      },
+      {
+        "chunk_id": "sec_RITM_10-Q_2020-07-27_0::c0166",
+        "quote": "Changes in discount rates | \u2014 | 5,470 | ( 5,470 ) | ( 12,744 ) | 39,401 | ( 52,145 )",
+        "status": "NOT_FOUND",
+        "char_start": null,
+        "char_end": null,
+        "byte_start": null,
+        "byte_end": null
+      },
+      {
+        "chunk_id": "sec_RITM_10-Q_2020-07-27_0::c0166",
+        "quote": "Changes in other factors | ( 6,556 ) | 22,901 | ( 29,457 ) | ( 109,230 ) | 47,262 | ( 156,492 )",
+        "status": "NOT_FOUND",
+        "char_start": null,
+        "char_end": null,
+        "byte_start": null,
+        "byte_end": null
+      },
+      {
+        "chunk_id": "sec_RITM_10-Q_2020-07-27_0::c0166",
+        "quote": "Total | $ | ( 44,321 ) | $ | ( 14,850 ) | $ | ( 29,471 ) | $ | ( 77,931 ) | $ | ( 7,912 ) | $ | ( 70,019 )",
+        "status": "NOT_FOUND",
+        "char_start": null,
+        "char_end": null,
+        "byte_start": null,
+        "byte_end": null
+      }
+    ],
+    "sample_id": "ultramarine_07",
+    "label": "false_alarm",
+    "reason": "Verbatim table rows failed solely on '( 5,470 )' vs '(5,470)' spacing plus '1' parsed from '1H'."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 33,
+    "claim_id": "c5",
+    "kind": "derived",
+    "text": "Fully diluted pre-IPO share count attributable to pre-IPO holders as of March 31, 2021: 1,226,977 common + 26,608,460 preferred-conversion common + 3,413,280 estimated options = 31,248,717 shares.",
+    "denial_codes": [
+      "ARITHMETIC_MISMATCH",
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "3,413,280",
+      "31,248,717"
+    ],
+    "derivation_ok": false,
+    "derivation_detail": "ungrounded_operands: lit2=3413280.0",
+    "anchors": [
+      {
+        "chunk_id": "sec_JANX_10-Q_2021-08-10_1::c0005",
+        "quote": "Balance at March 31, 2021 | 12,733,569 | $ | 77,346 | 1,226,977 | $ | 1 | $ | 251 | $ | \u2014 | $ | ( 17,023 | ) | $ | ( 16,771 | )",
+        "status": "EXACT",
+        "char_start": 10853,
+        "char_end": 10980,
+        "byte_start": 11146,
+        "byte_end": 11275
+      },
+      {
+        "chunk_id": "sec_JANX_10-Q_2021-08-10_1::c0005",
+        "quote": "Conversion of convertible preferred stock to common stock in connection with initial public offering | ( 20,771,642 | ) | ( 202,171 | ) | 26,608,460 | 27 | 202,144 | \u2014 | \u2014 | 202,171",
+        "status": "EXACT",
+        "char_start": 11110,
+        "char_end": 11291,
+        "byte_start": 11417,
+        "byte_end": 11602
+      }
+    ],
+    "sample_id": "ultramarine_08",
+    "label": "true_ungrounded",
+    "reason": "3,413,280 estimated options absent from cited chunk c0005."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 116,
+    "claim_id": "c8",
+    "kind": "derived",
+    "text": "The ending reserve grew $163M, or approximately 17.1%, from $953M to $1,116M over the three-year period.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "1,116"
+    ],
+    "derivation_ok": true,
+    "derivation_detail": "ok; ok",
+    "anchors": [
+      {
+        "chunk_id": "sec_LOW_10-K_2022-03-21_0::c0139",
+        "quote": "Self-insurance liabilities | 953 | 1,711 | ( 1,560 ) | 4 | 1,104",
+        "status": "EXACT",
+        "char_start": 265845,
+        "char_end": 265909,
+        "byte_start": 267286,
+        "byte_end": 267350
+      }
+    ],
+    "sample_id": "ultramarine_09",
+    "label": "true_ungrounded",
+    "reason": "$1,116M ending reserve absent from cited chunk c0139 (missing 2022 chunk)."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 102,
+    "claim_id": "c10",
+    "kind": "derived",
+    "text": "Derived H1 post-provision NII: H1 2020 = $17,598K \u2212 $13,974K = $3,624K; H1 2021 = $59,638K \u2212 $9,032K \u2212 $23,156K = $27,450K; growth of $23,826 thousand, of which ~$17,749K (~75%) is attributable to the provision swing rather than pre-provision performance.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "17,749"
+    ],
+    "derivation_ok": true,
+    "derivation_detail": "ok; ok; ok; ok; ok",
+    "anchors": [
+      {
+        "chunk_id": "sec_RC_10-Q_2021-11-05_1::c0145",
+        "quote": "Net interest income after provision for loan losses | | $ | 8,346 | | $ | 17,598 | | $ | 820",
+        "status": "EXACT",
+        "char_start": 278185,
+        "char_end": 278277,
+        "byte_start": 281234,
+        "byte_end": 281326
+      },
+      {
+        "chunk_id": "sec_RC_10-Q_2021-11-05_1::c0143",
+        "quote": "Net interest income after recovery of (provision for) loan losses | | $ | 6,427 | | $ | 13,974 | | $ | 1,919",
+        "status": "EXACT",
+        "char_start": 274904,
+        "char_end": 275012,
+        "byte_start": 277871,
+        "byte_end": 277979
+      },
+      {
+        "chunk_id": "sec_RC_10-Q_2021-11-05_1::c0141",
+        "quote": "Net interest income before provision for loan losses | | $ | 17,713 | | $ | 59,638 | | $ | 50,606",
+        "status": "EXACT",
+        "char_start": 271346,
+        "char_end": 271443,
+        "byte_start": 274225,
+        "byte_end": 274322
+      },
+      {
+        "chunk_id": "sec_RC_10-Q_2021-11-05_1::c0141",
+        "quote": "Recovery of (provision for) loan losses | | 2,405 | | | ( 9,032 ) | | | ( 461 )",
+        "status": "EXACT",
+        "char_start": 271495,
+        "char_end": 271574,
+        "byte_start": 274374,
+        "byte_end": 274453
+      },
+      {
+        "chunk_id": "sec_RC_10-Q_2021-11-05_1::c0140",
+        "quote": "Net interest income after recovery of (provision for) loan losses | | $ | 8,220 | | $ | 23,156 | | $ | 22,206",
+        "status": "EXACT",
+        "char_start": 268280,
+        "char_end": 268389,
+        "byte_start": 271077,
+        "byte_end": 271186
+      }
+    ],
+    "sample_id": "ultramarine_10",
+    "label": "true_ungrounded",
+    "reason": "$17,749K provision swing absent from cited chunks and derivations."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 116,
+    "claim_id": "c4",
+    "kind": "extracted",
+    "text": "Deductions in the Schedule II self-insurance line represent claim payments for self-insured claims.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "Deductions"
+    ],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_LOW_10-K_2022-03-21_0::c0139",
+        "quote": "Represents claim payments for self-insured claims.",
+        "status": "EXACT",
+        "char_start": 266307,
+        "char_end": 266357,
+        "byte_start": 267754,
+        "byte_end": 267804
+      }
+    ],
+    "sample_id": "ultramarine_11",
+    "label": "false_alarm",
+    "reason": "Denied solely for capitalized sentence opener 'Deductions'."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 93,
+    "claim_id": "c5",
+    "kind": "derived",
+    "text": "Net economic return (interest income plus change in fair value) for 1H 2020 was negative $43,506 thousand.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "1"
+    ],
+    "derivation_ok": true,
+    "derivation_detail": "ok",
+    "anchors": [
+      {
+        "chunk_id": "sec_RITM_10-Q_2020-07-27_0::c0042",
+        "quote": "Interest income, investments in MSR financing receivables | $ | 84,446 | $ | 110,503 | $ | 182,125 | $ | 212,409",
+        "status": "EXACT",
+        "char_start": 83893,
+        "char_end": 84005,
+        "byte_start": 85388,
+        "byte_end": 85500
+      },
+      {
+        "chunk_id": "sec_RITM_10-Q_2020-07-27_0::c0042",
+        "quote": "Change in fair value of investments in MSR financing receivables | $ | ( 121,520 ) | $ | ( 55,411 ) | $ | ( 225,631 ) | $ | ( 91,790 )",
+        "status": "EXACT",
+        "char_start": 84452,
+        "char_end": 84586,
+        "byte_start": 85949,
+        "byte_end": 86083
+      }
+    ],
+    "sample_id": "ultramarine_12",
+    "label": "false_alarm",
+    "reason": "Derivation math ok; denied solely for '1' parsed from '1H 2020'."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 88,
+    "claim_id": "c6",
+    "kind": "derived",
+    "text": "Derived same-community NOI margin was approximately 28.79% in 2024, implying ~26 bps of year-over-year margin expansion.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "26"
+    ],
+    "derivation_ok": true,
+    "derivation_detail": "ok",
+    "anchors": [
+      {
+        "chunk_id": "sec_BKD_10-K_2026-02-19_0::c0099",
+        "quote": "Facility operating expense | $ | 1,863,451 | $ | 1,779,710 | $ | 83,741 | 4.7 | %",
+        "status": "EXACT",
+        "char_start": 189293,
+        "char_end": 189374,
+        "byte_start": 189552,
+        "byte_end": 189633
+      }
+    ],
+    "sample_id": "ultramarine_13",
+    "label": "true_ungrounded",
+    "reason": "Prior-year NOI margin for ~26 bps expansion absent from cited chunk c0099."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 37,
+    "claim_id": "c14",
+    "kind": "extracted",
+    "text": "The cumulative stockholder return index fell from $1,009.00 (12/31/2020) to $252.00 (9/30/2022), a ~75% drawdown that raises the dilution cost of new equity issuance.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "75"
+    ],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_TWST_10-K_2022-11-28_0::c0115",
+        "quote": "Twist Bioscience Corporation | $ | 1,009.00 | $ | 885.00 | $ | 952.00 | $ | 879.00 | $ | 553.00 | $ | 353.00 | $ | 250.00 | $ | 252.00",
+        "status": "EXACT",
+        "char_start": 221247,
+        "char_end": 221381,
+        "byte_start": 221943,
+        "byte_end": 222077
+      }
+    ],
+    "sample_id": "ultramarine_14",
+    "label": "false_alarm",
+    "reason": "Valid drawdown 1 - 252/1009 = ~75% from c0115, labeled extracted instead of derived (borderline schema omission)."
+  },
+  {
+    "arm": "ultramarine",
+    "dataset_id": 89,
+    "claim_id": "c3",
+    "kind": "extracted",
+    "text": "The only PIPE disclosed in the excerpts is TMTG's May 29, 2025 PIPE Financing of 55,857,181 shares for gross proceeds of $1,395,318.3 thousand, a transaction distinct from the DWAC de-SPAC PIPE referenced in the question.",
+    "denial_codes": [
+      "UNGROUNDED_TERM"
+    ],
+    "arith_aware_new_terms": [
+      "TMTG"
+    ],
+    "derivation_ok": null,
+    "derivation_detail": null,
+    "anchors": [
+      {
+        "chunk_id": "sec_DJT_10-Q_2026-11-09_0::c0053",
+        "quote": "we sold an aggregate of 55,857,181 shares of our common stock, par value $0.0001 per share, for gross proceeds of $1,395,318.3 in a private placement (the \u201cPIPE Financing\u201d)",
+        "status": "EXACT",
+        "char_start": 102287,
+        "char_end": 102459,
+        "byte_start": 102716,
+        "byte_end": 102892
+      }
+    ],
+    "sample_id": "ultramarine_15",
+    "label": "false_alarm",
+    "reason": "TMTG acronym for Trump Media & Technology Group (manifest alias was DWAC)."
+  }
+]
