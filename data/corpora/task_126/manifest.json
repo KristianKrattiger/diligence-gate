@@ -1,0 +1,41 @@
+{
+  "dataset_id": 126,
+  "issuer_query": "EVTC",
+  "cik": "0001559865",
+  "ticker": "EVTC",
+  "docs": [
+    {
+      "doc_id": "sec_EVTC_10-K_2022-02-25_0",
+      "cik": "0001559865",
+      "issuer": "EVTC",
+      "form": "10-K",
+      "filing_date": "2022-02-25",
+      "report_date": "2021-12-31",
+      "accession_number": "0001559865-22-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559865/000155986522000007/evtc-20211231.htm",
+      "fetched_at": "2026-12-01T05:02:57.467686+00:00",
+      "raw_sha256": "0e2ec2e94f21e511d8305602801f8c8c39dff79676962dffe2eac671b4625f25",
+      "text_sha256": "957be1551ba754470231f94fe486f84b635bda23ba3725c1fbf4907bf59d875d",
+      "text_chars": 363545,
+      "local_text_path": "corpora\\task_126\\text\\sec_EVTC_10-K_2022-02-25_0.txt"
+    },
+    {
+      "doc_id": "sec_EVTC_10-K_2021-03-01_1",
+      "cik": "0001559865",
+      "issuer": "EVTC",
+      "form": "10-K",
+      "filing_date": "2021-03-01",
+      "report_date": "2020-12-31",
+      "accession_number": "0001559865-21-000009",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559865/000155986521000009/evtc-20201231.htm",
+      "fetched_at": "2026-12-01T05:02:58.206191+00:00",
+      "raw_sha256": "6040ad3cf7dcdf1b777e13e2fe6130d0f4efe6c75827b412e94686a0030862e9",
+      "text_sha256": "2bb1d1847d138ee2fadc9b348ab45b2e9b153f63c6391a4f6729bdd614b87808",
+      "text_chars": 368058,
+      "local_text_path": "corpora\\task_126\\text\\sec_EVTC_10-K_2021-03-01_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 384,
+  "chunks_sha256": "e3eafae87bb98cdec96bea5fa22c977ee5cba51d26887d78ea9cfa4a485fc115"
+}

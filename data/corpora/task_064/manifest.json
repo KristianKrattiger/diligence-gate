@@ -1,0 +1,41 @@
+{
+  "dataset_id": 64,
+  "issuer_query": "Boeing",
+  "cik": "0000012927",
+  "ticker": "BA",
+  "docs": [
+    {
+      "doc_id": "sec_BA_10-K_2022-01-31_0",
+      "cik": "0000012927",
+      "issuer": "Boeing",
+      "form": "10-K",
+      "filing_date": "2022-01-31",
+      "report_date": "2021-12-31",
+      "accession_number": "0000012927-22-000010",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000010/ba-20211231.htm",
+      "fetched_at": "2026-12-01T05:02:08.780908+00:00",
+      "raw_sha256": "044c2404c07c650cafa1f725830cf8ef54cb38445c19c910f21e23ff96fc00b7",
+      "text_sha256": "378727a4dfd095c7f77b01dca9967b975c12487b16385875e1b4a4f52b94f445",
+      "text_chars": 439108,
+      "local_text_path": "corpora\\task_064\\text\\sec_BA_10-K_2022-01-31_0.txt"
+    },
+    {
+      "doc_id": "sec_BA_10-Q_2021-04-28_1",
+      "cik": "0000012927",
+      "issuer": "Boeing",
+      "form": "10-Q",
+      "filing_date": "2021-04-28",
+      "report_date": "2021-03-31",
+      "accession_number": "0000012927-21-000040",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292721000040/ba-20210331.htm",
+      "fetched_at": "2026-12-01T05:02:09.965056+00:00",
+      "raw_sha256": "219fd87d97518ac653a67cb60fcc1800ad453ea60c0e2899eca994687cdd3a2c",
+      "text_sha256": "97ffcf288aa84598fe32fa68282b322414d55c980ba037f0a930538baaff3b4d",
+      "text_chars": 167801,
+      "local_text_path": "corpora\\task_064\\text\\sec_BA_10-Q_2021-04-28_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 316,
+  "chunks_sha256": "e146e92ee30b75cda163bc39fda9037380a97132b86a5ddbbb343b25431c33e8"
+}

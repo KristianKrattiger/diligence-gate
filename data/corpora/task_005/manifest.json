@@ -1,0 +1,41 @@
+{
+  "dataset_id": 5,
+  "issuer_query": "Univest Financial",
+  "cik": "0000102212",
+  "ticker": "UVSP",
+  "docs": [
+    {
+      "doc_id": "sec_UVSP_10-Q_2023-11-01_0",
+      "cik": "0000102212",
+      "issuer": "Univest Financial",
+      "form": "10-Q",
+      "filing_date": "2023-11-01",
+      "report_date": "2023-09-30",
+      "accession_number": "0000102212-23-000062",
+      "url": "https://www.sec.gov/Archives/edgar/data/102212/000010221223000062/uvsp-20230930.htm",
+      "fetched_at": "2026-12-01T05:00:51.424338+00:00",
+      "raw_sha256": "e1ae210fd0343910195dac1311e641eab86b67f814601f17f04ceaf04c2c177f",
+      "text_sha256": "25458673c08daf6500597cdd5b67e19a77a74f025740a0961102927f21a3c2c1",
+      "text_chars": 195048,
+      "local_text_path": "corpora\\task_005\\text\\sec_UVSP_10-Q_2023-11-01_0.txt"
+    },
+    {
+      "doc_id": "sec_UVSP_10-Q_2023-05-02_1",
+      "cik": "0000102212",
+      "issuer": "Univest Financial",
+      "form": "10-Q",
+      "filing_date": "2023-05-02",
+      "report_date": "2023-03-31",
+      "accession_number": "0000102212-23-000038",
+      "url": "https://www.sec.gov/Archives/edgar/data/102212/000010221223000038/uvsp-20230331.htm",
+      "fetched_at": "2026-12-01T05:00:53.025061+00:00",
+      "raw_sha256": "b7e2a51228a1384c76c59d04b9d829596e09168e09334147166f5898390fcbac",
+      "text_sha256": "f365d51430515db26c9c497e79a55c7b67819d439a4726225d3272c0bc214b44",
+      "text_chars": 169723,
+      "local_text_path": "corpora\\task_005\\text\\sec_UVSP_10-Q_2023-05-02_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 187,
+  "chunks_sha256": "d49175024b4fdbda31a2f21d20e14a8b8038b169bd45df9034752cf75cb42483"
+}

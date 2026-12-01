@@ -1,0 +1,41 @@
+{
+  "dataset_id": 95,
+  "issuer_query": "AGNC",
+  "cik": "0001423689",
+  "ticker": "AGNC",
+  "docs": [
+    {
+      "doc_id": "sec_AGNC_10-Q_2022-11-07_0",
+      "cik": "0001423689",
+      "issuer": "AGNC",
+      "form": "10-Q",
+      "filing_date": "2022-11-07",
+      "report_date": "2022-09-30",
+      "accession_number": "0001423689-22-000076",
+      "url": "https://www.sec.gov/Archives/edgar/data/1423689/000142368922000076/agnc-20220930.htm",
+      "fetched_at": "2026-12-01T05:25:15.377361+00:00",
+      "raw_sha256": "6f9242e003dd2d51371090480f7ac3b2e087303bd388a033d53efdd5ee9856c5",
+      "text_sha256": "42ee780a9654cec2978e85c1597cc479f12004d8f182c5bf7399d3197a5b55b3",
+      "text_chars": 188996,
+      "local_text_path": "corpora\\task_095\\text\\sec_AGNC_10-Q_2022-11-07_0.txt"
+    },
+    {
+      "doc_id": "sec_AGNC_10-Q_2022-05-09_1",
+      "cik": "0001423689",
+      "issuer": "AGNC",
+      "form": "10-Q",
+      "filing_date": "2022-05-09",
+      "report_date": "2022-03-31",
+      "accession_number": "0001423689-22-000028",
+      "url": "https://www.sec.gov/Archives/edgar/data/1423689/000142368922000028/agnc-20220331.htm",
+      "fetched_at": "2026-12-01T05:25:16.004011+00:00",
+      "raw_sha256": "99552f93049dc6999defcc0e231fcd08748678f2fbfac4d63e95ef35944e630e",
+      "text_sha256": "879a22c0fdb74e9de03fb131e8ac885ca4dc82dc56edf14c72cd97eb2d7e11a8",
+      "text_chars": 176575,
+      "local_text_path": "corpora\\task_095\\text\\sec_AGNC_10-Q_2022-05-09_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 189,
+  "chunks_sha256": "212a8b52c8901eb2f4def99bf862d902f454d3c5f6919d37fec7b56e7c965f61"
+}

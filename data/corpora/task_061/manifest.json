@@ -1,0 +1,41 @@
+{
+  "dataset_id": 61,
+  "issuer_query": "Textron",
+  "cik": "0000217346",
+  "ticker": "TXT",
+  "docs": [
+    {
+      "doc_id": "sec_TXT_10-K_2021-02-19_0",
+      "cik": "0000217346",
+      "issuer": "Textron",
+      "form": "10-K",
+      "filing_date": "2021-02-19",
+      "report_date": "2021-01-02",
+      "accession_number": "0000217346-21-000019",
+      "url": "https://www.sec.gov/Archives/edgar/data/217346/000021734621000019/txt-20210102.htm",
+      "fetched_at": "2026-12-01T05:24:34.879068+00:00",
+      "raw_sha256": "463e6b954a01fd7349177ae9942d84e6fbe6d79c5f36c714ded18e561888d098",
+      "text_sha256": "e309aeedf6b477a4a06ffb840220b9f535353b53ed78a5da1d63cde53ad7f38b",
+      "text_chars": 316241,
+      "local_text_path": "corpora\\task_061\\text\\sec_TXT_10-K_2021-02-19_0.txt"
+    },
+    {
+      "doc_id": "sec_TXT_10-K_2020-02-25_1",
+      "cik": "0000217346",
+      "issuer": "Textron",
+      "form": "10-K",
+      "filing_date": "2020-02-25",
+      "report_date": "2020-01-04",
+      "accession_number": "0001104659-20-024773",
+      "url": "https://www.sec.gov/Archives/edgar/data/217346/000110465920024773/txt-20200104x10k00cfc1.htm",
+      "fetched_at": "2026-12-01T05:24:35.991754+00:00",
+      "raw_sha256": "4cd6e9a404308e365e1eda73d4965879ace3f1f8210ba1e53c654db335fbad9f",
+      "text_sha256": "b7ab35391e0851c0b3dda8582d921add8b6e336701a94fa2dedff80ea7ea0cf9",
+      "text_chars": 324592,
+      "local_text_path": "corpora\\task_061\\text\\sec_TXT_10-K_2020-02-25_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 333,
+  "chunks_sha256": "5f69079e978697e311a11535e90714b90b3e863371f9be07574f279a00e6c88d"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 70,
+  "issuer_query": "Core & Main",
+  "cik": "0001856525",
+  "ticker": "CNM",
+  "docs": [
+    {
+      "doc_id": "sec_CNM_10-K_2024-03-19_0",
+      "cik": "0001856525",
+      "issuer": "Core & Main",
+      "form": "10-K",
+      "filing_date": "2024-03-19",
+      "report_date": "2024-01-28",
+      "accession_number": "0001856525-24-000036",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856525/000185652524000036/cnm-20240128.htm",
+      "fetched_at": "2026-12-01T05:24:44.850710+00:00",
+      "raw_sha256": "f60294a798ed26a111b3302e4262d30eaacd29dcd2f7e898130fb84722bea0f0",
+      "text_sha256": "49116f7a382cf42a17f4d3378a7e282b2e982f5ba2d9817565e043c3fd36b126",
+      "text_chars": 402603,
+      "local_text_path": "corpora\\task_070\\text\\sec_CNM_10-K_2024-03-19_0.txt"
+    },
+    {
+      "doc_id": "sec_CNM_10-Q_2024-06-04_1",
+      "cik": "0001856525",
+      "issuer": "Core & Main",
+      "form": "10-Q",
+      "filing_date": "2024-06-04",
+      "report_date": "2024-04-28",
+      "accession_number": "0001856525-24-000072",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856525/000185652524000072/cnm-20240428.htm",
+      "fetched_at": "2026-12-01T05:24:45.238890+00:00",
+      "raw_sha256": "f08638a64742b884db8e857724b6ede22238f6771ab114c1d51a030ce00f2d48",
+      "text_sha256": "7f1f0763aa653fb79d48d5977adf5bbf79990cec85b00c4c322dbd3cfae948a5",
+      "text_chars": 120344,
+      "local_text_path": "corpora\\task_070\\text\\sec_CNM_10-Q_2024-06-04_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 270,
+  "chunks_sha256": "1346f8123340867ace44d7785ea0b7279798ccb691a4f971979e0e6a641838c1"
+}

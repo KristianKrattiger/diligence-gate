@@ -1,0 +1,41 @@
+{
+  "dataset_id": 103,
+  "issuer_query": "Regency Centers",
+  "cik": "0000910606",
+  "ticker": "REG",
+  "docs": [
+    {
+      "doc_id": "sec_REG_10-Q_2025-05-02_0",
+      "cik": "0000910606",
+      "issuer": "Regency Centers",
+      "form": "10-Q",
+      "filing_date": "2025-05-02",
+      "report_date": "2025-03-31",
+      "accession_number": "0000950170-25-062596",
+      "url": "https://www.sec.gov/Archives/edgar/data/910606/000095017025062596/reg-20250331.htm",
+      "fetched_at": "2026-12-01T05:25:18.393939+00:00",
+      "raw_sha256": "db0b493c91b413d6d7c9a0912f48fe2106e3853df68aac847a458c4604a13875",
+      "text_sha256": "e735354694d7803342658b272c082864b83a900cf26c695b8d5c339c2c52e397",
+      "text_chars": 165964,
+      "local_text_path": "corpora\\task_103\\text\\sec_REG_10-Q_2025-05-02_0.txt"
+    },
+    {
+      "doc_id": "sec_REG_10-Q_2024-05-03_1",
+      "cik": "0000910606",
+      "issuer": "Regency Centers",
+      "form": "10-Q",
+      "filing_date": "2024-05-03",
+      "report_date": "2024-03-31",
+      "accession_number": "0000950170-24-052749",
+      "url": "https://www.sec.gov/Archives/edgar/data/910606/000095017024052749/reg-20240331.htm",
+      "fetched_at": "2026-12-01T05:25:19.481459+00:00",
+      "raw_sha256": "13bfafc23fadd364ed5f8473be0fb10b5072f18ab458a1fb55c140d3af620646",
+      "text_sha256": "21aad787fe8ce91837fba04371f29a5458c4c325574faf01af5419784d61b3ce",
+      "text_chars": 161477,
+      "local_text_path": "corpora\\task_103\\text\\sec_REG_10-Q_2024-05-03_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 170,
+  "chunks_sha256": "10c3235df15263b033cbd359ef009e746a1c9f175fdca4737621711e6b30b49a"
+}

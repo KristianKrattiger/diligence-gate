@@ -1,0 +1,41 @@
+{
+  "dataset_id": 129,
+  "issuer_query": "Micron",
+  "cik": "0000723125",
+  "ticker": "MU",
+  "docs": [
+    {
+      "doc_id": "sec_MU_10-K_2021-10-08_0",
+      "cik": "0000723125",
+      "issuer": "Micron",
+      "form": "10-K",
+      "filing_date": "2021-10-08",
+      "report_date": "2021-09-02",
+      "accession_number": "0000723125-21-000065",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312521000065/mu-20210902.htm",
+      "fetched_at": "2026-12-01T05:03:03.029134+00:00",
+      "raw_sha256": "e7682156802a91822da25bfae9b172b1df2a985f41bd00a38648e15d93292c87",
+      "text_sha256": "6832601d1daf4465ef9b506cf0690053c7ac159cc83303bb49064193b1669d79",
+      "text_chars": 331954,
+      "local_text_path": "corpora\\task_129\\text\\sec_MU_10-K_2021-10-08_0.txt"
+    },
+    {
+      "doc_id": "sec_MU_10-Q_2021-04-01_1",
+      "cik": "0000723125",
+      "issuer": "Micron",
+      "form": "10-Q",
+      "filing_date": "2021-04-01",
+      "report_date": "2021-03-04",
+      "accession_number": "0000723125-21-000032",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312521000032/mu-20210304.htm",
+      "fetched_at": "2026-12-01T05:03:03.720448+00:00",
+      "raw_sha256": "fc58ae4a071002356e38efb6176b352f8bbc8a29e458fb6e2fe960b7b7be8494",
+      "text_sha256": "94fa05c4bcfc3a0ed2f4d6c45b538f71e606eb5642118da486d4dc189ca279f5",
+      "text_chars": 198481,
+      "local_text_path": "corpora\\task_129\\text\\sec_MU_10-Q_2021-04-01_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 276,
+  "chunks_sha256": "f14709b353edc4fb31b9663b3fa442b9e8194bc1af0689e9c2d5a9aa89123a86"
+}

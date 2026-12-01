@@ -1,0 +1,41 @@
+{
+  "dataset_id": 54,
+  "issuer_query": "GLP",
+  "cik": "0001323468",
+  "ticker": "GLP",
+  "docs": [
+    {
+      "doc_id": "sec_GLP_10-K_2023-02-27_0",
+      "cik": "0001323468",
+      "issuer": "GLP",
+      "form": "10-K",
+      "filing_date": "2023-02-27",
+      "report_date": "2022-12-31",
+      "accession_number": "0001558370-23-002156",
+      "url": "https://www.sec.gov/Archives/edgar/data/1323468/000155837023002156/glp-20221231x10k.htm",
+      "fetched_at": "2026-12-01T05:01:47.335271+00:00",
+      "raw_sha256": "96376d09bf63ee7f882360f38e6227a03c4bc2dec9515991ed2e8c7d82b7360b",
+      "text_sha256": "9e5d3561cb339ee41f9a8a9a0ec2043701c5f24d037d227429e0d6882aff59c5",
+      "text_chars": 737854,
+      "local_text_path": "corpora\\task_054\\text\\sec_GLP_10-K_2023-02-27_0.txt"
+    },
+    {
+      "doc_id": "sec_GLP_10-Q_2022-05-06_1",
+      "cik": "0001323468",
+      "issuer": "GLP",
+      "form": "10-Q",
+      "filing_date": "2022-05-06",
+      "report_date": "2022-03-31",
+      "accession_number": "0001558370-22-007587",
+      "url": "https://www.sec.gov/Archives/edgar/data/1323468/000155837022007587/glp-20220331x10q.htm",
+      "fetched_at": "2026-12-01T05:01:48.292218+00:00",
+      "raw_sha256": "d1ec1988f1ae25c90ec04eff3092fc44a49c3538057339fd057651358fc91e3c",
+      "text_sha256": "9f8748868f1be866586d10edfbd28a4ddbb5e29b19b08284bc779e6a48a184c9",
+      "text_chars": 199423,
+      "local_text_path": "corpora\\task_054\\text\\sec_GLP_10-Q_2022-05-06_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 486,
+  "chunks_sha256": "a9a0eb2187df0db9688a2a9d386df503b61d28ad1df66e7e3b536a2d4164faf9"
+}

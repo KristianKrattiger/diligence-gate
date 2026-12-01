@@ -1,0 +1,41 @@
+{
+  "dataset_id": 77,
+  "issuer_query": "Agilon",
+  "cik": "0001831097",
+  "ticker": "AGL",
+  "docs": [
+    {
+      "doc_id": "sec_AGL_10-K_2022-03-03_0",
+      "cik": "0001831097",
+      "issuer": "Agilon",
+      "form": "10-K",
+      "filing_date": "2022-03-03",
+      "report_date": "2021-12-31",
+      "accession_number": "0000950170-22-002826",
+      "url": "https://www.sec.gov/Archives/edgar/data/1831097/000095017022002826/agl-20211231.htm",
+      "fetched_at": "2026-12-01T05:02:29.265243+00:00",
+      "raw_sha256": "dee52d761557d8c7f62ab93c4b49e7f395ec61d851de6e227c188d97b407c9c2",
+      "text_sha256": "9425b6cab4c7860f88a26e3c7617e5c532f8348ff7ae2f7c220f7532a0e1ca2b",
+      "text_chars": 490470,
+      "local_text_path": "corpora\\task_077\\text\\sec_AGL_10-K_2022-03-03_0.txt"
+    },
+    {
+      "doc_id": "sec_AGL_10-Q_2021-05-26_1",
+      "cik": "0001831097",
+      "issuer": "Agilon",
+      "form": "10-Q",
+      "filing_date": "2021-05-26",
+      "report_date": "2021-03-31",
+      "accession_number": "0001564590-21-030059",
+      "url": "https://www.sec.gov/Archives/edgar/data/1831097/000156459021030059/agl-10q_20210331.htm",
+      "fetched_at": "2026-12-01T05:02:30.531566+00:00",
+      "raw_sha256": "76e07324a32443588103ab8a4a62b2406347a5057dbeadfb296f0a28f79cd85b",
+      "text_sha256": "9093ee5679fcde20a7d0aa78bef0bc69974ae0f9c6a4f7f1d2bec7e8b1e64e16",
+      "text_chars": 125500,
+      "local_text_path": "corpora\\task_077\\text\\sec_AGL_10-Q_2021-05-26_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 323,
+  "chunks_sha256": "ed4d8ea884ff00a8669524988019c2787351a99c3663458ae775ae4926657c6d"
+}

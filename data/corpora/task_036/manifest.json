@@ -1,0 +1,41 @@
+{
+  "dataset_id": 36,
+  "issuer_query": "Syre",
+  "cik": "0001636282",
+  "ticker": "SYRE",
+  "docs": [
+    {
+      "doc_id": "sec_SYRE_10-K_2024-02-29_0",
+      "cik": "0001636282",
+      "issuer": "Syre",
+      "form": "10-K",
+      "filing_date": "2024-02-29",
+      "report_date": "2023-12-31",
+      "accession_number": "0001636282-24-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/1636282/000163628224000005/syre-20231231.htm",
+      "fetched_at": "2026-12-01T05:01:27.213228+00:00",
+      "raw_sha256": "e259322df97a21b196e1134c7620f3502c7fb1e415613100f7c8ab45022db970",
+      "text_sha256": "b8e3d04a4329d7759e67aef6ba9e753e37db57469a12c5359a1bc4b22d137662",
+      "text_chars": 575896,
+      "local_text_path": "corpora\\task_036\\text\\sec_SYRE_10-K_2024-02-29_0.txt"
+    },
+    {
+      "doc_id": "sec_SYRE_10-Q_2023-05-11_1",
+      "cik": "0001636282",
+      "issuer": "Syre",
+      "form": "10-Q",
+      "filing_date": "2023-05-11",
+      "report_date": "2023-03-31",
+      "accession_number": "0000950170-23-020825",
+      "url": "https://www.sec.gov/Archives/edgar/data/1636282/000095017023020825/agle-20230331.htm",
+      "fetched_at": "2026-12-01T05:01:27.812466+00:00",
+      "raw_sha256": "47484afe3049384502d7e2c24dae7425c836dbfec9d86a97a44ede1156ca6b5e",
+      "text_sha256": "580843e26ea35c1137c9ee380ee642ed0de88e4006b1f234a78d09c576212c0d",
+      "text_chars": 140620,
+      "local_text_path": "corpora\\task_036\\text\\sec_SYRE_10-Q_2023-05-11_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 370,
+  "chunks_sha256": "f76d8ec15a6544e7bf1dcf70dbb88c276e723841965618fe49efefe843d6b0ba"
+}

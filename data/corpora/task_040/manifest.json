@@ -1,0 +1,41 @@
+{
+  "dataset_id": 40,
+  "issuer_query": "CVR Energy",
+  "cik": "0001376139",
+  "ticker": "CVI",
+  "docs": [
+    {
+      "doc_id": "sec_CVI_10-K_2021-02-23_0",
+      "cik": "0001376139",
+      "issuer": "CVR Energy",
+      "form": "10-K",
+      "filing_date": "2021-02-23",
+      "report_date": "2020-12-31",
+      "accession_number": "0001376139-21-000021",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613921000021/cvi-20201231.htm",
+      "fetched_at": "2026-12-01T05:24:18.556267+00:00",
+      "raw_sha256": "f588819be7fd39f0ee9927a2d88f92062e04ea194ad2fe4c6664aa7f1a4a2eae",
+      "text_sha256": "fd7f9995c1810a25c5c48e239868af42c24ccc5f881b85f9f3430281a6858445",
+      "text_chars": 402443,
+      "local_text_path": "corpora\\task_040\\text\\sec_CVI_10-K_2021-02-23_0.txt"
+    },
+    {
+      "doc_id": "sec_CVI_10-Q_2020-05-07_1",
+      "cik": "0001376139",
+      "issuer": "CVR Energy",
+      "form": "10-Q",
+      "filing_date": "2020-05-07",
+      "report_date": "2020-03-31",
+      "accession_number": "0001376139-20-000034",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613920000034/cvi-20200331.htm",
+      "fetched_at": "2026-12-01T05:24:19.106069+00:00",
+      "raw_sha256": "4fe707c0092f6bfc3125cf88e4c76b52d1b3a8d83d52f5e5081c3aff0c930c12",
+      "text_sha256": "6b4c41bc07b0ec0c64182a0bed13ec7c1e620d58ac2f9dfbf0f3abb52be50d40",
+      "text_chars": 142134,
+      "local_text_path": "corpora\\task_040\\text\\sec_CVI_10-Q_2020-05-07_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 290,
+  "chunks_sha256": "6bbcfb347bcf2834a574e022a0eac6ce01897484b7af715c2b0c1bcdb2abca23"
+}

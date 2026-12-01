@@ -1,0 +1,41 @@
+{
+  "dataset_id": 23,
+  "issuer_query": "Sema4",
+  "cik": "0001818331",
+  "ticker": "WGS",
+  "docs": [
+    {
+      "doc_id": "sec_WGS_10-K_2023-03-16_0",
+      "cik": "0001818331",
+      "issuer": "Sema4",
+      "form": "10-K",
+      "filing_date": "2023-03-16",
+      "report_date": "2022-12-31",
+      "accession_number": "0001818331-23-000024",
+      "url": "https://www.sec.gov/Archives/edgar/data/1818331/000181833123000024/wgs-20221231.htm",
+      "fetched_at": "2026-12-01T05:24:03.958448+00:00",
+      "raw_sha256": "a63b9040094653aa4ce85393f92f377931a4524c649e1822e81350ab4a3b6cf4",
+      "text_sha256": "30d3a3d2069e0ced07cddce1614608e7d96de1f96b155e1f5d0b32cb74f9bbc6",
+      "text_chars": 567085,
+      "local_text_path": "corpora\\task_023\\text\\sec_WGS_10-K_2023-03-16_0.txt"
+    },
+    {
+      "doc_id": "sec_WGS_10-K_2021-03-30_1",
+      "cik": "0001818331",
+      "issuer": "Sema4",
+      "form": "10-K",
+      "filing_date": "2021-03-30",
+      "report_date": "2020-12-31",
+      "accession_number": "0001213900-21-018697",
+      "url": "https://www.sec.gov/Archives/edgar/data/1818331/000121390021018697/f10k2020_cmlifesciences.htm",
+      "fetched_at": "2026-12-01T05:24:04.939900+00:00",
+      "raw_sha256": "858865f26f4bc5c2b8df0d22095bcab98ac7b85a0d79c096440380f6c9f01952",
+      "text_sha256": "2c3dc72ced92d4c3f5167406cafa65a50df9cc8c80a566a83d03775f544d573f",
+      "text_chars": 337038,
+      "local_text_path": "corpora\\task_023\\text\\sec_WGS_10-K_2021-03-30_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 475,
+  "chunks_sha256": "b4084ae54d08e8be8186859c34e4a1c004456625d23b760a60b96cfc05d962c9"
+}

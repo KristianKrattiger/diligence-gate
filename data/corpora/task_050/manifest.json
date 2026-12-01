@@ -1,0 +1,41 @@
+{
+  "dataset_id": 50,
+  "issuer_query": "Magnolia",
+  "cik": "0001698990",
+  "ticker": "MGY",
+  "docs": [
+    {
+      "doc_id": "sec_MGY_10-K_2025-02-19_0",
+      "cik": "0001698990",
+      "issuer": "Magnolia",
+      "form": "10-K",
+      "filing_date": "2025-02-19",
+      "report_date": "2024-12-31",
+      "accession_number": "0001698990-25-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/1698990/000169899025000006/mgy-20241231.htm",
+      "fetched_at": "2026-12-01T05:24:28.252607+00:00",
+      "raw_sha256": "e10ffb9a0fe142ab4cebbd1fb84a2546f4bf7a3952f7fc501ec3c352bcb8d92f",
+      "text_sha256": "ebca5b2cdff131e2f78bafaa31c38ab1ceda28db074f24e90e324f400a8c2f17",
+      "text_chars": 327315,
+      "local_text_path": "corpora\\task_050\\text\\sec_MGY_10-K_2025-02-19_0.txt"
+    },
+    {
+      "doc_id": "sec_MGY_10-K_2024-02-15_1",
+      "cik": "0001698990",
+      "issuer": "Magnolia",
+      "form": "10-K",
+      "filing_date": "2024-02-15",
+      "report_date": "2023-12-31",
+      "accession_number": "0001698990-24-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1698990/000169899024000011/mgy-20231231.htm",
+      "fetched_at": "2026-12-01T05:24:28.832228+00:00",
+      "raw_sha256": "66f1ed8f76201d0a00c68ceebec017096d24086e23eb2f3c6ce3d0e1263d4e76",
+      "text_sha256": "e3063005ed243f0c71695e58205fb6653cd241ec3af4b6e8aeeb456c1ea805c3",
+      "text_chars": 326737,
+      "local_text_path": "corpora\\task_050\\text\\sec_MGY_10-K_2024-02-15_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 340,
+  "chunks_sha256": "93e950ba5918894152a114ebd704854f7a277f03c48852f2ab6ae59f3246d7d2"
+}

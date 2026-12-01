@@ -1,0 +1,41 @@
+{
+  "dataset_id": 124,
+  "issuer_query": "Paycom",
+  "cik": "0001590955",
+  "ticker": "PAYC",
+  "docs": [
+    {
+      "doc_id": "sec_PAYC_10-Q_2025-08-07_0",
+      "cik": "0001590955",
+      "issuer": "Paycom",
+      "form": "10-Q",
+      "filing_date": "2025-08-07",
+      "report_date": "2025-06-30",
+      "accession_number": "0001590955-25-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/1590955/000159095525000005/payc-20250630.htm",
+      "fetched_at": "2026-12-01T05:25:28.719818+00:00",
+      "raw_sha256": "9f7934a5c4ed8b3822575d42b6a927495148ffd0ab77468535c6296278294683",
+      "text_sha256": "5ae87dad0fa90e6e5e1436c972343c4951fc044876e97a095ec8dfe8989f6839",
+      "text_chars": 129101,
+      "local_text_path": "corpora\\task_124\\text\\sec_PAYC_10-Q_2025-08-07_0.txt"
+    },
+    {
+      "doc_id": "sec_PAYC_10-Q_2025-05-08_1",
+      "cik": "0001590955",
+      "issuer": "Paycom",
+      "form": "10-Q",
+      "filing_date": "2025-05-08",
+      "report_date": "2025-03-31",
+      "accession_number": "0000950170-25-066910",
+      "url": "https://www.sec.gov/Archives/edgar/data/1590955/000095017025066910/payc-20250331.htm",
+      "fetched_at": "2026-12-01T05:25:30.019111+00:00",
+      "raw_sha256": "39d6dcd446a8ead5eeef90c912c6d65844dc7280cb5bacc319ec77c551eb5210",
+      "text_sha256": "51bc043eba922c3db9fcd3f68fe4caba385ca1952955df61364c99b258b7585a",
+      "text_chars": 118440,
+      "local_text_path": "corpora\\task_124\\text\\sec_PAYC_10-Q_2025-05-08_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 130,
+  "chunks_sha256": "7d4223de757d292275a7064ce4ef192d9ee56430ea1358a8c711252fcc9c1494"
+}

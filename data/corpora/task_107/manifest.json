@@ -1,0 +1,41 @@
+{
+  "dataset_id": 107,
+  "issuer_query": "Tripadvisor",
+  "cik": "0001526520",
+  "ticker": "TRIP",
+  "docs": [
+    {
+      "doc_id": "sec_TRIP_10-Q_2026-05-07_0",
+      "cik": "0001526520",
+      "issuer": "Tripadvisor",
+      "form": "10-Q",
+      "filing_date": "2026-05-07",
+      "report_date": "2026-03-31",
+      "accession_number": "0001193125-26-210297",
+      "url": "https://www.sec.gov/Archives/edgar/data/1526520/000119312526210297/trip-20260331.htm",
+      "fetched_at": "2026-12-01T05:02:51.351169+00:00",
+      "raw_sha256": "1d60def37c563d142cfe7fb34dcecf6da1e766660352d068c481f702a4deed59",
+      "text_sha256": "7ec34bb7f0169e039f4db15df0d37ee9259bd66f3165ffefa46771298a88db9b",
+      "text_chars": 143043,
+      "local_text_path": "corpora\\task_107\\text\\sec_TRIP_10-Q_2026-05-07_0.txt"
+    },
+    {
+      "doc_id": "sec_TRIP_10-Q_2026-08-06_1",
+      "cik": "0001526520",
+      "issuer": "Tripadvisor",
+      "form": "10-Q",
+      "filing_date": "2026-08-06",
+      "report_date": "2026-06-30",
+      "accession_number": "0001193125-26-336693",
+      "url": "https://www.sec.gov/Archives/edgar/data/1526520/000119312526336693/trip-20260630.htm",
+      "fetched_at": "2026-12-01T05:02:52.288504+00:00",
+      "raw_sha256": "dfce166b3b8eddc216afd9e0bcea458a90a037bb9c7d977542ae3647143ecfaa",
+      "text_sha256": "eacb94181c29461eb23d537a856f0190482a81517371d76d8d53bcd6e08181a8",
+      "text_chars": 178496,
+      "local_text_path": "corpora\\task_107\\text\\sec_TRIP_10-Q_2026-08-06_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 166,
+  "chunks_sha256": "09776c63dcd0922bafce840206d4fa564fb00075da221aaaf908d19b93f3b13f"
+}

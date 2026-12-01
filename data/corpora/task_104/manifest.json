@@ -1,0 +1,41 @@
+{
+  "dataset_id": 104,
+  "issuer_query": "Camping",
+  "cik": "0001669779",
+  "ticker": "CWH",
+  "docs": [
+    {
+      "doc_id": "sec_CWH_10-K_2025-02-28_0",
+      "cik": "0001669779",
+      "issuer": "Camping",
+      "form": "10-K",
+      "filing_date": "2025-02-28",
+      "report_date": "2024-12-31",
+      "accession_number": "0001558370-25-001939",
+      "url": "https://www.sec.gov/Archives/edgar/data/1669779/000155837025001939/cwh-20241231x10k.htm",
+      "fetched_at": "2026-12-01T05:02:47.253143+00:00",
+      "raw_sha256": "009e39f108ed960f539a41332a5e95131ab5f519509e4e19a7151df2355072f9",
+      "text_sha256": "8b4b392e5d45983269ba7e1dd39b62e62c05969171c0cdf6f0489fc89b259a7f",
+      "text_chars": 635818,
+      "local_text_path": "corpora\\task_104\\text\\sec_CWH_10-K_2025-02-28_0.txt"
+    },
+    {
+      "doc_id": "sec_CWH_10-K_2023-02-23_1",
+      "cik": "0001669779",
+      "issuer": "Camping",
+      "form": "10-K",
+      "filing_date": "2023-02-23",
+      "report_date": "2022-12-31",
+      "accession_number": "0001558370-23-001813",
+      "url": "https://www.sec.gov/Archives/edgar/data/1669779/000155837023001813/cwh-20221231x10k.htm",
+      "fetched_at": "2026-12-01T05:02:48.960904+00:00",
+      "raw_sha256": "e9b96251a59c505cdc0881d4215cd9602182112b30c80765a39451a5a30c32ed",
+      "text_sha256": "62d220b89a2fb88b61638347a1e642040203946392030d66c78c3b59612cdb85",
+      "text_chars": 565755,
+      "local_text_path": "corpora\\task_104\\text\\sec_CWH_10-K_2023-02-23_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 624,
+  "chunks_sha256": "248331dd4e50bc4f1d255e84c1dd08d2607a94dc57875e2d1e5aad5629ad7cfe"
+}

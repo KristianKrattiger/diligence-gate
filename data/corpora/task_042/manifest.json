@@ -1,0 +1,41 @@
+{
+  "dataset_id": 42,
+  "issuer_query": "EQT",
+  "cik": "0000033213",
+  "ticker": "EQT",
+  "docs": [
+    {
+      "doc_id": "sec_EQT_10-Q_2025-07-23_0",
+      "cik": "0000033213",
+      "issuer": "EQT",
+      "form": "10-Q",
+      "filing_date": "2025-07-23",
+      "report_date": "2025-06-30",
+      "accession_number": "0000033213-25-000033",
+      "url": "https://www.sec.gov/Archives/edgar/data/33213/000003321325000033/eqt-20250630.htm",
+      "fetched_at": "2026-12-01T05:01:31.982217+00:00",
+      "raw_sha256": "d7042d5b0e4fbb8b9e5a02c308302300db13f5d9006021d67e7bcf21005a0047",
+      "text_sha256": "5a18c94490b7dc5f36f5ffb7970efa54831319314194a31ad06ee7507fe0e5df",
+      "text_chars": 197936,
+      "local_text_path": "corpora\\task_042\\text\\sec_EQT_10-Q_2025-07-23_0.txt"
+    },
+    {
+      "doc_id": "sec_EQT_10-Q_2025-04-23_1",
+      "cik": "0000033213",
+      "issuer": "EQT",
+      "form": "10-Q",
+      "filing_date": "2025-04-23",
+      "report_date": "2025-03-31",
+      "accession_number": "0000033213-25-000023",
+      "url": "https://www.sec.gov/Archives/edgar/data/33213/000003321325000023/eqt-20250331.htm",
+      "fetched_at": "2026-12-01T05:01:32.486329+00:00",
+      "raw_sha256": "a0169c46666f65a9995c41b93503fa73bbf6b1c439c137d06c13a55380de53c1",
+      "text_sha256": "3626513f19eaa062d3b0f8fd62551f989e87b4fb333caef6913911f7d8505ab0",
+      "text_chars": 160485,
+      "local_text_path": "corpora\\task_042\\text\\sec_EQT_10-Q_2025-04-23_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 189,
+  "chunks_sha256": "dec763786d25b39727bf5e8ed28ab618f581c8b10ff3bd0c72337d859d62ae6a"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 97,
+  "issuer_query": "ARMOUR Residential REIT",
+  "cik": "0001428205",
+  "ticker": "ARR",
+  "docs": [
+    {
+      "doc_id": "sec_ARR_10-K_2023-02-15_0",
+      "cik": "0001428205",
+      "issuer": "ARMOUR Residential REIT",
+      "form": "10-K",
+      "filing_date": "2023-02-15",
+      "report_date": "2022-12-31",
+      "accession_number": "0001428205-23-000032",
+      "url": "https://www.sec.gov/Archives/edgar/data/1428205/000142820523000032/arr-20221231.htm",
+      "fetched_at": "2026-12-01T05:02:36.303472+00:00",
+      "raw_sha256": "394c216935f4cf581f2cbb699321445f65a808ebfae527d5f2a40920e39b3233",
+      "text_sha256": "12438e8ca36b817737d522e5ee113fd3d30c5adc3c0c1636c8083ba9e328ce8f",
+      "text_chars": 372831,
+      "local_text_path": "corpora\\task_097\\text\\sec_ARR_10-K_2023-02-15_0.txt"
+    },
+    {
+      "doc_id": "sec_ARR_10-Q_2022-04-27_1",
+      "cik": "0001428205",
+      "issuer": "ARMOUR Residential REIT",
+      "form": "10-Q",
+      "filing_date": "2022-04-27",
+      "report_date": "2022-03-31",
+      "accession_number": "0001428205-22-000063",
+      "url": "https://www.sec.gov/Archives/edgar/data/1428205/000142820522000063/arr-20220331.htm",
+      "fetched_at": "2026-12-01T05:02:37.092104+00:00",
+      "raw_sha256": "55cfb61bbd4035e58794f3163a0d059a8845da1e3a00579a3cf12285bd0a14da",
+      "text_sha256": "31b21585405b4428b02a590222bf239a7f6e371202cdac297f6f5663115450d0",
+      "text_chars": 169807,
+      "local_text_path": "corpora\\task_097\\text\\sec_ARR_10-Q_2022-04-27_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 285,
+  "chunks_sha256": "7ec43d6882a2a10a13e26af72f5714cee4ef54701d33760b5231d8a115e0ff29"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 8,
+  "issuer_query": "HFWA",
+  "cik": "0001046025",
+  "ticker": "HFWA",
+  "docs": [
+    {
+      "doc_id": "sec_HFWA_10-K_2021-02-26_0",
+      "cik": "0001046025",
+      "issuer": "HFWA",
+      "form": "10-K",
+      "filing_date": "2021-02-26",
+      "report_date": "2020-12-31",
+      "accession_number": "0001046025-21-000012",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046025/000104602521000012/hfwa-20201231.htm",
+      "fetched_at": "2026-12-01T05:00:55.465375+00:00",
+      "raw_sha256": "aea8b048b81292ba5f3efe5ab903a54ad95048617133cd9fdb46ead961f8a78b",
+      "text_sha256": "2d3b871a93ea472710b30b50957aa5145d473a0dd0f16c2ff94467b791d1170e",
+      "text_chars": 557996,
+      "local_text_path": "corpora\\task_008\\text\\sec_HFWA_10-K_2021-02-26_0.txt"
+    },
+    {
+      "doc_id": "sec_HFWA_10-K_2020-02-28_1",
+      "cik": "0001046025",
+      "issuer": "HFWA",
+      "form": "10-K",
+      "filing_date": "2020-02-28",
+      "report_date": "2019-12-31",
+      "accession_number": "0001046025-20-000037",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046025/000104602520000037/hfwa-2019123110k.htm",
+      "fetched_at": "2026-12-01T05:00:57.836475+00:00",
+      "raw_sha256": "cb877757db0303e78773469c9db4d648e2cf30ea8f609ab32cf2b6445fa424f4",
+      "text_sha256": "b69e41d391d71e015573a2568284868a0acda08bc98c7ef02b602cc338187a91",
+      "text_chars": 483938,
+      "local_text_path": "corpora\\task_008\\text\\sec_HFWA_10-K_2020-02-28_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 535,
+  "chunks_sha256": "1894ac294b02485c7693afc2a01383e2a64bf460ff45bbc37f2eda2dc2adfb2f"
+}

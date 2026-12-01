@@ -1,0 +1,41 @@
+{
+  "dataset_id": 72,
+  "issuer_query": "Corebridge",
+  "cik": "0001889539",
+  "ticker": "CRBG",
+  "docs": [
+    {
+      "doc_id": "sec_CRBG_10-Q_2025-08-05_0",
+      "cik": "0001889539",
+      "issuer": "Corebridge",
+      "form": "10-Q",
+      "filing_date": "2025-08-05",
+      "report_date": "2025-06-30",
+      "accession_number": "0001889539-25-000053",
+      "url": "https://www.sec.gov/Archives/edgar/data/1889539/000188953925000053/crbg-20250630.htm",
+      "fetched_at": "2026-12-01T05:02:14.745977+00:00",
+      "raw_sha256": "55df092d9ccd771a3e5a264b50da6bf24afdc106611aa41ed9beab54801f3c66",
+      "text_sha256": "a9f22c3419a6785305b76b749c0332ab737d4d268c08c9c62f9e90f8114900d9",
+      "text_chars": 507323,
+      "local_text_path": "corpora\\task_072\\text\\sec_CRBG_10-Q_2025-08-05_0.txt"
+    },
+    {
+      "doc_id": "sec_CRBG_10-Q_2024-08-01_1",
+      "cik": "0001889539",
+      "issuer": "Corebridge",
+      "form": "10-Q",
+      "filing_date": "2024-08-01",
+      "report_date": "2024-06-30",
+      "accession_number": "0001889539-24-000030",
+      "url": "https://www.sec.gov/Archives/edgar/data/1889539/000188953924000030/crbg-20240630.htm",
+      "fetched_at": "2026-12-01T05:02:18.025198+00:00",
+      "raw_sha256": "2f5df90bd77405c945c00ac0ea338818b3ad48fc228c89f8bcea4f0ab216cfc3",
+      "text_sha256": "8cf80b0eb1f381cff675a43e6cc43c6fb2a9c821706b94f0a12db0b2b23a3d0d",
+      "text_chars": 534055,
+      "local_text_path": "corpora\\task_072\\text\\sec_CRBG_10-Q_2024-08-01_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 534,
+  "chunks_sha256": "43a7d907d45fc9388d5c24fa342740ff5f6333b31c7ec5578143e2bc7846cb14"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 144,
+  "issuer_query": "DTE Electric",
+  "cik": "0000028385",
+  "ticker": "DTE",
+  "docs": [
+    {
+      "doc_id": "sec_DTE_10-Q_2020-07-28_0",
+      "cik": "0000028385",
+      "issuer": "DTE Electric",
+      "form": "10-Q",
+      "filing_date": "2020-07-28",
+      "report_date": "2020-06-30",
+      "accession_number": "0000936340-20-000219",
+      "url": "https://www.sec.gov/Archives/edgar/data/28385/000093634020000219/dte-20200630.htm",
+      "fetched_at": "2026-12-01T05:25:38.587256+00:00",
+      "raw_sha256": "1222ecdf20b18d1cca6a8187b201d59dea214a1791988aa138c5711491b9f0d1",
+      "text_sha256": "449070fca8f4370393b7ae3f9585f911db31fb16eea6cf48bc80a044ebc6166f",
+      "text_chars": 266081,
+      "local_text_path": "corpora\\task_144\\text\\sec_DTE_10-Q_2020-07-28_0.txt"
+    },
+    {
+      "doc_id": "sec_DTE_10-Q_2020-04-28_1",
+      "cik": "0000028385",
+      "issuer": "DTE Electric",
+      "form": "10-Q",
+      "filing_date": "2020-04-28",
+      "report_date": "2020-03-31",
+      "accession_number": "0000936340-20-000171",
+      "url": "https://www.sec.gov/Archives/edgar/data/28385/000093634020000171/dteenergy2020033110q.htm",
+      "fetched_at": "2026-12-01T05:25:39.827971+00:00",
+      "raw_sha256": "47d72aa71f8b341070ee07898f80bf9e46a49d5fcde3639e5cbb548fba750069",
+      "text_sha256": "b340472782059390d547255bf52db427eee47db6fdc2d4e347d2e75159de6022",
+      "text_chars": 237548,
+      "local_text_path": "corpora\\task_144\\text\\sec_DTE_10-Q_2020-04-28_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 257,
+  "chunks_sha256": "0785391fe734cca3e80781f74cc2afdd40604f4586be0e9fe652ce1f84c48661"
+}

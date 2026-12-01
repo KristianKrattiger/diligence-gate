@@ -1,0 +1,41 @@
+{
+  "dataset_id": 145,
+  "issuer_query": "CPK",
+  "cik": "0000019745",
+  "ticker": "CPK",
+  "docs": [
+    {
+      "doc_id": "sec_CPK_10-Q_2023-05-03_0",
+      "cik": "0000019745",
+      "issuer": "CPK",
+      "form": "10-Q",
+      "filing_date": "2023-05-03",
+      "report_date": "2023-03-31",
+      "accession_number": "0001628280-23-015261",
+      "url": "https://www.sec.gov/Archives/edgar/data/19745/000162828023015261/cpk-20230331.htm",
+      "fetched_at": "2026-12-01T05:25:41.110858+00:00",
+      "raw_sha256": "59ede36b7611073e044cb702bb3b0c1bbc862311dc98dcccfd24bf1f46e6614a",
+      "text_sha256": "142f1e24b176280fc5c634a59297a79af0dbd8269851039299489403b877897e",
+      "text_chars": 173288,
+      "local_text_path": "corpora\\task_145\\text\\sec_CPK_10-Q_2023-05-03_0.txt"
+    },
+    {
+      "doc_id": "sec_CPK_10-Q_2022-05-03_1",
+      "cik": "0000019745",
+      "issuer": "CPK",
+      "form": "10-Q",
+      "filing_date": "2022-05-03",
+      "report_date": "2022-03-31",
+      "accession_number": "0001628280-22-012022",
+      "url": "https://www.sec.gov/Archives/edgar/data/19745/000162828022012022/cpk-20220331.htm",
+      "fetched_at": "2026-12-01T05:25:41.714651+00:00",
+      "raw_sha256": "70aae10af9cb5365e4a9907d8e322917221e4442df18cc6078a3d2c41b997f7c",
+      "text_sha256": "a5b546e19c889bec47be3669cae813ce1405f10c1dc29e7a48bd23b90eefa1cb",
+      "text_chars": 169333,
+      "local_text_path": "corpora\\task_145\\text\\sec_CPK_10-Q_2022-05-03_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 179,
+  "chunks_sha256": "1b80f924fda5c7d32c833820cc681ff9be9f1f349204f4163c7b7fa682a5de38"
+}

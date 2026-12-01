@@ -45,6 +45,49 @@ ISSUER_OVERRIDES: dict[str, dict[str, str]] = {
     "Dave Inc.": {"cik": "0001841408", "ticker": "DAVE"},
     "Rubicon Project": {"cik": "0001595974", "ticker": "MGNI"},  # Renamed Magnite Inc.
     "PG&E Corporation": {"cik": "0001004980", "ticker": "PCG"},
+    # Stage 2 test-split factual SEC CIK overrides (zero rubric inspection; audited in TEST_CORPUS_AUDIT.json)
+    "Webster Financial": {"cik": "0000801337", "ticker": "WBS"},
+    "Amicus Therapeutics": {"cik": "0001178879", "ticker": "FOLD"},
+    "CM Life Sciences": {"cik": "0001818331", "ticker": "WGS"},  # Merged -> Sema4 -> GeneDx Holdings
+    "Kiniksa": {"cik": "0001730430", "ticker": "KNSA"},
+    "Collegium Pharmaceutical": {"cik": "0001267565", "ticker": "COLL"},
+    "Sema4": {"cik": "0001818331", "ticker": "WGS"},  # Renamed GeneDx Holdings Corp.
+    "Agios": {"cik": "0001439222", "ticker": "AGIO"},
+    "Wave Life Sciences": {"cik": "0001631574", "ticker": "WVE"},
+    "Oasis Petroleum": {"cik": "0001486159", "ticker": "CHRD"},  # Merged -> Chord Energy Corp
+    "CVR Energy": {"cik": "0001376139", "ticker": "CVI"},
+    "Occidental Petroleum": {"cik": "0000797468", "ticker": "OXY"},
+    "Helix Energy Solutions": {"cik": "0000866829", "ticker": "HLX"},  # Renamed Hornbeck Offshore Services
+    "Patterson-UTI Energy": {"cik": "0000889900", "ticker": "PTEN"},
+    "Magnolia": {"cik": "0001698990", "ticker": "MGY"},  # Magnolia Oil & Gas Corp
+    "SLB": {"cik": "0000087347", "ticker": "SLB"},
+    "Comstock Resources": {"cik": "0000023194", "ticker": "CRK"},
+    "Textron": {"cik": "0000217346", "ticker": "TXT"},
+    "Federal Signal Corporation": {"cik": "0000277509", "ticker": "FSS"},
+    "Arcosa": {"cik": "0001739445", "ticker": "ACA"},
+    "Crane Company": {"cik": "0001944013", "ticker": "CR"},
+    "Wabtec": {"cik": "0000943452", "ticker": "WAB"},
+    "Core & Main": {"cik": "0001856525", "ticker": "CNM"},
+    "Corebridge Financial": {"cik": "0001889539", "ticker": "CRBG"},
+    "AFG": {"cik": "0001042046", "ticker": "AFG"},
+    "WM Outrigger Re": {"cik": "0000776867", "ticker": "WTM"},  # White Mountains Insurance Group
+    "DaVita": {"cik": "0000927066", "ticker": "DVA"},
+    "McKesson": {"cik": "0000927653", "ticker": "MCK"},
+    "AGNC": {"cik": "0001423689", "ticker": "AGNC"},
+    "Regency Centers": {"cik": "0000910606", "ticker": "REG"},
+    "Ralph Lauren": {"cik": "0001037038", "ticker": "RL"},
+    "American Eagle Outfitters": {"cik": "0000919012", "ticker": "AEO"},
+    "Restaurant Brands International": {"cik": "0001618756", "ticker": "QSR"},
+    "Paycom": {"cik": "0001590955", "ticker": "PAYC"},
+    "Datadog": {"cik": "0001561550", "ticker": "DDOG"},
+    "Unity": {"cik": "0001810806", "ticker": "U"},
+    "Sanmina": {"cik": "0000897723", "ticker": "SANM"},
+    "nLIGHT": {"cik": "0001124796", "ticker": "LASR"},
+    "DTE Electric": {"cik": "0000028385", "ticker": "DTE"},
+    "CPK": {"cik": "0000019745", "ticker": "CPK"},
+    "DTE Energy": {"cik": "0000936340", "ticker": "DTE"},
+    "Middlesex Water Company": {"cik": "0000066004", "ticker": "MSEX"},
+    "SJW Group": {"cik": "0000766829", "ticker": "HTO"},  # Renamed H2O America
 }
 
 STOPWORDS = {
@@ -67,9 +110,16 @@ def extract_years_from_query(query: str) -> list[int]:
 
 def extract_issuer_hint(query: str) -> str:
     """Heuristically extract the issuer name from a DiligenceBench query."""
+    matches: list[tuple[int, int, str]] = []
     for known in ISSUER_OVERRIDES:
-        if known.lower() in query.lower():
-            return known
+        # Word-boundary match (case-sensitive for short acronyms/common nouns, insensitive for multi-word names)
+        flags = 0 if len(known) <= 5 and " " not in known else re.IGNORECASE
+        m = re.search(r"(?<!\w)" + re.escape(known) + r"(?!\w)", query, flags=flags)
+        if m:
+            matches.append((m.start(), -len(known), known))
+    if matches:
+        matches.sort()
+        return matches[0][2]
     # Look for parenthetical ticker like "(PBH)" or possessive near start of query
     m = re.search(r"\b([A-Z][A-Za-z0-9&.\- ]{1,40}?)(?:'s|\u2019s)\b", query[:180])
     if m:

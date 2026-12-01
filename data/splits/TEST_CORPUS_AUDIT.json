@@ -1,0 +1,2185 @@
+{
+  "audited_utc": "2026-12-01T05:25:50.976964+00:00",
+  "test_split_count": 80,
+  "pinned_count": 80,
+  "source_missing_count": 0,
+  "pinned_rate": 1.0,
+  "wilson_95_ci": [
+    0.9542,
+    1.0
+  ],
+  "minimum_paired_floor_prereg": 65,
+  "meets_floor": true,
+  "wrong_cik_tasks_fixed": [
+    16,
+    21,
+    30,
+    38,
+    43,
+    45,
+    50,
+    58,
+    73,
+    136
+  ],
+  "source_missing_tasks": [],
+  "tasks": [
+    {
+      "dataset_id": 2,
+      "issuer_query": "JPMorgan",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000019617",
+      "ticker": "JPM",
+      "sec_tickers_title": "JPMORGAN CHASE & CO",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2026-11-03",
+        "2025-11-04"
+      ],
+      "report_dates": [
+        "2026-09-30",
+        "2025-09-30"
+      ],
+      "chunk_count": 696,
+      "chunks_sha256": "d8ea176fbf7de10b8f1a456f2cbc8996a9aeb1fa6c104aba84c70bd3df03f66a",
+      "failures": []
+    },
+    {
+      "dataset_id": 4,
+      "issuer_query": "Bank of America",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000070858",
+      "ticker": "BAC",
+      "sec_tickers_title": "BANK OF AMERICA CORP /DE/",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2026-02-25",
+        "2025-07-31"
+      ],
+      "report_dates": [
+        "2025-12-31",
+        "2025-06-30"
+      ],
+      "chunk_count": 716,
+      "chunks_sha256": "fda73650533e2f5461eead75a595b356adf1ee1152c5d257280a3bbc5cc97862",
+      "failures": []
+    },
+    {
+      "dataset_id": 5,
+      "issuer_query": "Univest Financial",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000102212",
+      "ticker": "UVSP",
+      "sec_tickers_title": "UNIVEST FINANCIAL Corp",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2023-11-01",
+        "2023-05-02"
+      ],
+      "report_dates": [
+        "2023-09-30",
+        "2023-03-31"
+      ],
+      "chunk_count": 187,
+      "chunks_sha256": "d49175024b4fdbda31a2f21d20e14a8b8038b169bd45df9034752cf75cb42483",
+      "failures": []
+    },
+    {
+      "dataset_id": 8,
+      "issuer_query": "HFWA",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001046025",
+      "ticker": "HFWA",
+      "sec_tickers_title": "HERITAGE FINANCIAL CORP /WA/",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2021-02-26",
+        "2020-02-28"
+      ],
+      "report_dates": [
+        "2020-12-31",
+        "2019-12-31"
+      ],
+      "chunk_count": 535,
+      "chunks_sha256": "1894ac294b02485c7693afc2a01383e2a64bf460ff45bbc37f2eda2dc2adfb2f",
+      "failures": []
+    },
+    {
+      "dataset_id": 11,
+      "issuer_query": "Freedom Holding Corp",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000924805",
+      "ticker": "FRHC",
+      "sec_tickers_title": "Freedom Holding Corp.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2024-06-14",
+        "2024-08-09"
+      ],
+      "report_dates": [
+        "2024-03-31",
+        "2024-06-30"
+      ],
+      "chunk_count": 477,
+      "chunks_sha256": "d08c887f03dc948b9ec515176b4072a9d7eaa6a6269b468d6aa17c09ead1c8bd",
+      "failures": []
+    },
+    {
+      "dataset_id": 13,
+      "issuer_query": "Webster Financial",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000801337",
+      "ticker": "WBS",
+      "sec_tickers_title": null,
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2023-08-08",
+        "2023-05-08"
+      ],
+      "report_dates": [
+        "2023-06-30",
+        "2023-03-31"
+      ],
+      "chunk_count": 332,
+      "chunks_sha256": "a2a3c1a1eadb467a7dd6b0fd81f8ee4bd03b7b680284d403f691d55d953f0989",
+      "failures": []
+    },
+    {
+      "dataset_id": 16,
+      "issuer_query": "Amicus Therapeutics",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": true,
+      "cik": "0001178879",
+      "ticker": "FOLD",
+      "sec_tickers_title": null,
+      "pinned": true,
+      "doc_count": 1,
+      "forms": [
+        "10-K"
+      ],
+      "filing_dates": [
+        "2026-02-20"
+      ],
+      "report_dates": [
+        "2025-12-31"
+      ],
+      "chunk_count": 344,
+      "chunks_sha256": "8204f13a615bcc3ecb61e7b9a3b3cbdb25afef79cd09541a7c19a2cfc4767b32",
+      "failures": []
+    },
+    {
+      "dataset_id": 17,
+      "issuer_query": "CM Life Sciences",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001818331",
+      "ticker": "WGS",
+      "sec_tickers_title": "GeneDx Holdings Corp.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2026-05-04",
+        "2026-08-03"
+      ],
+      "report_dates": [
+        "2026-03-31",
+        "2026-06-30"
+      ],
+      "chunk_count": 135,
+      "chunks_sha256": "adb6c2cafba9c4af522f47eb77b9a655007bc17f8e9740e5941507517ac31931",
+      "failures": []
+    },
+    {
+      "dataset_id": 18,
+      "issuer_query": "Guardant Health",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001576280",
+      "ticker": "GH",
+      "sec_tickers_title": "Guardant Health, Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2023-08-03",
+        "2022-08-04"
+      ],
+      "report_dates": [
+        "2023-06-30",
+        "2022-06-30"
+      ],
+      "chunk_count": 196,
+      "chunks_sha256": "b452dfb0a6c35df541fd61eab4262c21702e986b66b76f30ac1809af7abbad45",
+      "failures": []
+    },
+    {
+      "dataset_id": 19,
+      "issuer_query": "Kiniksa",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001730430",
+      "ticker": "KNSA",
+      "sec_tickers_title": "Kiniksa Pharmaceuticals International, plc",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2024-02-28",
+        "2023-03-02"
+      ],
+      "report_dates": [
+        "2023-12-31",
+        "2022-12-31"
+      ],
+      "chunk_count": 829,
+      "chunks_sha256": "d007d152fd27a551c41df77ee4e72f2a1135b0cbec520b33aefff1d3b5d98f33",
+      "failures": []
+    },
+    {
+      "dataset_id": 21,
+      "issuer_query": "Collegium Pharmaceutical",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": true,
+      "cik": "0001267565",
+      "ticker": "COLL",
+      "sec_tickers_title": "COLLEGIUM PHARMACEUTICAL, INC",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2023-02-23",
+        "2024-02-22"
+      ],
+      "report_dates": [
+        "2022-12-31",
+        "2023-12-31"
+      ],
+      "chunk_count": 488,
+      "chunks_sha256": "6153ec1de74fa48ef775cfc6a983ab82e382b8c0b4cca5bba7d73df641e0e9f7",
+      "failures": []
+    },
+    {
+      "dataset_id": 23,
+      "issuer_query": "Sema4",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001818331",
+      "ticker": "WGS",
+      "sec_tickers_title": "GeneDx Holdings Corp.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2023-03-16",
+        "2021-03-30"
+      ],
+      "report_dates": [
+        "2022-12-31",
+        "2020-12-31"
+      ],
+      "chunk_count": 475,
+      "chunks_sha256": "b4084ae54d08e8be8186859c34e4a1c004456625d23b760a60b96cfc05d962c9",
+      "failures": []
+    },
+    {
+      "dataset_id": 24,
+      "issuer_query": "Zoetis",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001555280",
+      "ticker": "ZTS",
+      "sec_tickers_title": "Zoetis Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2023-08-08",
+        "2023-05-04"
+      ],
+      "report_dates": [
+        "2023-06-30",
+        "2023-03-31"
+      ],
+      "chunk_count": 163,
+      "chunks_sha256": "7ba7760072a24c527c4b0a7261ad52bd85b7f8a6af1d3f3cf4886bca7a4137a8",
+      "failures": []
+    },
+    {
+      "dataset_id": 30,
+      "issuer_query": "BeiGene",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": true,
+      "cik": "0001651308",
+      "ticker": "ONC",
+      "sec_tickers_title": "BeOne Medicines Ltd.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2021-02-25",
+        "2020-05-11"
+      ],
+      "report_dates": [
+        "2020-12-31",
+        "2020-03-31"
+      ],
+      "chunk_count": 700,
+      "chunks_sha256": "385aab24045e89f73b76eb48bb0b61be4364cbcd62b29104686ba4cbf6b82d6c",
+      "failures": []
+    },
+    {
+      "dataset_id": 31,
+      "issuer_query": "Ionis",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000874015",
+      "ticker": "IONS",
+      "sec_tickers_title": "IONIS PHARMACEUTICALS INC",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2025-02-19",
+        "2022-02-25"
+      ],
+      "report_dates": [
+        "2024-12-31",
+        "2021-12-31"
+      ],
+      "chunk_count": 577,
+      "chunks_sha256": "af0d1be12bd31f4eb1cd9fa4049b0a4387dc3d625123c81d607fcebd2bff4196",
+      "failures": []
+    },
+    {
+      "dataset_id": 32,
+      "issuer_query": "Agios",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001439222",
+      "ticker": "AGIO",
+      "sec_tickers_title": "AGIOS PHARMACEUTICALS, INC.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2023-02-23",
+        "2022-05-05"
+      ],
+      "report_dates": [
+        "2022-12-31",
+        "2022-03-31"
+      ],
+      "chunk_count": 408,
+      "chunks_sha256": "98eaa38232fdfc84fc6cb8297f5e773fb81fb59b142bc50bba4b6a5a8c2dd1ed",
+      "failures": []
+    },
+    {
+      "dataset_id": 36,
+      "issuer_query": "Syre",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001636282",
+      "ticker": "SYRE",
+      "sec_tickers_title": "Spyre Therapeutics, Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2024-02-29",
+        "2023-05-11"
+      ],
+      "report_dates": [
+        "2023-12-31",
+        "2023-03-31"
+      ],
+      "chunk_count": 370,
+      "chunks_sha256": "f76d8ec15a6544e7bf1dcf70dbb88c276e723841965618fe49efefe843d6b0ba",
+      "failures": []
+    },
+    {
+      "dataset_id": 38,
+      "issuer_query": "Wave Life Sciences",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": true,
+      "cik": "0001631574",
+      "ticker": "WVE",
+      "sec_tickers_title": "Wave Life Sciences, Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2023-03-23",
+        "2022-03-03"
+      ],
+      "report_dates": [
+        "2022-12-31",
+        "2021-12-31"
+      ],
+      "chunk_count": 649,
+      "chunks_sha256": "510d8e7a837d6911d0a92510d8b49c7af5cd6c4d999be1c6c322a74f83044c48",
+      "failures": []
+    },
+    {
+      "dataset_id": 39,
+      "issuer_query": "Oasis Petroleum",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001486159",
+      "ticker": "CHRD",
+      "sec_tickers_title": "Chord Energy Corp",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2025-02-27",
+        "2021-03-08"
+      ],
+      "report_dates": [
+        "2024-12-31",
+        "2020-12-31"
+      ],
+      "chunk_count": 710,
+      "chunks_sha256": "929d1753f755367652616c1978c56cc1da01a22c55003ad5dd9df0129f37ad62",
+      "failures": []
+    },
+    {
+      "dataset_id": 40,
+      "issuer_query": "CVR Energy",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001376139",
+      "ticker": "CVI",
+      "sec_tickers_title": "CVR ENERGY INC",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2021-02-23",
+        "2020-05-07"
+      ],
+      "report_dates": [
+        "2020-12-31",
+        "2020-03-31"
+      ],
+      "chunk_count": 290,
+      "chunks_sha256": "6bbcfb347bcf2834a574e022a0eac6ce01897484b7af715c2b0c1bcdb2abca23",
+      "failures": []
+    },
+    {
+      "dataset_id": 42,
+      "issuer_query": "EQT",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000033213",
+      "ticker": "EQT",
+      "sec_tickers_title": "EQT Corp",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2025-07-23",
+        "2025-04-23"
+      ],
+      "report_dates": [
+        "2025-06-30",
+        "2025-03-31"
+      ],
+      "chunk_count": 189,
+      "chunks_sha256": "dec763786d25b39727bf5e8ed28ab618f581c8b10ff3bd0c72337d859d62ae6a",
+      "failures": []
+    },
+    {
+      "dataset_id": 43,
+      "issuer_query": "Occidental Petroleum",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": true,
+      "cik": "0000797468",
+      "ticker": "OXY",
+      "sec_tickers_title": "OCCIDENTAL PETROLEUM CORP /DE/",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2022-02-24",
+        "2021-02-26"
+      ],
+      "report_dates": [
+        "2021-12-31",
+        "2020-12-31"
+      ],
+      "chunk_count": 539,
+      "chunks_sha256": "6a1999c20b6561239161fc9936390e527608bdbd746d90f688f2a31354063c38",
+      "failures": []
+    },
+    {
+      "dataset_id": 45,
+      "issuer_query": "Helix Energy Solutions",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": true,
+      "cik": "0000866829",
+      "ticker": "HLX",
+      "sec_tickers_title": "HORNBECK OFFSHORE SERVICES, INC.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2019-02-22",
+        "2020-02-27"
+      ],
+      "report_dates": [
+        "2018-12-31",
+        "2019-12-31"
+      ],
+      "chunk_count": 342,
+      "chunks_sha256": "f356428d53487ce31caadcde26eb323935dd7e114cf047064d3121144098ef5c",
+      "failures": []
+    },
+    {
+      "dataset_id": 47,
+      "issuer_query": "Noble",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001895262",
+      "ticker": "NE",
+      "sec_tickers_title": "Noble Corp plc",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2024-05-07",
+        "2024-08-01"
+      ],
+      "report_dates": [
+        "2024-03-31",
+        "2024-06-30"
+      ],
+      "chunk_count": 114,
+      "chunks_sha256": "ff0c473fd79e3243a1bb8252689a9326d7d1d3da6939ac50c44d2b987b1535b6",
+      "failures": []
+    },
+    {
+      "dataset_id": 48,
+      "issuer_query": "Patterson-UTI Energy",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000889900",
+      "ticker": "PTEN",
+      "sec_tickers_title": "PATTERSON UTI ENERGY INC",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2026-11-02",
+        "2021-11-02"
+      ],
+      "report_dates": [
+        "2026-09-30",
+        "2021-09-30"
+      ],
+      "chunk_count": 163,
+      "chunks_sha256": "fc302ab42cfedab2f95f1956275039423eebe26c292892ced8fbede15e7d7284",
+      "failures": []
+    },
+    {
+      "dataset_id": 50,
+      "issuer_query": "Magnolia",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": true,
+      "cik": "0001698990",
+      "ticker": "MGY",
+      "sec_tickers_title": "Magnolia Oil & Gas Corp",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2025-02-19",
+        "2024-02-15"
+      ],
+      "report_dates": [
+        "2024-12-31",
+        "2023-12-31"
+      ],
+      "chunk_count": 340,
+      "chunks_sha256": "93e950ba5918894152a114ebd704854f7a277f03c48852f2ab6ae59f3246d7d2",
+      "failures": []
+    },
+    {
+      "dataset_id": 52,
+      "issuer_query": "AESI",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001984060",
+      "ticker": "AESI",
+      "sec_tickers_title": "Atlas Energy Solutions Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2025-08-05",
+        "2024-08-06"
+      ],
+      "report_dates": [
+        "2025-06-30",
+        "2024-06-30"
+      ],
+      "chunk_count": 250,
+      "chunks_sha256": "9935b44070b1ae35ba4c875c84a2a16e8046d4df7c73d387b7e1b459ed912022",
+      "failures": []
+    },
+    {
+      "dataset_id": 54,
+      "issuer_query": "GLP",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001323468",
+      "ticker": "GLP",
+      "sec_tickers_title": "GLOBAL PARTNERS LP",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2023-02-27",
+        "2022-05-06"
+      ],
+      "report_dates": [
+        "2022-12-31",
+        "2022-03-31"
+      ],
+      "chunk_count": 486,
+      "chunks_sha256": "a9a0eb2187df0db9688a2a9d386df503b61d28ad1df66e7e3b536a2d4164faf9",
+      "failures": []
+    },
+    {
+      "dataset_id": 55,
+      "issuer_query": "Halliburton",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000045012",
+      "ticker": "HAL",
+      "sec_tickers_title": "HALLIBURTON CO",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2023-10-25",
+        "2023-04-26"
+      ],
+      "report_dates": [
+        "2023-09-30",
+        "2023-03-31"
+      ],
+      "chunk_count": 76,
+      "chunks_sha256": "c5c0b51453c1dc6a0e90032a20527f6fa92b510310dfb4ed83f32dc6eeb17b11",
+      "failures": []
+    },
+    {
+      "dataset_id": 56,
+      "issuer_query": "PBF Energy",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001534504",
+      "ticker": "PBF",
+      "sec_tickers_title": "PBF Energy Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2022-10-27",
+        "2021-10-28"
+      ],
+      "report_dates": [
+        "2022-09-30",
+        "2021-09-30"
+      ],
+      "chunk_count": 289,
+      "chunks_sha256": "2f03a042fd9897f60165804dff8649df8f2c4a196badd8dcc6d209da5d90efe6",
+      "failures": []
+    },
+    {
+      "dataset_id": 57,
+      "issuer_query": "SLB",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000087347",
+      "ticker": "SLB",
+      "sec_tickers_title": "SLB LIMITED/NV",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2022-07-27",
+        "2022-04-27"
+      ],
+      "report_dates": [
+        "2022-06-30",
+        "2022-03-31"
+      ],
+      "chunk_count": 66,
+      "chunks_sha256": "684ea4475750346fff6b5beddf22b93acc16cfcf347972d918f2a042c69b761c",
+      "failures": []
+    },
+    {
+      "dataset_id": 58,
+      "issuer_query": "Comstock Resources",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": true,
+      "cik": "0000023194",
+      "ticker": "CRK",
+      "sec_tickers_title": "COMSTOCK RESOURCES INC",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2025-07-31",
+        "2025-11-04"
+      ],
+      "report_dates": [
+        "2025-06-30",
+        "2025-09-30"
+      ],
+      "chunk_count": 89,
+      "chunks_sha256": "69592a55448f0c1fe1d2c4a948252b3ac317be62d4d65e817357d964979f379a",
+      "failures": []
+    },
+    {
+      "dataset_id": 59,
+      "issuer_query": "First Solar",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001274494",
+      "ticker": "FSLR",
+      "sec_tickers_title": "FIRST SOLAR, INC.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2025-10-30",
+        "2024-10-29"
+      ],
+      "report_dates": [
+        "2025-09-30",
+        "2024-09-30"
+      ],
+      "chunk_count": 204,
+      "chunks_sha256": "cb606dd32ee06c23037a5401bce6d0180d6f11388979f70df8801708cc8b409d",
+      "failures": []
+    },
+    {
+      "dataset_id": 60,
+      "issuer_query": "HEICO",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000046619",
+      "ticker": "HEI",
+      "sec_tickers_title": "HEICO CORP",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2026-02-27",
+        "2026-05-29"
+      ],
+      "report_dates": [
+        "2026-01-31",
+        "2026-04-30"
+      ],
+      "chunk_count": 92,
+      "chunks_sha256": "285bddb726369be23cd45964ded119fd3c8395aa6eb8690d3123ef1ec334d14b",
+      "failures": []
+    },
+    {
+      "dataset_id": 61,
+      "issuer_query": "Textron",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000217346",
+      "ticker": "TXT",
+      "sec_tickers_title": "TEXTRON INC",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2021-02-19",
+        "2020-02-25"
+      ],
+      "report_dates": [
+        "2021-01-02",
+        "2020-01-04"
+      ],
+      "chunk_count": 333,
+      "chunks_sha256": "5f69079e978697e311a11535e90714b90b3e863371f9be07574f279a00e6c88d",
+      "failures": []
+    },
+    {
+      "dataset_id": 62,
+      "issuer_query": "Federal Signal Corporation",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000277509",
+      "ticker": "FSS",
+      "sec_tickers_title": "FEDERAL SIGNAL CORP /DE/",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2021-02-25",
+        "2020-04-29"
+      ],
+      "report_dates": [
+        "2020-12-31",
+        "2020-03-31"
+      ],
+      "chunk_count": 232,
+      "chunks_sha256": "867cb98ef2549b955cf2af59e3a77ca2a57614653318f4f840c76744a20a7bc0",
+      "failures": []
+    },
+    {
+      "dataset_id": 64,
+      "issuer_query": "Boeing",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000012927",
+      "ticker": "BA",
+      "sec_tickers_title": "BOEING CO",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2022-01-31",
+        "2021-04-28"
+      ],
+      "report_dates": [
+        "2021-12-31",
+        "2021-03-31"
+      ],
+      "chunk_count": 316,
+      "chunks_sha256": "e146e92ee30b75cda163bc39fda9037380a97132b86a5ddbbb343b25431c33e8",
+      "failures": []
+    },
+    {
+      "dataset_id": 67,
+      "issuer_query": "Arcosa",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001739445",
+      "ticker": "ACA",
+      "sec_tickers_title": null,
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2023-02-24",
+        "2022-04-29"
+      ],
+      "report_dates": [
+        "2022-12-31",
+        "2022-03-31"
+      ],
+      "chunk_count": 221,
+      "chunks_sha256": "4f6b4625a7e9ec51b22aa4b3fea69e3ec77a826674990cb2cefac0c459dd4300",
+      "failures": []
+    },
+    {
+      "dataset_id": 68,
+      "issuer_query": "Crane Company",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001944013",
+      "ticker": "CR",
+      "sec_tickers_title": "Crane Co",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2024-07-31",
+        "2023-08-02"
+      ],
+      "report_dates": [
+        "2024-06-30",
+        "2023-06-30"
+      ],
+      "chunk_count": 121,
+      "chunks_sha256": "d979088de0b68e06edd70e1ce9ae751b0b193fd4f7e14eb781b1258be3ee4b6a",
+      "failures": []
+    },
+    {
+      "dataset_id": 69,
+      "issuer_query": "Wabtec",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000943452",
+      "ticker": "WAB",
+      "sec_tickers_title": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2020-02-24",
+        "2019-05-09"
+      ],
+      "report_dates": [
+        "2019-12-31",
+        "2019-03-31"
+      ],
+      "chunk_count": 275,
+      "chunks_sha256": "f49f480311f5032a79d3e1d7d45979c68201b73acc270031cef0a16843350f7d",
+      "failures": []
+    },
+    {
+      "dataset_id": 70,
+      "issuer_query": "Core & Main",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001856525",
+      "ticker": "CNM",
+      "sec_tickers_title": "Core & Main, Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2024-03-19",
+        "2024-06-04"
+      ],
+      "report_dates": [
+        "2024-01-28",
+        "2024-04-28"
+      ],
+      "chunk_count": 270,
+      "chunks_sha256": "1346f8123340867ace44d7785ea0b7279798ccb691a4f971979e0e6a641838c1",
+      "failures": []
+    },
+    {
+      "dataset_id": 72,
+      "issuer_query": "Corebridge",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001889539",
+      "ticker": "CRBG",
+      "sec_tickers_title": "Corebridge Financial, Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2025-08-05",
+        "2024-08-01"
+      ],
+      "report_dates": [
+        "2025-06-30",
+        "2024-06-30"
+      ],
+      "chunk_count": 534,
+      "chunks_sha256": "43a7d907d45fc9388d5c24fa342740ff5f6333b31c7ec5578143e2bc7846cb14",
+      "failures": []
+    },
+    {
+      "dataset_id": 73,
+      "issuer_query": "Corebridge Financial",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": true,
+      "cik": "0001889539",
+      "ticker": "CRBG",
+      "sec_tickers_title": "Corebridge Financial, Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2023-08-04",
+        "2023-05-11"
+      ],
+      "report_dates": [
+        "2023-06-30",
+        "2023-03-31"
+      ],
+      "chunk_count": 645,
+      "chunks_sha256": "a921141660f64d3f11ff1aade33ff5db7b78c75e3dca2da76117b7c000064b3b",
+      "failures": []
+    },
+    {
+      "dataset_id": 76,
+      "issuer_query": "Selective Insurance",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000230557",
+      "ticker": "SIGI",
+      "sec_tickers_title": "SELECTIVE INSURANCE GROUP INC",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2020-05-06",
+        "2020-07-31"
+      ],
+      "report_dates": [
+        "2020-03-31",
+        "2020-06-30"
+      ],
+      "chunk_count": 225,
+      "chunks_sha256": "d1d8fd321a99d3aaff0f6fe43e98ac152d7c6ab57b8157385b095fa645d6740b",
+      "failures": []
+    },
+    {
+      "dataset_id": 77,
+      "issuer_query": "Agilon",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001831097",
+      "ticker": "AGL",
+      "sec_tickers_title": "agilon health, inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2022-03-03",
+        "2021-05-26"
+      ],
+      "report_dates": [
+        "2021-12-31",
+        "2021-03-31"
+      ],
+      "chunk_count": 323,
+      "chunks_sha256": "ed4d8ea884ff00a8669524988019c2787351a99c3663458ae775ae4926657c6d",
+      "failures": []
+    },
+    {
+      "dataset_id": 78,
+      "issuer_query": "AFG",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001042046",
+      "ticker": "AFG",
+      "sec_tickers_title": "AMERICAN FINANCIAL GROUP INC",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2021-02-25",
+        "2020-02-25"
+      ],
+      "report_dates": [
+        "2020-12-31",
+        "2019-12-31"
+      ],
+      "chunk_count": 667,
+      "chunks_sha256": "75ba2e6a01a594e6a8f4f1f625f13e27a467c8069e281eefa296c43f2c4af9d9",
+      "failures": []
+    },
+    {
+      "dataset_id": 83,
+      "issuer_query": "WM Outrigger Re",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000776867",
+      "ticker": "WTM",
+      "sec_tickers_title": "WHITE MOUNTAINS INSURANCE GROUP LTD",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2026-02-27",
+        "2025-02-28"
+      ],
+      "report_dates": [
+        "2025-12-31",
+        "2024-12-31"
+      ],
+      "chunk_count": 758,
+      "chunks_sha256": "ec6f2589f6a819ef1cc5763c414d16a3baa93563c855244def6932d7aec960e1",
+      "failures": []
+    },
+    {
+      "dataset_id": 85,
+      "issuer_query": "DaVita",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000927066",
+      "ticker": "DVA",
+      "sec_tickers_title": "DAVITA INC.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2026-02-11",
+        "2025-05-12"
+      ],
+      "report_dates": [
+        "2025-12-31",
+        "2025-03-31"
+      ],
+      "chunk_count": 346,
+      "chunks_sha256": "91d78bc5c67c2b974c93900037577b5273cff611e831f0fb92aa72e7097b7419",
+      "failures": []
+    },
+    {
+      "dataset_id": 86,
+      "issuer_query": "McKesson",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000927653",
+      "ticker": "MCK",
+      "sec_tickers_title": "MCKESSON CORP",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2022-05-09",
+        "2022-08-04"
+      ],
+      "report_dates": [
+        "2022-03-31",
+        "2022-06-30"
+      ],
+      "chunk_count": 379,
+      "chunks_sha256": "6f7647b910ffdd7f436ee22f5e9f1de573dd096b79a1cd798a998dc260492567",
+      "failures": []
+    },
+    {
+      "dataset_id": 92,
+      "issuer_query": "Agree Realty",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000917251",
+      "ticker": "ADC",
+      "sec_tickers_title": "AGREE REALTY CORP",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2026-04-21",
+        "2026-07-30"
+      ],
+      "report_dates": [
+        "2026-03-31",
+        "2026-06-30"
+      ],
+      "chunk_count": 178,
+      "chunks_sha256": "91450fd1fd4a70180f41b6bd139d7a57a04a43fd8829f8f8b0c5bbc0df39eba1",
+      "failures": []
+    },
+    {
+      "dataset_id": 95,
+      "issuer_query": "AGNC",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001423689",
+      "ticker": "AGNC",
+      "sec_tickers_title": "AGNC Investment Corp.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2022-11-07",
+        "2022-05-09"
+      ],
+      "report_dates": [
+        "2022-09-30",
+        "2022-03-31"
+      ],
+      "chunk_count": 189,
+      "chunks_sha256": "212a8b52c8901eb2f4def99bf862d902f454d3c5f6919d37fec7b56e7c965f61",
+      "failures": []
+    },
+    {
+      "dataset_id": 97,
+      "issuer_query": "ARMOUR Residential REIT",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001428205",
+      "ticker": "ARR",
+      "sec_tickers_title": "Armour Residential REIT, Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2023-02-15",
+        "2022-04-27"
+      ],
+      "report_dates": [
+        "2022-12-31",
+        "2022-03-31"
+      ],
+      "chunk_count": 285,
+      "chunks_sha256": "7ec43d6882a2a10a13e26af72f5714cee4ef54701d33760b5231d8a115e0ff29",
+      "failures": []
+    },
+    {
+      "dataset_id": 98,
+      "issuer_query": "PMT",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001464423",
+      "ticker": "PMT",
+      "sec_tickers_title": "PennyMac Mortgage Investment Trust",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2025-02-20",
+        "2024-02-22"
+      ],
+      "report_dates": [
+        "2024-12-31",
+        "2023-12-31"
+      ],
+      "chunk_count": 634,
+      "chunks_sha256": "f48c208344836a74644f239df6948c2b9d7625206da710cc074f0e5861159360",
+      "failures": []
+    },
+    {
+      "dataset_id": 103,
+      "issuer_query": "Regency Centers",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000910606",
+      "ticker": "REG",
+      "sec_tickers_title": "REGENCY CENTERS CORP",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2025-05-02",
+        "2024-05-03"
+      ],
+      "report_dates": [
+        "2025-03-31",
+        "2024-03-31"
+      ],
+      "chunk_count": 170,
+      "chunks_sha256": "10c3235df15263b033cbd359ef009e746a1c9f175fdca4737621711e6b30b49a",
+      "failures": []
+    },
+    {
+      "dataset_id": 104,
+      "issuer_query": "Camping",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001669779",
+      "ticker": "CWH",
+      "sec_tickers_title": "Camping World Holdings, Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2025-02-28",
+        "2023-02-23"
+      ],
+      "report_dates": [
+        "2024-12-31",
+        "2022-12-31"
+      ],
+      "chunk_count": 624,
+      "chunks_sha256": "248331dd4e50bc4f1d255e84c1dd08d2607a94dc57875e2d1e5aad5629ad7cfe",
+      "failures": []
+    },
+    {
+      "dataset_id": 106,
+      "issuer_query": "Wingstop",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001636222",
+      "ticker": "WING",
+      "sec_tickers_title": "Wingstop Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2026-02-18",
+        "2025-04-30"
+      ],
+      "report_dates": [
+        "2025-12-27",
+        "2025-03-29"
+      ],
+      "chunk_count": 185,
+      "chunks_sha256": "94861d7c5337ded741454d215efa9f0305a4197396e62d83884d1976e1053bf3",
+      "failures": []
+    },
+    {
+      "dataset_id": 107,
+      "issuer_query": "Tripadvisor",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001526520",
+      "ticker": "TRIP",
+      "sec_tickers_title": "TripAdvisor, Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2026-05-07",
+        "2026-08-06"
+      ],
+      "report_dates": [
+        "2026-03-31",
+        "2026-06-30"
+      ],
+      "chunk_count": 166,
+      "chunks_sha256": "09776c63dcd0922bafce840206d4fa564fb00075da221aaaf908d19b93f3b13f",
+      "failures": []
+    },
+    {
+      "dataset_id": 111,
+      "issuer_query": "Ralph Lauren",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001037038",
+      "ticker": "RL",
+      "sec_tickers_title": "RALPH LAUREN CORP",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2026-05-21",
+        "2021-05-20"
+      ],
+      "report_dates": [
+        "2026-03-28",
+        "2021-03-27"
+      ],
+      "chunk_count": 564,
+      "chunks_sha256": "a43a0f6af5fda6f114515207a7b8ac98b29fc056dafed16b71526e229e447b9f",
+      "failures": []
+    },
+    {
+      "dataset_id": 113,
+      "issuer_query": "Cracker Barrel",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001067294",
+      "ticker": "CBRL",
+      "sec_tickers_title": "CRACKER BARREL OLD COUNTRY STORE, INC",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2023-06-06",
+        "2022-06-07"
+      ],
+      "report_dates": [
+        "2023-04-28",
+        "2022-04-29"
+      ],
+      "chunk_count": 111,
+      "chunks_sha256": "37198ce5f0fd6649439a5c3cd6e5f0bb0c97f62e40b5d556c70e9fce978119ba",
+      "failures": []
+    },
+    {
+      "dataset_id": 114,
+      "issuer_query": "Dutch",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001866581",
+      "ticker": "BROS",
+      "sec_tickers_title": "Dutch Bros Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2022-08-11",
+        "2022-05-12"
+      ],
+      "report_dates": [
+        "2022-06-30",
+        "2022-03-31"
+      ],
+      "chunk_count": 348,
+      "chunks_sha256": "6084e40ef0843050ace03277aaa182bc8b197ba0e4dfbc6350bad9ebc00a12a5",
+      "failures": []
+    },
+    {
+      "dataset_id": 118,
+      "issuer_query": "American Eagle Outfitters",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000919012",
+      "ticker": "AEO",
+      "sec_tickers_title": "AMERICAN EAGLE OUTFITTERS INC",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2023-03-13",
+        "2022-03-14"
+      ],
+      "report_dates": [
+        "2023-01-28",
+        "2022-01-29"
+      ],
+      "chunk_count": 319,
+      "chunks_sha256": "1e4ad6a9d8559267a3d06e72461eebbec107eb876893454284dd8836dfea2bb4",
+      "failures": []
+    },
+    {
+      "dataset_id": 120,
+      "issuer_query": "Restaurant Brands International",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001618756",
+      "ticker": "QSR",
+      "sec_tickers_title": "Restaurant Brands International Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2021-02-23",
+        "2019-02-22"
+      ],
+      "report_dates": [
+        "2020-12-31",
+        "2018-12-31"
+      ],
+      "chunk_count": 447,
+      "chunks_sha256": "f3fbb71aaa7ff39a2e0c848ed12ee3115e42e63ababee68a5ce2283e9a9678bf",
+      "failures": []
+    },
+    {
+      "dataset_id": 124,
+      "issuer_query": "Paycom",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001590955",
+      "ticker": "PAYC",
+      "sec_tickers_title": "Paycom Software, Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2025-08-07",
+        "2025-05-08"
+      ],
+      "report_dates": [
+        "2025-06-30",
+        "2025-03-31"
+      ],
+      "chunk_count": 130,
+      "chunks_sha256": "7d4223de757d292275a7064ce4ef192d9ee56430ea1358a8c711252fcc9c1494",
+      "failures": []
+    },
+    {
+      "dataset_id": 126,
+      "issuer_query": "EVTC",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001559865",
+      "ticker": "EVTC",
+      "sec_tickers_title": "EVERTEC, Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2022-02-25",
+        "2021-03-01"
+      ],
+      "report_dates": [
+        "2021-12-31",
+        "2020-12-31"
+      ],
+      "chunk_count": 384,
+      "chunks_sha256": "e3eafae87bb98cdec96bea5fa22c977ee5cba51d26887d78ea9cfa4a485fc115",
+      "failures": []
+    },
+    {
+      "dataset_id": 127,
+      "issuer_query": "Synaptics'",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000817720",
+      "ticker": "SYNA",
+      "sec_tickers_title": "SYNAPTICS Inc",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-K"
+      ],
+      "filing_dates": [
+        "2022-08-22",
+        "2018-08-24"
+      ],
+      "report_dates": [
+        "2022-06-25",
+        "2018-06-30"
+      ],
+      "chunk_count": 375,
+      "chunks_sha256": "ab5771709d2fd8be6c1196286394aa5d95fa6c1777223efef1c585c1ba82a5a2",
+      "failures": []
+    },
+    {
+      "dataset_id": 129,
+      "issuer_query": "Micron",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000723125",
+      "ticker": "MU",
+      "sec_tickers_title": "MICRON TECHNOLOGY INC",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2021-10-08",
+        "2021-04-01"
+      ],
+      "report_dates": [
+        "2021-09-02",
+        "2021-03-04"
+      ],
+      "chunk_count": 276,
+      "chunks_sha256": "f14709b353edc4fb31b9663b3fa442b9e8194bc1af0689e9c2d5a9aa89123a86",
+      "failures": []
+    },
+    {
+      "dataset_id": 130,
+      "issuer_query": "ON",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001097864",
+      "ticker": "ON",
+      "sec_tickers_title": "ON SEMICONDUCTOR CORP",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2022-08-01",
+        "2020-08-10"
+      ],
+      "report_dates": [
+        "2022-07-01",
+        "2020-07-03"
+      ],
+      "chunk_count": 151,
+      "chunks_sha256": "b945a20bfc96e90d1815971b288e6735d47537074466b2746d76489735a8ba00",
+      "failures": []
+    },
+    {
+      "dataset_id": 131,
+      "issuer_query": "Zscaler",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001713683",
+      "ticker": "ZS",
+      "sec_tickers_title": "Zscaler, Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2024-09-12",
+        "2024-03-06"
+      ],
+      "report_dates": [
+        "2024-07-31",
+        "2024-01-31"
+      ],
+      "chunk_count": 414,
+      "chunks_sha256": "90da3847913a2e60e915f4f6652d94460267652757fffd81545fbc0ef88fa08b",
+      "failures": []
+    },
+    {
+      "dataset_id": 132,
+      "issuer_query": "Datadog",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001561550",
+      "ticker": "DDOG",
+      "sec_tickers_title": "Datadog, Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2023-08-09",
+        "2023-05-05"
+      ],
+      "report_dates": [
+        "2023-06-30",
+        "2023-03-31"
+      ],
+      "chunk_count": 266,
+      "chunks_sha256": "2ef7c911535eb7ba8b78c878e7c9b5d58a19036655a948bdcf622aec0b18fda1",
+      "failures": []
+    },
+    {
+      "dataset_id": 133,
+      "issuer_query": "GitLab",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001653482",
+      "ticker": "GTLB",
+      "sec_tickers_title": "Gitlab Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2022-04-08",
+        "2022-06-07"
+      ],
+      "report_dates": [
+        "2022-01-31",
+        "2022-04-30"
+      ],
+      "chunk_count": 397,
+      "chunks_sha256": "c6a6332ef522ff5a39cd5f6cd9536bbac6a889ca50db368911f915b9f2ce203b",
+      "failures": []
+    },
+    {
+      "dataset_id": 134,
+      "issuer_query": "GitLab",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001653482",
+      "ticker": "GTLB",
+      "sec_tickers_title": "Gitlab Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2025-03-21",
+        "2025-06-11"
+      ],
+      "report_dates": [
+        "2025-01-31",
+        "2025-04-30"
+      ],
+      "chunk_count": 402,
+      "chunks_sha256": "99e1120b1a0a674a62c651b27d3295c0dc30840d400176eb43ccbd24902a296c",
+      "failures": []
+    },
+    {
+      "dataset_id": 136,
+      "issuer_query": "Unity",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": true,
+      "cik": "0001810806",
+      "ticker": "U",
+      "sec_tickers_title": "Unity Software Inc.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2025-11-05",
+        "2024-11-07"
+      ],
+      "report_dates": [
+        "2025-09-30",
+        "2024-09-30"
+      ],
+      "chunk_count": 183,
+      "chunks_sha256": "05653ec354d747b833965c2528bc466bfec6d616d6727f902e015f410fb54ca2",
+      "failures": []
+    },
+    {
+      "dataset_id": 137,
+      "issuer_query": "Sanmina",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000897723",
+      "ticker": "SANM",
+      "sec_tickers_title": "SANMINA CORP",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2020-07-31",
+        "2020-04-29"
+      ],
+      "report_dates": [
+        "2020-06-27",
+        "2020-03-28"
+      ],
+      "chunk_count": 181,
+      "chunks_sha256": "feeec7bfcb225b365837e767e19bae68583280fd4a9615c07adac3f02c04ef45",
+      "failures": []
+    },
+    {
+      "dataset_id": 139,
+      "issuer_query": "nLIGHT",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0001124796",
+      "ticker": "LASR",
+      "sec_tickers_title": "NLIGHT, INC.",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2025-02-28",
+        "2024-05-03"
+      ],
+      "report_dates": [
+        "2024-12-31",
+        "2024-03-31"
+      ],
+      "chunk_count": 158,
+      "chunks_sha256": "a277d95c8071a46e4d6bc7f75f071a1561a29136996b0c7d805fab9315423e5a",
+      "failures": []
+    },
+    {
+      "dataset_id": 140,
+      "issuer_query": "H2O America",
+      "override_used": false,
+      "re_pinned_for_cik_fix": false,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000766829",
+      "ticker": "HTO",
+      "sec_tickers_title": "H2O AMERICA",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-K",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2026-02-26",
+        "2025-04-29"
+      ],
+      "report_dates": [
+        "2025-12-31",
+        "2025-03-31"
+      ],
+      "chunk_count": 260,
+      "chunks_sha256": "76b4b521a5fe181d2a206cf28bed6afb95d6eec3a43ebda15225bf00260f7ecb",
+      "failures": []
+    },
+    {
+      "dataset_id": 144,
+      "issuer_query": "DTE Electric",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000028385",
+      "ticker": "DTE",
+      "sec_tickers_title": null,
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2020-07-28",
+        "2020-04-28"
+      ],
+      "report_dates": [
+        "2020-06-30",
+        "2020-03-31"
+      ],
+      "chunk_count": 257,
+      "chunks_sha256": "0785391fe734cca3e80781f74cc2afdd40604f4586be0e9fe652ce1f84c48661",
+      "failures": []
+    },
+    {
+      "dataset_id": 145,
+      "issuer_query": "CPK",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000019745",
+      "ticker": "CPK",
+      "sec_tickers_title": "CHESAPEAKE UTILITIES CORP",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2023-05-03",
+        "2022-05-03"
+      ],
+      "report_dates": [
+        "2023-03-31",
+        "2022-03-31"
+      ],
+      "chunk_count": 179,
+      "chunks_sha256": "1b80f924fda5c7d32c833820cc681ff9be9f1f349204f4163c7b7fa682a5de38",
+      "failures": []
+    },
+    {
+      "dataset_id": 147,
+      "issuer_query": "DTE Energy",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000936340",
+      "ticker": "DTE",
+      "sec_tickers_title": "DTE ENERGY CO",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2020-07-28",
+        "2020-04-28"
+      ],
+      "report_dates": [
+        "2020-06-30",
+        "2020-03-31"
+      ],
+      "chunk_count": 257,
+      "chunks_sha256": "0785391fe734cca3e80781f74cc2afdd40604f4586be0e9fe652ce1f84c48661",
+      "failures": []
+    },
+    {
+      "dataset_id": 148,
+      "issuer_query": "Middlesex Water Company",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000066004",
+      "ticker": "MSEX",
+      "sec_tickers_title": "MIDDLESEX WATER CO",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2026-04-30",
+        "2026-07-30"
+      ],
+      "report_dates": [
+        "2026-03-31",
+        "2026-06-30"
+      ],
+      "chunk_count": 89,
+      "chunks_sha256": "5b7b8dc9217ffef634e1868e159f8ac2a055ded1be2344be9b99c6937d0427a2",
+      "failures": []
+    },
+    {
+      "dataset_id": 149,
+      "issuer_query": "SJW Group",
+      "override_used": true,
+      "re_pinned_for_cik_fix": true,
+      "previous_wrong_cik_replaced": false,
+      "cik": "0000766829",
+      "ticker": "HTO",
+      "sec_tickers_title": "H2O AMERICA",
+      "pinned": true,
+      "doc_count": 2,
+      "forms": [
+        "10-Q",
+        "10-Q"
+      ],
+      "filing_dates": [
+        "2022-04-29",
+        "2022-07-29"
+      ],
+      "report_dates": [
+        "2022-03-31",
+        "2022-06-30"
+      ],
+      "chunk_count": 109,
+      "chunks_sha256": "fad998b3f3cb2dd36ee45d2a26194a026a17ddadde3418fdf1756feeb1aa003b",
+      "failures": []
+    }
+  ]
+}

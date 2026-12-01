@@ -1,0 +1,41 @@
+{
+  "dataset_id": 118,
+  "issuer_query": "American Eagle Outfitters",
+  "cik": "0000919012",
+  "ticker": "AEO",
+  "docs": [
+    {
+      "doc_id": "sec_AEO_10-K_2023-03-13_0",
+      "cik": "0000919012",
+      "issuer": "American Eagle Outfitters",
+      "form": "10-K",
+      "filing_date": "2023-03-13",
+      "report_date": "2023-01-28",
+      "accession_number": "0000950170-23-007604",
+      "url": "https://www.sec.gov/Archives/edgar/data/919012/000095017023007604/aeo-20230128.htm",
+      "fetched_at": "2026-12-01T05:25:23.928126+00:00",
+      "raw_sha256": "baaae5d24a57096b1270ffbe413a6fbc0f92f17672a671de60a262efe640d80c",
+      "text_sha256": "99473177474cfd7c6264a1d48e73f0a1beafc4526e2b336db3139a247fb5275d",
+      "text_chars": 299836,
+      "local_text_path": "corpora\\task_118\\text\\sec_AEO_10-K_2023-03-13_0.txt"
+    },
+    {
+      "doc_id": "sec_AEO_10-K_2022-03-14_1",
+      "cik": "0000919012",
+      "issuer": "American Eagle Outfitters",
+      "form": "10-K",
+      "filing_date": "2022-03-14",
+      "report_date": "2022-01-29",
+      "accession_number": "0000950170-22-003587",
+      "url": "https://www.sec.gov/Archives/edgar/data/919012/000095017022003587/aeo-20220129.htm",
+      "fetched_at": "2026-12-01T05:25:24.803683+00:00",
+      "raw_sha256": "5722085e30b9752aee6b165ba9517e1ec3287fc0155d74a16ebbb0d70d214490",
+      "text_sha256": "a59b91eafc1a65eac69bdaee92d50ac6bc5ac7a92f8a673cd2d7c3383df64aeb",
+      "text_chars": 306797,
+      "local_text_path": "corpora\\task_118\\text\\sec_AEO_10-K_2022-03-14_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 319,
+  "chunks_sha256": "1e4ad6a9d8559267a3d06e72461eebbec107eb876893454284dd8836dfea2bb4"
+}

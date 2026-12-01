@@ -1,0 +1,41 @@
+{
+  "dataset_id": 85,
+  "issuer_query": "DaVita",
+  "cik": "0000927066",
+  "ticker": "DVA",
+  "docs": [
+    {
+      "doc_id": "sec_DVA_10-K_2026-02-11_0",
+      "cik": "0000927066",
+      "issuer": "DaVita",
+      "form": "10-K",
+      "filing_date": "2026-02-11",
+      "report_date": "2025-12-31",
+      "accession_number": "0000927066-26-000012",
+      "url": "https://www.sec.gov/Archives/edgar/data/927066/000092706626000012/dva-20251231.htm",
+      "fetched_at": "2026-12-01T05:25:10.795595+00:00",
+      "raw_sha256": "3e20e2114035bda0c2eb7ed6e4c71ae4e09cf1239fff8cc5010dd787de6733a9",
+      "text_sha256": "86e9e53c7419b5914f01c70c9d7ef3fc80024cc65c92f4016f84d76a77f4417a",
+      "text_chars": 534595,
+      "local_text_path": "corpora\\task_085\\text\\sec_DVA_10-K_2026-02-11_0.txt"
+    },
+    {
+      "doc_id": "sec_DVA_10-Q_2025-05-12_1",
+      "cik": "0000927066",
+      "issuer": "DaVita",
+      "form": "10-Q",
+      "filing_date": "2025-05-12",
+      "report_date": "2025-03-31",
+      "accession_number": "0000927066-25-000087",
+      "url": "https://www.sec.gov/Archives/edgar/data/927066/000092706625000087/dva-20250331.htm",
+      "fetched_at": "2026-12-01T05:25:11.393769+00:00",
+      "raw_sha256": "a3cc334b55d323e1ca9222e75ca2eebb19fd155583b12dd4d57bd962884b4497",
+      "text_sha256": "a5ec0064873818eac7470aaba8085de5066b74b18fc745a5a5ef5cbc151e5974",
+      "text_chars": 135692,
+      "local_text_path": "corpora\\task_085\\text\\sec_DVA_10-Q_2025-05-12_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 346,
+  "chunks_sha256": "91d78bc5c67c2b974c93900037577b5273cff611e831f0fb92aa72e7097b7419"
+}

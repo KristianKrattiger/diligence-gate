@@ -1,0 +1,41 @@
+{
+  "dataset_id": 76,
+  "issuer_query": "Selective Insurance",
+  "cik": "0000230557",
+  "ticker": "SIGI",
+  "docs": [
+    {
+      "doc_id": "sec_SIGI_10-Q_2020-05-06_0",
+      "cik": "0000230557",
+      "issuer": "Selective Insurance",
+      "form": "10-Q",
+      "filing_date": "2020-05-06",
+      "report_date": "2020-03-31",
+      "accession_number": "0000230557-20-000010",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055720000010/sigi-3312020x10q.htm",
+      "fetched_at": "2026-12-01T05:02:25.089608+00:00",
+      "raw_sha256": "b02fb27a8e0262a27f25e79341b31e1ed3f0687028c3421ab93aede8b432cae6",
+      "text_sha256": "50f0482262a4819c121892326f76d85852168c1fcc648c866f58d7e0dedba2ea",
+      "text_chars": 208836,
+      "local_text_path": "corpora\\task_076\\text\\sec_SIGI_10-Q_2020-05-06_0.txt"
+    },
+    {
+      "doc_id": "sec_SIGI_10-Q_2020-07-31_1",
+      "cik": "0000230557",
+      "issuer": "Selective Insurance",
+      "form": "10-Q",
+      "filing_date": "2020-07-31",
+      "report_date": "2020-06-30",
+      "accession_number": "0000230557-20-000018",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055720000018/sigi-6302020x10q.htm",
+      "fetched_at": "2026-12-01T05:02:27.079088+00:00",
+      "raw_sha256": "4ec90e6123e4aab94b288d91ea34d36d98b2578fd4a0bb361dcaf055b7883e03",
+      "text_sha256": "56a1b50bdef298be25a0c9b1d33fb405cc8e40c21c999cccd4d16fd0c84cb636",
+      "text_chars": 229353,
+      "local_text_path": "corpora\\task_076\\text\\sec_SIGI_10-Q_2020-07-31_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 225,
+  "chunks_sha256": "d1d8fd321a99d3aaff0f6fe43e98ac152d7c6ab57b8157385b095fa645d6740b"
+}

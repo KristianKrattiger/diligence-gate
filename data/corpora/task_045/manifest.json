@@ -1,0 +1,41 @@
+{
+  "dataset_id": 45,
+  "issuer_query": "Helix Energy Solutions",
+  "cik": "0000866829",
+  "ticker": "HLX",
+  "docs": [
+    {
+      "doc_id": "sec_HLX_10-K_2019-02-22_0",
+      "cik": "0000866829",
+      "issuer": "Helix Energy Solutions",
+      "form": "10-K",
+      "filing_date": "2019-02-22",
+      "report_date": "2018-12-31",
+      "accession_number": "0000866829-19-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/866829/000086682919000006/hlx12312018-10k.htm",
+      "fetched_at": "2026-12-01T05:24:24.693278+00:00",
+      "raw_sha256": "9fabc2c64c4e9780893d1547e1f9b01bda3f76318e05e2f8c223759b5dab5c32",
+      "text_sha256": "7fa72a02ddb3ddaa66f50f8dc93174b7afb8c7b50cdc732b318b15340becb346",
+      "text_chars": 330922,
+      "local_text_path": "corpora\\task_045\\text\\sec_HLX_10-K_2019-02-22_0.txt"
+    },
+    {
+      "doc_id": "sec_HLX_10-K_2020-02-27_1",
+      "cik": "0000866829",
+      "issuer": "Helix Energy Solutions",
+      "form": "10-K",
+      "filing_date": "2020-02-27",
+      "report_date": "2019-12-31",
+      "accession_number": "0000866829-20-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/866829/000086682920000007/hlx12312019-10k.htm",
+      "fetched_at": "2026-12-01T05:24:25.595572+00:00",
+      "raw_sha256": "c961c3537f0e8cb1b3bd3d2a0d20df7ef4962625b07292ba8fd037d44c41fa91",
+      "text_sha256": "befa124559fd6c4ed7dd93edf721233d6b4e9c1a465894cf5d12868b65761939",
+      "text_chars": 321017,
+      "local_text_path": "corpora\\task_045\\text\\sec_HLX_10-K_2020-02-27_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 342,
+  "chunks_sha256": "f356428d53487ce31caadcde26eb323935dd7e114cf047064d3121144098ef5c"
+}

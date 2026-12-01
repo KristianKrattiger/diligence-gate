@@ -1,0 +1,41 @@
+{
+  "dataset_id": 148,
+  "issuer_query": "Middlesex Water Company",
+  "cik": "0000066004",
+  "ticker": "MSEX",
+  "docs": [
+    {
+      "doc_id": "sec_MSEX_10-Q_2026-04-30_0",
+      "cik": "0000066004",
+      "issuer": "Middlesex Water Company",
+      "form": "10-Q",
+      "filing_date": "2026-04-30",
+      "report_date": "2026-03-31",
+      "accession_number": "0001628280-26-028887",
+      "url": "https://www.sec.gov/Archives/edgar/data/66004/000162828026028887/msex-20260331.htm",
+      "fetched_at": "2026-12-01T05:25:47.235664+00:00",
+      "raw_sha256": "eda2d4b50ee273cf1b85e0d289e35d9319a866977dc635cc3645a7c71562b4fa",
+      "text_sha256": "3f7f6196bbf1fede424aa8835022df7abe901688999fa8c0aed8892432483cc7",
+      "text_chars": 81511,
+      "local_text_path": "corpora\\task_148\\text\\sec_MSEX_10-Q_2026-04-30_0.txt"
+    },
+    {
+      "doc_id": "sec_MSEX_10-Q_2026-07-30_1",
+      "cik": "0000066004",
+      "issuer": "Middlesex Water Company",
+      "form": "10-Q",
+      "filing_date": "2026-07-30",
+      "report_date": "2026-06-30",
+      "accession_number": "0001628280-26-051038",
+      "url": "https://www.sec.gov/Archives/edgar/data/66004/000162828026051038/msex-20260630.htm",
+      "fetched_at": "2026-12-01T05:25:47.879417+00:00",
+      "raw_sha256": "eaebef7c2192a9dc53f347c4351d8f28d5d2bbb4479607ee046e325555588e8b",
+      "text_sha256": "ed453871eada9d5028c834bf7bda7bb3b38e7cfdf0702c313341008625d4d5af",
+      "text_chars": 90673,
+      "local_text_path": "corpora\\task_148\\text\\sec_MSEX_10-Q_2026-07-30_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 89,
+  "chunks_sha256": "5b7b8dc9217ffef634e1868e159f8ac2a055ded1be2344be9b99c6937d0427a2"
+}

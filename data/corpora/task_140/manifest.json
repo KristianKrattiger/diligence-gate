@@ -1,0 +1,41 @@
+{
+  "dataset_id": 140,
+  "issuer_query": "H2O America",
+  "cik": "0000766829",
+  "ticker": "HTO",
+  "docs": [
+    {
+      "doc_id": "sec_HTO_10-K_2026-02-26_0",
+      "cik": "0000766829",
+      "issuer": "H2O America",
+      "form": "10-K",
+      "filing_date": "2026-02-26",
+      "report_date": "2025-12-31",
+      "accession_number": "0001628280-26-012438",
+      "url": "https://www.sec.gov/Archives/edgar/data/766829/000162828026012438/hto-20251231.htm",
+      "fetched_at": "2026-12-01T05:03:15.307729+00:00",
+      "raw_sha256": "dc7362b009749046f4f9a6923e7d08874a2c4fcf5aea620c68cd7273fc72e2b0",
+      "text_sha256": "fe7393776a430747fd5a450d6d128b8d5351793de254627c477872215fd9dcab",
+      "text_chars": 406896,
+      "local_text_path": "corpora\\task_140\\text\\sec_HTO_10-K_2026-02-26_0.txt"
+    },
+    {
+      "doc_id": "sec_HTO_10-Q_2025-04-29_1",
+      "cik": "0000766829",
+      "issuer": "H2O America",
+      "form": "10-Q",
+      "filing_date": "2025-04-29",
+      "report_date": "2025-03-31",
+      "accession_number": "0000766829-25-000038",
+      "url": "https://www.sec.gov/Archives/edgar/data/766829/000076682925000038/sjw-20250331.htm",
+      "fetched_at": "2026-12-01T05:03:15.605430+00:00",
+      "raw_sha256": "e3c95473a82784dfbce6f6efc245e3be80e5fe0fb3f0a8127cf7be5b0bf80c0a",
+      "text_sha256": "a76914ac552acd8be5d81c800bfe0ad595131f48c6d0022ee72887f27e1cfa2b",
+      "text_chars": 89373,
+      "local_text_path": "corpora\\task_140\\text\\sec_HTO_10-Q_2025-04-29_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 260,
+  "chunks_sha256": "76b4b521a5fe181d2a206cf28bed6afb95d6eec3a43ebda15225bf00260f7ecb"
+}

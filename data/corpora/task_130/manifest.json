@@ -1,0 +1,41 @@
+{
+  "dataset_id": 130,
+  "issuer_query": "ON",
+  "cik": "0001097864",
+  "ticker": "ON",
+  "docs": [
+    {
+      "doc_id": "sec_ON_10-Q_2022-08-01_0",
+      "cik": "0001097864",
+      "issuer": "ON",
+      "form": "10-Q",
+      "filing_date": "2022-08-01",
+      "report_date": "2022-07-01",
+      "accession_number": "0001628280-22-019900",
+      "url": "https://www.sec.gov/Archives/edgar/data/1097864/000162828022019900/on-20220701.htm",
+      "fetched_at": "2026-12-01T05:03:05.146111+00:00",
+      "raw_sha256": "67cdd2a082600de8ba292e9a7ec47efde5de891866cac8ef6d7e63b2e4647ebd",
+      "text_sha256": "ea9f9342b88744fd012d0d14e38ac117b52625b0689f374e19f6ac8b901c579a",
+      "text_chars": 119647,
+      "local_text_path": "corpora\\task_130\\text\\sec_ON_10-Q_2022-08-01_0.txt"
+    },
+    {
+      "doc_id": "sec_ON_10-Q_2020-08-10_1",
+      "cik": "0001097864",
+      "issuer": "ON",
+      "form": "10-Q",
+      "filing_date": "2020-08-10",
+      "report_date": "2020-07-03",
+      "accession_number": "0001628280-20-012282",
+      "url": "https://www.sec.gov/Archives/edgar/data/1097864/000162828020012282/on-20200703.htm",
+      "fetched_at": "2026-12-01T05:03:05.768702+00:00",
+      "raw_sha256": "437775380fca4a862741f0717f4781aa0c5ffa58db2c26deb567563826d26f05",
+      "text_sha256": "fbb4e040e59c660f50efc71b0c7b3b56e5a60fedd5ab6a69bb7bf2b2f5e948ac",
+      "text_chars": 172445,
+      "local_text_path": "corpora\\task_130\\text\\sec_ON_10-Q_2020-08-10_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 151,
+  "chunks_sha256": "b945a20bfc96e90d1815971b288e6735d47537074466b2746d76489735a8ba00"
+}

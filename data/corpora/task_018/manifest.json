@@ -1,0 +1,41 @@
+{
+  "dataset_id": 18,
+  "issuer_query": "Guardant Health",
+  "cik": "0001576280",
+  "ticker": "GH",
+  "docs": [
+    {
+      "doc_id": "sec_GH_10-Q_2023-08-03_0",
+      "cik": "0001576280",
+      "issuer": "Guardant Health",
+      "form": "10-Q",
+      "filing_date": "2023-08-03",
+      "report_date": "2023-06-30",
+      "accession_number": "0001576280-23-000123",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576280/000157628023000123/gh-20230630.htm",
+      "fetched_at": "2026-12-01T05:01:10.567276+00:00",
+      "raw_sha256": "3966a1990cc076e670bcff0d19cc7205627349ac5a250642023545e1b4c475d9",
+      "text_sha256": "eba60a0070596e2526a0318d0b21035d3e8c02ddfb477ed97f8321af7730de2b",
+      "text_chars": 181251,
+      "local_text_path": "corpora\\task_018\\text\\sec_GH_10-Q_2023-08-03_0.txt"
+    },
+    {
+      "doc_id": "sec_GH_10-Q_2022-08-04_1",
+      "cik": "0001576280",
+      "issuer": "Guardant Health",
+      "form": "10-Q",
+      "filing_date": "2022-08-04",
+      "report_date": "2022-06-30",
+      "accession_number": "0001576280-22-000058",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576280/000157628022000058/gh-20220630.htm",
+      "fetched_at": "2026-12-01T05:01:11.629489+00:00",
+      "raw_sha256": "e030693d0b3005b8eaced47b96d37fc361d14b80e9730d2af05ef1a04d131468",
+      "text_sha256": "619e4b3eb1b76beddb9cf5fb738fb5c6c091c360da13a7670bde0a641a13e40b",
+      "text_chars": 195003,
+      "local_text_path": "corpora\\task_018\\text\\sec_GH_10-Q_2022-08-04_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 196,
+  "chunks_sha256": "b452dfb0a6c35df541fd61eab4262c21702e986b66b76f30ac1809af7abbad45"
+}

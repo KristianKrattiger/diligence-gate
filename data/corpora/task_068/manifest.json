@@ -1,0 +1,41 @@
+{
+  "dataset_id": 68,
+  "issuer_query": "Crane Company",
+  "cik": "0001944013",
+  "ticker": "CR",
+  "docs": [
+    {
+      "doc_id": "sec_CR_10-Q_2024-07-31_0",
+      "cik": "0001944013",
+      "issuer": "Crane Company",
+      "form": "10-Q",
+      "filing_date": "2024-07-31",
+      "report_date": "2024-06-30",
+      "accession_number": "0001628280-24-033745",
+      "url": "https://www.sec.gov/Archives/edgar/data/1944013/000162828024033745/cr-20240630.htm",
+      "fetched_at": "2026-12-01T05:24:40.667142+00:00",
+      "raw_sha256": "26066280eb6c119b100e22164ae710c6c97f0f26f65645b130c1eb3d1f502d74",
+      "text_sha256": "1b2f0a2706cc292a58d6dbb8858283da04089006f88d067d8cc33c34ff36e1f7",
+      "text_chars": 117853,
+      "local_text_path": "corpora\\task_068\\text\\sec_CR_10-Q_2024-07-31_0.txt"
+    },
+    {
+      "doc_id": "sec_CR_10-Q_2023-08-02_1",
+      "cik": "0001944013",
+      "issuer": "Crane Company",
+      "form": "10-Q",
+      "filing_date": "2023-08-02",
+      "report_date": "2023-06-30",
+      "accession_number": "0001628280-23-026826",
+      "url": "https://www.sec.gov/Archives/edgar/data/1944013/000162828023026826/cr-20230630.htm",
+      "fetched_at": "2026-12-01T05:24:41.299435+00:00",
+      "raw_sha256": "43af6606b7e2d0cef2e276edd6089ad75d4eb39ccc68915d16d66866bc3b7038",
+      "text_sha256": "024a2bb2a616f13ce26af9d66f1fdc4c6b2f09bddf264883746098ac857de0fa",
+      "text_chars": 114458,
+      "local_text_path": "corpora\\task_068\\text\\sec_CR_10-Q_2023-08-02_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 121,
+  "chunks_sha256": "d979088de0b68e06edd70e1ce9ae751b0b193fd4f7e14eb781b1258be3ee4b6a"
+}

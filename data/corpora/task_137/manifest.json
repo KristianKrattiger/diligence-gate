@@ -1,0 +1,41 @@
+{
+  "dataset_id": 137,
+  "issuer_query": "Sanmina",
+  "cik": "0000897723",
+  "ticker": "SANM",
+  "docs": [
+    {
+      "doc_id": "sec_SANM_10-Q_2020-07-31_0",
+      "cik": "0000897723",
+      "issuer": "Sanmina",
+      "form": "10-Q",
+      "filing_date": "2020-07-31",
+      "report_date": "2020-06-27",
+      "accession_number": "0000897723-20-000028",
+      "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772320000028/sanm-20200627.htm",
+      "fetched_at": "2026-12-01T05:25:34.637096+00:00",
+      "raw_sha256": "02858fef26add88eda9de05217ef776b753e7eddd4543b0d7a9359eeb5e2462a",
+      "text_sha256": "a18be3bbea74481157829590a230369e3d4b0ec196ed55f0ba319e8d3bce9225",
+      "text_chars": 175648,
+      "local_text_path": "corpora\\task_137\\text\\sec_SANM_10-Q_2020-07-31_0.txt"
+    },
+    {
+      "doc_id": "sec_SANM_10-Q_2020-04-29_1",
+      "cik": "0000897723",
+      "issuer": "Sanmina",
+      "form": "10-Q",
+      "filing_date": "2020-04-29",
+      "report_date": "2020-03-28",
+      "accession_number": "0000897723-20-000014",
+      "url": "https://www.sec.gov/Archives/edgar/data/897723/000089772320000014/sanminamar28202010-q.htm",
+      "fetched_at": "2026-12-01T05:25:35.179431+00:00",
+      "raw_sha256": "4b46dff62c3166118a0f90ddbcc97d96be449fe876268dce0c53abd570b42f23",
+      "text_sha256": "08e6a75de7d75de4b119d688d21b78dc35b1a8a2c61e7c5b2498071fcb659868",
+      "text_chars": 173386,
+      "local_text_path": "corpora\\task_137\\text\\sec_SANM_10-Q_2020-04-29_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 181,
+  "chunks_sha256": "feeec7bfcb225b365837e767e19bae68583280fd4a9615c07adac3f02c04ef45"
+}

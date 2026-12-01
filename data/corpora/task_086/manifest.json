@@ -1,0 +1,41 @@
+{
+  "dataset_id": 86,
+  "issuer_query": "McKesson",
+  "cik": "0000927653",
+  "ticker": "MCK",
+  "docs": [
+    {
+      "doc_id": "sec_MCK_10-K_2022-05-09_0",
+      "cik": "0000927653",
+      "issuer": "McKesson",
+      "form": "10-K",
+      "filing_date": "2022-05-09",
+      "report_date": "2022-03-31",
+      "accession_number": "0000927653-22-000051",
+      "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765322000051/mck-20220331.htm",
+      "fetched_at": "2026-12-01T05:25:13.005155+00:00",
+      "raw_sha256": "b063f5a41c9c705e2195baebeb8128b269e583632ecae09bd3dc130a7c345c4e",
+      "text_sha256": "456df72c1678d44812943a8cea516a0e26fbccec8edfc7b4455aaff63246c63b",
+      "text_chars": 553438,
+      "local_text_path": "corpora\\task_086\\text\\sec_MCK_10-K_2022-05-09_0.txt"
+    },
+    {
+      "doc_id": "sec_MCK_10-Q_2022-08-04_1",
+      "cik": "0000927653",
+      "issuer": "McKesson",
+      "form": "10-Q",
+      "filing_date": "2022-08-04",
+      "report_date": "2022-06-30",
+      "accession_number": "0000927653-22-000077",
+      "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765322000077/mck-20220630.htm",
+      "fetched_at": "2026-12-01T05:25:13.736942+00:00",
+      "raw_sha256": "7bb818b41c30336d0e40e30ee14bc5d546cdfdfea19c68bea5701794cf91db2d",
+      "text_sha256": "98ae370423fb8880e28239b51f5ab7c0579a1bdbc50401715a260cf166c9e11e",
+      "text_chars": 169489,
+      "local_text_path": "corpora\\task_086\\text\\sec_MCK_10-Q_2022-08-04_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 379,
+  "chunks_sha256": "6f7647b910ffdd7f436ee22f5e9f1de573dd096b79a1cd798a998dc260492567"
+}

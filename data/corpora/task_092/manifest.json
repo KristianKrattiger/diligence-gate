@@ -1,0 +1,41 @@
+{
+  "dataset_id": 92,
+  "issuer_query": "Agree Realty",
+  "cik": "0000917251",
+  "ticker": "ADC",
+  "docs": [
+    {
+      "doc_id": "sec_ADC_10-Q_2026-04-21_0",
+      "cik": "0000917251",
+      "issuer": "Agree Realty",
+      "form": "10-Q",
+      "filing_date": "2026-04-21",
+      "report_date": "2026-03-31",
+      "accession_number": "0000917251-26-000047",
+      "url": "https://www.sec.gov/Archives/edgar/data/917251/000091725126000047/adc-20260331.htm",
+      "fetched_at": "2026-12-01T05:02:33.802972+00:00",
+      "raw_sha256": "729b4d278908ad20ae624c5359c9f61572a6f42933d32233c4420442d111b6bd",
+      "text_sha256": "1b2f9cf67d79b97a10f92003726d1fd830a21cc63a91e1fba561acd82c642484",
+      "text_chars": 165231,
+      "local_text_path": "corpora\\task_092\\text\\sec_ADC_10-Q_2026-04-21_0.txt"
+    },
+    {
+      "doc_id": "sec_ADC_10-Q_2026-07-30_1",
+      "cik": "0000917251",
+      "issuer": "Agree Realty",
+      "form": "10-Q",
+      "filing_date": "2026-07-30",
+      "report_date": "2026-06-30",
+      "accession_number": "0000917251-26-000063",
+      "url": "https://www.sec.gov/Archives/edgar/data/917251/000091725126000063/adc-20260630.htm",
+      "fetched_at": "2026-12-01T05:02:34.326061+00:00",
+      "raw_sha256": "69b4dd50c36ee1e0f111c490367c3c92969e4ec78633bf1a59803d273c36eccd",
+      "text_sha256": "50ce23706cacea4dd91f494a0be76503079be9c327aecd0b4401e82456141533",
+      "text_chars": 174715,
+      "local_text_path": "corpora\\task_092\\text\\sec_ADC_10-Q_2026-07-30_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 178,
+  "chunks_sha256": "91450fd1fd4a70180f41b6bd139d7a57a04a43fd8829f8f8b0c5bbc0df39eba1"
+}

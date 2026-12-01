@@ -1,0 +1,41 @@
+{
+  "dataset_id": 11,
+  "issuer_query": "Freedom Holding Corp",
+  "cik": "0000924805",
+  "ticker": "FRHC",
+  "docs": [
+    {
+      "doc_id": "sec_FRHC_10-K_2024-06-14_0",
+      "cik": "0000924805",
+      "issuer": "Freedom Holding Corp",
+      "form": "10-K",
+      "filing_date": "2024-06-14",
+      "report_date": "2024-03-31",
+      "accession_number": "0000924805-24-000041",
+      "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480524000041/frhc-20240331.htm",
+      "fetched_at": "2026-12-01T05:00:59.813627+00:00",
+      "raw_sha256": "60fa1d053559edb21728d25a4df6e88d31b0342f053d8ac65b4c082aacac546a",
+      "text_sha256": "9237471e71d0613ed0ad01ed8fac8600857a22328c152a555bf87934a2cb9864",
+      "text_chars": 684581,
+      "local_text_path": "corpora\\task_011\\text\\sec_FRHC_10-K_2024-06-14_0.txt"
+    },
+    {
+      "doc_id": "sec_FRHC_10-Q_2024-08-09_1",
+      "cik": "0000924805",
+      "issuer": "Freedom Holding Corp",
+      "form": "10-Q",
+      "filing_date": "2024-08-09",
+      "report_date": "2024-06-30",
+      "accession_number": "0000924805-24-000060",
+      "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480524000060/frhc-20240630.htm",
+      "fetched_at": "2026-12-01T05:01:01.087122+00:00",
+      "raw_sha256": "c04f6fc674e1b640da1d8d6167efc573617e1de05a61459f859c6f09188caa0f",
+      "text_sha256": "6b5a922bb7830afec98c48b647cf7b7c63ec1903633a3bd9ce5c70f5ee59f8cc",
+      "text_chars": 233294,
+      "local_text_path": "corpora\\task_011\\text\\sec_FRHC_10-Q_2024-08-09_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 477,
+  "chunks_sha256": "d08c887f03dc948b9ec515176b4072a9d7eaa6a6269b468d6aa17c09ead1c8bd"
+}

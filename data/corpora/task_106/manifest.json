@@ -1,0 +1,41 @@
+{
+  "dataset_id": 106,
+  "issuer_query": "Wingstop",
+  "cik": "0001636222",
+  "ticker": "WING",
+  "docs": [
+    {
+      "doc_id": "sec_WING_10-K_2026-02-18_0",
+      "cik": "0001636222",
+      "issuer": "Wingstop",
+      "form": "10-K",
+      "filing_date": "2026-02-18",
+      "report_date": "2025-12-27",
+      "accession_number": "0001636222-26-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/1636222/000163622226000008/wing-20251227.htm",
+      "fetched_at": "2026-12-01T05:02:49.726790+00:00",
+      "raw_sha256": "867fdea4a0e0e9300ca35ccac8230610823861428b8da2b81bc8b54e7f92d993",
+      "text_sha256": "7ab8320012866fc8052e0ab470b9e9acc0a775ca91cd64aff2bd72f9959ddd32",
+      "text_chars": 273164,
+      "local_text_path": "corpora\\task_106\\text\\sec_WING_10-K_2026-02-18_0.txt"
+    },
+    {
+      "doc_id": "sec_WING_10-Q_2025-04-30_1",
+      "cik": "0001636222",
+      "issuer": "Wingstop",
+      "form": "10-Q",
+      "filing_date": "2025-04-30",
+      "report_date": "2025-03-29",
+      "accession_number": "0001636222-25-000059",
+      "url": "https://www.sec.gov/Archives/edgar/data/1636222/000163622225000059/wing-20250329.htm",
+      "fetched_at": "2026-12-01T05:02:50.047463+00:00",
+      "raw_sha256": "e8edfa0687083ab9e3e53e37ac1f1fd2244beadbd7e03bb36e33e24025a19876",
+      "text_sha256": "ef76ca2a5df86fa3cc7ba7134a571e13ee5ee4564332708779bddee23716a1a6",
+      "text_chars": 81559,
+      "local_text_path": "corpora\\task_106\\text\\sec_WING_10-Q_2025-04-30_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 185,
+  "chunks_sha256": "94861d7c5337ded741454d215efa9f0305a4197396e62d83884d1976e1053bf3"
+}

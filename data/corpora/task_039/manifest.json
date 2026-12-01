@@ -1,0 +1,41 @@
+{
+  "dataset_id": 39,
+  "issuer_query": "Oasis Petroleum",
+  "cik": "0001486159",
+  "ticker": "CHRD",
+  "docs": [
+    {
+      "doc_id": "sec_CHRD_10-K_2025-02-27_0",
+      "cik": "0001486159",
+      "issuer": "Oasis Petroleum",
+      "form": "10-K",
+      "filing_date": "2025-02-27",
+      "report_date": "2024-12-31",
+      "accession_number": "0001486159-25-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/1486159/000148615925000005/chrd-20241231.htm",
+      "fetched_at": "2026-12-01T05:24:15.626185+00:00",
+      "raw_sha256": "b86693a42fff17af6b81646a0086d115441723f6c3fa2d268133fc9b3614cdb3",
+      "text_sha256": "38a7f0a988509b4598a77b422544ac9d9fdcb77803a57af511845060b80c4f74",
+      "text_chars": 637862,
+      "local_text_path": "corpora\\task_039\\text\\sec_CHRD_10-K_2025-02-27_0.txt"
+    },
+    {
+      "doc_id": "sec_CHRD_10-K_2021-03-08_1",
+      "cik": "0001486159",
+      "issuer": "Oasis Petroleum",
+      "form": "10-K",
+      "filing_date": "2021-03-08",
+      "report_date": "2020-12-31",
+      "accession_number": "0001486159-21-000017",
+      "url": "https://www.sec.gov/Archives/edgar/data/1486159/000148615921000017/oas-20201231.htm",
+      "fetched_at": "2026-12-01T05:24:16.901659+00:00",
+      "raw_sha256": "2dd3761ad6e4d58d2f9efa021b808961f0353e6a9391be341285edb70057d7a8",
+      "text_sha256": "0fa2ab784fea97ead92b6cfb2bdd3c8acce8a0b0953db08495029f55accd3677",
+      "text_chars": 734227,
+      "local_text_path": "corpora\\task_039\\text\\sec_CHRD_10-K_2021-03-08_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 710,
+  "chunks_sha256": "929d1753f755367652616c1978c56cc1da01a22c55003ad5dd9df0129f37ad62"
+}

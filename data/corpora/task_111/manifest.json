@@ -1,0 +1,41 @@
+{
+  "dataset_id": 111,
+  "issuer_query": "Ralph Lauren",
+  "cik": "0001037038",
+  "ticker": "RL",
+  "docs": [
+    {
+      "doc_id": "sec_RL_10-K_2026-05-21_0",
+      "cik": "0001037038",
+      "issuer": "Ralph Lauren",
+      "form": "10-K",
+      "filing_date": "2026-05-21",
+      "report_date": "2026-03-28",
+      "accession_number": "0001628280-26-037074",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037038/000162828026037074/rl-20260328.htm",
+      "fetched_at": "2026-12-01T05:25:20.952748+00:00",
+      "raw_sha256": "3116f09e89f27efa98b0356f64238252ecebf39c47aa79d09bbb2baad7308ac4",
+      "text_sha256": "e28718840454eefb9626242085449be2ae70a1e2b9adf598c57e89886b89d0f0",
+      "text_chars": 493350,
+      "local_text_path": "corpora\\task_111\\text\\sec_RL_10-K_2026-05-21_0.txt"
+    },
+    {
+      "doc_id": "sec_RL_10-K_2021-05-20_1",
+      "cik": "0001037038",
+      "issuer": "Ralph Lauren",
+      "form": "10-K",
+      "filing_date": "2021-05-20",
+      "report_date": "2021-03-27",
+      "accession_number": "0001037038-21-000022",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037038/000103703821000022/rl-20210327.htm",
+      "fetched_at": "2026-12-01T05:25:21.912238+00:00",
+      "raw_sha256": "c56da5842d9ff764c6b524208e18dcfa5298f0d154d0e9d0bbf101341f902ce1",
+      "text_sha256": "b7849acc903a3a4c718a3937b33f1100ac533052a49a1c7a75ff4835c7c7bf5f",
+      "text_chars": 566496,
+      "local_text_path": "corpora\\task_111\\text\\sec_RL_10-K_2021-05-20_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 564,
+  "chunks_sha256": "a43a0f6af5fda6f114515207a7b8ac98b29fc056dafed16b71526e229e447b9f"
+}

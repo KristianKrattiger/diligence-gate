@@ -1,0 +1,41 @@
+{
+  "dataset_id": 83,
+  "issuer_query": "WM Outrigger Re",
+  "cik": "0000776867",
+  "ticker": "WTM",
+  "docs": [
+    {
+      "doc_id": "sec_WTM_10-K_2026-02-27_0",
+      "cik": "0000776867",
+      "issuer": "WM Outrigger Re",
+      "form": "10-K",
+      "filing_date": "2026-02-27",
+      "report_date": "2025-12-31",
+      "accession_number": "0001628280-26-012603",
+      "url": "https://www.sec.gov/Archives/edgar/data/776867/000162828026012603/wtm-20251231.htm",
+      "fetched_at": "2026-12-01T05:25:06.520939+00:00",
+      "raw_sha256": "e93a74889d1dd30a5f2b0ab84298580daf179e69a991dc78257d866ef9fded0b",
+      "text_sha256": "6d96e23c53e413d94ea6ce64c36112bfa12b06599d6e550a91f48ee7ac1064cb",
+      "text_chars": 743088,
+      "local_text_path": "corpora\\task_083\\text\\sec_WTM_10-K_2026-02-27_0.txt"
+    },
+    {
+      "doc_id": "sec_WTM_10-K_2025-02-28_1",
+      "cik": "0000776867",
+      "issuer": "WM Outrigger Re",
+      "form": "10-K",
+      "filing_date": "2025-02-28",
+      "report_date": "2024-12-31",
+      "accession_number": "0000776867-25-000003",
+      "url": "https://www.sec.gov/Archives/edgar/data/776867/000077686725000003/wtm-20241231.htm",
+      "fetched_at": "2026-12-01T05:25:08.559355+00:00",
+      "raw_sha256": "066e302f74b1600b766df52385de016e1a45e0d072c00edd25f42749df586696",
+      "text_sha256": "04620b2ae20fc009f20d0c5d6d2e5c01fcb677dc5f04623393d7dc75a506ccd0",
+      "text_chars": 723126,
+      "local_text_path": "corpora\\task_083\\text\\sec_WTM_10-K_2025-02-28_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 758,
+  "chunks_sha256": "ec6f2589f6a819ef1cc5763c414d16a3baa93563c855244def6932d7aec960e1"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 98,
+  "issuer_query": "PMT",
+  "cik": "0001464423",
+  "ticker": "PMT",
+  "docs": [
+    {
+      "doc_id": "sec_PMT_10-K_2025-02-20_0",
+      "cik": "0001464423",
+      "issuer": "PMT",
+      "form": "10-K",
+      "filing_date": "2025-02-20",
+      "report_date": "2024-12-31",
+      "accession_number": "0000950170-25-024124",
+      "url": "https://www.sec.gov/Archives/edgar/data/1464423/000095017025024124/pmt-20241231.htm",
+      "fetched_at": "2026-12-01T05:02:41.247879+00:00",
+      "raw_sha256": "6ddfcda56a3cd290f0825c08a22973eab64ef0471041c9dab6d622ef61ed7b36",
+      "text_sha256": "d2ce47f31467d5c93e47056e0b297cd028356a782030eb96a465b893a234f159",
+      "text_chars": 614605,
+      "local_text_path": "corpora\\task_098\\text\\sec_PMT_10-K_2025-02-20_0.txt"
+    },
+    {
+      "doc_id": "sec_PMT_10-K_2024-02-22_1",
+      "cik": "0001464423",
+      "issuer": "PMT",
+      "form": "10-K",
+      "filing_date": "2024-02-22",
+      "report_date": "2023-12-31",
+      "accession_number": "0000950170-24-018760",
+      "url": "https://www.sec.gov/Archives/edgar/data/1464423/000095017024018760/pmt-20231231.htm",
+      "fetched_at": "2026-12-01T05:02:44.424455+00:00",
+      "raw_sha256": "fb22090b2931d5856be1197fdd09338e757a4c01b1115521742dd59be6ebbbff",
+      "text_sha256": "0ed32e49bf5a70fb5fee8f1f5cc999c4fd3274039590d8d2b004d73b59d2a7dc",
+      "text_chars": 594575,
+      "local_text_path": "corpora\\task_098\\text\\sec_PMT_10-K_2024-02-22_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 634,
+  "chunks_sha256": "f48c208344836a74644f239df6948c2b9d7625206da710cc074f0e5861159360"
+}

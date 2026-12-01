@@ -1,0 +1,41 @@
+{
+  "dataset_id": 31,
+  "issuer_query": "Ionis",
+  "cik": "0000874015",
+  "ticker": "IONS",
+  "docs": [
+    {
+      "doc_id": "sec_IONS_10-K_2025-02-19_0",
+      "cik": "0000874015",
+      "issuer": "Ionis",
+      "form": "10-K",
+      "filing_date": "2025-02-19",
+      "report_date": "2024-12-31",
+      "accession_number": "0000874015-25-000089",
+      "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401525000089/form10k.htm",
+      "fetched_at": "2026-12-01T05:01:24.595079+00:00",
+      "raw_sha256": "651c9751f787bd1cd15ebccb2e3da21f94e15b90708fdd3ae5354a18d71e0fbd",
+      "text_sha256": "a2f0c74e58d96e37266306893fc97a4c6619cc5ae9fd7f1f2c888c606125c513",
+      "text_chars": 514014,
+      "local_text_path": "corpora\\task_031\\text\\sec_IONS_10-K_2025-02-19_0.txt"
+    },
+    {
+      "doc_id": "sec_IONS_10-K_2022-02-25_1",
+      "cik": "0000874015",
+      "issuer": "Ionis",
+      "form": "10-K",
+      "filing_date": "2022-02-25",
+      "report_date": "2021-12-31",
+      "accession_number": "0000874015-22-000079",
+      "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401522000079/form10k.htm",
+      "fetched_at": "2026-12-01T05:01:26.043152+00:00",
+      "raw_sha256": "b7f4952caafec23b85894d8ba6597accf8c278f705f910ccdbe1ccccb880f302",
+      "text_sha256": "7974dcb71f80e4a27fb571ca4f8c299ec06571e96ef8a8a316377cc22b52cf08",
+      "text_chars": 578343,
+      "local_text_path": "corpora\\task_031\\text\\sec_IONS_10-K_2022-02-25_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 577,
+  "chunks_sha256": "af0d1be12bd31f4eb1cd9fa4049b0a4387dc3d625123c81d607fcebd2bff4196"
+}

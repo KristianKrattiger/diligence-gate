@@ -1,0 +1,41 @@
+{
+  "dataset_id": 114,
+  "issuer_query": "Dutch",
+  "cik": "0001866581",
+  "ticker": "BROS",
+  "docs": [
+    {
+      "doc_id": "sec_BROS_10-Q_2022-08-11_0",
+      "cik": "0001866581",
+      "issuer": "Dutch",
+      "form": "10-Q",
+      "filing_date": "2022-08-11",
+      "report_date": "2022-06-30",
+      "accession_number": "0001866581-22-000092",
+      "url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658122000092/bros-20220630.htm",
+      "fetched_at": "2026-12-01T05:02:55.482439+00:00",
+      "raw_sha256": "ab01da98b180efe0353624176c0cfb6057de9d7c6281203030f7c0a3fb06b15b",
+      "text_sha256": "f53000a53cf42ef68ea6730535d122799ece5b4387c7eb1ddeee172a3121bfc3",
+      "text_chars": 343705,
+      "local_text_path": "corpora\\task_114\\text\\sec_BROS_10-Q_2022-08-11_0.txt"
+    },
+    {
+      "doc_id": "sec_BROS_10-Q_2022-05-12_1",
+      "cik": "0001866581",
+      "issuer": "Dutch",
+      "form": "10-Q",
+      "filing_date": "2022-05-12",
+      "report_date": "2022-03-31",
+      "accession_number": "0001866581-22-000054",
+      "url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658122000054/bros-20220331.htm",
+      "fetched_at": "2026-12-01T05:02:56.190468+00:00",
+      "raw_sha256": "6b77d07d6cf646484f042e9522a14c37f73a037584a3219fa096597d1879ccd3",
+      "text_sha256": "821a9cc668f22a256261c235eae8d4a2b9eb81df576f0e01057b43f7e64b05f1",
+      "text_chars": 321191,
+      "local_text_path": "corpora\\task_114\\text\\sec_BROS_10-Q_2022-05-12_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 348,
+  "chunks_sha256": "6084e40ef0843050ace03277aaa182bc8b197ba0e4dfbc6350bad9ebc00a12a5"
+}

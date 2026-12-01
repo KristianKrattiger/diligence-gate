@@ -1,0 +1,41 @@
+{
+  "dataset_id": 57,
+  "issuer_query": "SLB",
+  "cik": "0000087347",
+  "ticker": "SLB",
+  "docs": [
+    {
+      "doc_id": "sec_SLB_10-Q_2022-07-27_0",
+      "cik": "0000087347",
+      "issuer": "SLB",
+      "form": "10-Q",
+      "filing_date": "2022-07-27",
+      "report_date": "2022-06-30",
+      "accession_number": "0001564590-22-026594",
+      "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459022026594/slb-10q_20220630.htm",
+      "fetched_at": "2026-12-01T05:24:30.377156+00:00",
+      "raw_sha256": "c3b419b6f55b8ca74a51365ce6ad440bd5d0c4e96d0ab9c34793916f6a2821f0",
+      "text_sha256": "b0f4f357e533804c51045b6bab817b85b13c01d2c61220585d64b3f45247bb56",
+      "text_chars": 67122,
+      "local_text_path": "corpora\\task_057\\text\\sec_SLB_10-Q_2022-07-27_0.txt"
+    },
+    {
+      "doc_id": "sec_SLB_10-Q_2022-04-27_1",
+      "cik": "0000087347",
+      "issuer": "SLB",
+      "form": "10-Q",
+      "filing_date": "2022-04-27",
+      "report_date": "2022-03-31",
+      "accession_number": "0001564590-22-015889",
+      "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459022015889/slb-10q_20220331.htm",
+      "fetched_at": "2026-12-01T05:24:30.891324+00:00",
+      "raw_sha256": "78c583c603ccc3929e5ee092e50319da9da3cd3d400e881cbfcaa3b5fb248cef",
+      "text_sha256": "d7b0ee70b088a2261e98cda1ee4810a5acceacdbd025d77813a5b4c16f11642c",
+      "text_chars": 61128,
+      "local_text_path": "corpora\\task_057\\text\\sec_SLB_10-Q_2022-04-27_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 66,
+  "chunks_sha256": "684ea4475750346fff6b5beddf22b93acc16cfcf347972d918f2a042c69b761c"
+}

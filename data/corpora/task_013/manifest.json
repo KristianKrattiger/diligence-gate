@@ -1,0 +1,41 @@
+{
+  "dataset_id": 13,
+  "issuer_query": "Webster Financial",
+  "cik": "0000801337",
+  "ticker": "WBS",
+  "docs": [
+    {
+      "doc_id": "sec_WBS_10-Q_2023-08-08_0",
+      "cik": "0000801337",
+      "issuer": "Webster Financial",
+      "form": "10-Q",
+      "filing_date": "2023-08-08",
+      "report_date": "2023-06-30",
+      "accession_number": "0000801337-23-000030",
+      "url": "https://www.sec.gov/Archives/edgar/data/801337/000080133723000030/wbs-20230630.htm",
+      "fetched_at": "2026-12-01T05:23:51.362197+00:00",
+      "raw_sha256": "01af7e0e3e104d97819501982fc9b9db56ba35b3da559186e66447ad4666337f",
+      "text_sha256": "d8a868d786542ae4b97576127edb37bc773afae11591beb4932ce1a2a1e2cca2",
+      "text_chars": 340664,
+      "local_text_path": "corpora\\task_013\\text\\sec_WBS_10-Q_2023-08-08_0.txt"
+    },
+    {
+      "doc_id": "sec_WBS_10-Q_2023-05-08_1",
+      "cik": "0000801337",
+      "issuer": "Webster Financial",
+      "form": "10-Q",
+      "filing_date": "2023-05-08",
+      "report_date": "2023-03-31",
+      "accession_number": "0000801337-23-000020",
+      "url": "https://www.sec.gov/Archives/edgar/data/801337/000080133723000020/wbs-20230331.htm",
+      "fetched_at": "2026-12-01T05:23:52.829137+00:00",
+      "raw_sha256": "29fc1cd7560113ffcf69db23a56bd44e9f1c6881c45abe456c4aa9723d137688",
+      "text_sha256": "a43798d6f2ba275cca079e24d3e560836ff5adfdd63ee022ca81919271d41916",
+      "text_chars": 297911,
+      "local_text_path": "corpora\\task_013\\text\\sec_WBS_10-Q_2023-05-08_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 332,
+  "chunks_sha256": "a2a3c1a1eadb467a7dd6b0fd81f8ee4bd03b7b680284d403f691d55d953f0989"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 136,
+  "issuer_query": "Unity",
+  "cik": "0001810806",
+  "ticker": "U",
+  "docs": [
+    {
+      "doc_id": "sec_U_10-Q_2025-11-05_0",
+      "cik": "0001810806",
+      "issuer": "Unity",
+      "form": "10-Q",
+      "filing_date": "2025-11-05",
+      "report_date": "2025-09-30",
+      "accession_number": "0001810806-25-000169",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810806/000181080625000169/unity-20250930.htm",
+      "fetched_at": "2026-12-01T05:25:32.846521+00:00",
+      "raw_sha256": "42e46c415eb2b47eb5f16b481afbd1b51ca04f3cb62eedb7f55e51122d9ae1c7",
+      "text_sha256": "139613db0bc2b1f6098bbe7f8f439575616cacf965ad27e46fda65abaed9c30c",
+      "text_chars": 96237,
+      "local_text_path": "corpora\\task_136\\text\\sec_U_10-Q_2025-11-05_0.txt"
+    },
+    {
+      "doc_id": "sec_U_10-Q_2024-11-07_1",
+      "cik": "0001810806",
+      "issuer": "Unity",
+      "form": "10-Q",
+      "filing_date": "2024-11-07",
+      "report_date": "2024-09-30",
+      "accession_number": "0001810806-24-000227",
+      "url": "https://www.sec.gov/Archives/edgar/data/1810806/000181080624000227/unity-20240930.htm",
+      "fetched_at": "2026-12-01T05:25:33.427129+00:00",
+      "raw_sha256": "fc673c2b496a143909fc40e3cec5ec9d8972eb957b779be52f938a5943966cb5",
+      "text_sha256": "764b1022a9628704b7fc2be83f7e34bc75bd564647ea13f97d0558cf1496232a",
+      "text_chars": 253091,
+      "local_text_path": "corpora\\task_136\\text\\sec_U_10-Q_2024-11-07_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 183,
+  "chunks_sha256": "05653ec354d747b833965c2528bc466bfec6d616d6727f902e015f410fb54ca2"
+}

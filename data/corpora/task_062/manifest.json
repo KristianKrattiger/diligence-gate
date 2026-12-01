@@ -1,0 +1,41 @@
+{
+  "dataset_id": 62,
+  "issuer_query": "Federal Signal Corporation",
+  "cik": "0000277509",
+  "ticker": "FSS",
+  "docs": [
+    {
+      "doc_id": "sec_FSS_10-K_2021-02-25_0",
+      "cik": "0000277509",
+      "issuer": "Federal Signal Corporation",
+      "form": "10-K",
+      "filing_date": "2021-02-25",
+      "report_date": "2020-12-31",
+      "accession_number": "0000277509-21-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/277509/000027750921000005/fss-20201231.htm",
+      "fetched_at": "2026-12-01T05:24:37.398532+00:00",
+      "raw_sha256": "5ae482036855551d552dfb994624469d14104c91d7fdfccae9024babe757247a",
+      "text_sha256": "a31cf80b18c6c659bed6576feff1ff61d3786a5fee377bff3bb37da62658dbfd",
+      "text_chars": 325615,
+      "local_text_path": "corpora\\task_062\\text\\sec_FSS_10-K_2021-02-25_0.txt"
+    },
+    {
+      "doc_id": "sec_FSS_10-Q_2020-04-29_1",
+      "cik": "0000277509",
+      "issuer": "Federal Signal Corporation",
+      "form": "10-Q",
+      "filing_date": "2020-04-29",
+      "report_date": "2020-03-31",
+      "accession_number": "0000277509-20-000030",
+      "url": "https://www.sec.gov/Archives/edgar/data/277509/000027750920000030/fss-2020331x10q.htm",
+      "fetched_at": "2026-12-01T05:24:37.779639+00:00",
+      "raw_sha256": "309a8899fe42e73b9f43ed40887cb6140ec05b6e9a7cab3d6e20fcf50382dc8a",
+      "text_sha256": "b4f54d2468b2cf94b395c31b78dadce5bd6a542cf32e4d725ac85d58505d4f88",
+      "text_chars": 118968,
+      "local_text_path": "corpora\\task_062\\text\\sec_FSS_10-Q_2020-04-29_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 232,
+  "chunks_sha256": "867cb98ef2549b955cf2af59e3a77ca2a57614653318f4f840c76744a20a7bc0"
+}

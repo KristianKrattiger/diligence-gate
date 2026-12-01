@@ -1,0 +1,41 @@
+{
+  "dataset_id": 48,
+  "issuer_query": "Patterson-UTI Energy",
+  "cik": "0000889900",
+  "ticker": "PTEN",
+  "docs": [
+    {
+      "doc_id": "sec_PTEN_10-Q_2026-11-02_0",
+      "cik": "0000889900",
+      "issuer": "Patterson-UTI Energy",
+      "form": "10-Q",
+      "filing_date": "2026-11-02",
+      "report_date": "2026-09-30",
+      "accession_number": "0000889900-26-000072",
+      "url": "https://www.sec.gov/Archives/edgar/data/889900/000088990026000072/pten-20260930.htm",
+      "fetched_at": "2026-12-01T05:24:26.714420+00:00",
+      "raw_sha256": "21ba3fab5e26e8029b60af63fca83e121a468bff2e26ca707aa297aa60fb8a2d",
+      "text_sha256": "f7579b78556f8296c4a970405d9321974d90268e1dc186091ba28c167341e746",
+      "text_chars": 151245,
+      "local_text_path": "corpora\\task_048\\text\\sec_PTEN_10-Q_2026-11-02_0.txt"
+    },
+    {
+      "doc_id": "sec_PTEN_10-Q_2021-11-02_1",
+      "cik": "0000889900",
+      "issuer": "Patterson-UTI Energy",
+      "form": "10-Q",
+      "filing_date": "2021-11-02",
+      "report_date": "2021-09-30",
+      "accession_number": "0000950170-21-002664",
+      "url": "https://www.sec.gov/Archives/edgar/data/889900/000095017021002664/pten-20210930.htm",
+      "fetched_at": "2026-12-01T05:24:27.460213+00:00",
+      "raw_sha256": "563722d7f5180bdd90816ba52224c63686ac250e26e4ef8fbf62eda7ccfe0ae2",
+      "text_sha256": "e22f47952f20c48fc1ed61e44fd7c3f6c333e10c38d5f0b531a7a2027a64ef04",
+      "text_chars": 163830,
+      "local_text_path": "corpora\\task_048\\text\\sec_PTEN_10-Q_2021-11-02_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 163,
+  "chunks_sha256": "fc302ab42cfedab2f95f1956275039423eebe26c292892ced8fbede15e7d7284"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 56,
+  "issuer_query": "PBF Energy",
+  "cik": "0001534504",
+  "ticker": "PBF",
+  "docs": [
+    {
+      "doc_id": "sec_PBF_10-Q_2022-10-27_0",
+      "cik": "0001534504",
+      "issuer": "PBF Energy",
+      "form": "10-Q",
+      "filing_date": "2022-10-27",
+      "report_date": "2022-09-30",
+      "accession_number": "0001534504-22-000069",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450422000069/pbf-20220930.htm",
+      "fetched_at": "2026-12-01T05:01:53.098347+00:00",
+      "raw_sha256": "0e4482267df915c8df30e03b4dab32a2dc0270274977a0f5d4aff82f0b1ad9a6",
+      "text_sha256": "0870230bd8af2081ea16257eec99e99a6f5220ab8c90f71320cb43f7d6e7c45b",
+      "text_chars": 264850,
+      "local_text_path": "corpora\\task_056\\text\\sec_PBF_10-Q_2022-10-27_0.txt"
+    },
+    {
+      "doc_id": "sec_PBF_10-Q_2021-10-28_1",
+      "cik": "0001534504",
+      "issuer": "PBF Energy",
+      "form": "10-Q",
+      "filing_date": "2021-10-28",
+      "report_date": "2021-09-30",
+      "accession_number": "0001534504-21-000043",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450421000043/pbf-20210930.htm",
+      "fetched_at": "2026-12-01T05:01:54.449995+00:00",
+      "raw_sha256": "0ce58177af6abe5548bc5168d11909f42249a59ab546916f40f288de379495f9",
+      "text_sha256": "d6034ca3eb937f28eaa9eaa88f2b756b6da497dee6f27f591461fe115b959e2a",
+      "text_chars": 299415,
+      "local_text_path": "corpora\\task_056\\text\\sec_PBF_10-Q_2021-10-28_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 289,
+  "chunks_sha256": "2f03a042fd9897f60165804dff8649df8f2c4a196badd8dcc6d209da5d90efe6"
+}

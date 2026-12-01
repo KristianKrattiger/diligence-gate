@@ -1,0 +1,41 @@
+{
+  "dataset_id": 139,
+  "issuer_query": "nLIGHT",
+  "cik": "0001124796",
+  "ticker": "LASR",
+  "docs": [
+    {
+      "doc_id": "sec_LASR_10-K_2025-02-28_0",
+      "cik": "0001124796",
+      "issuer": "nLIGHT",
+      "form": "10-K",
+      "filing_date": "2025-02-28",
+      "report_date": "2024-12-31",
+      "accession_number": "0001124796-25-000021",
+      "url": "https://www.sec.gov/Archives/edgar/data/1124796/000112479625000021/lasr-20241231.htm",
+      "fetched_at": "2026-12-01T05:25:36.370572+00:00",
+      "raw_sha256": "58b2a8e8e3fd0d933407c921225a27bf1f6aa91b824323a67837e64a41331731",
+      "text_sha256": "993b51c66074c57eb8b6b885d22de24aac4a623a046d249d69f9eb53b786a56f",
+      "text_chars": 238592,
+      "local_text_path": "corpora\\task_139\\text\\sec_LASR_10-K_2025-02-28_0.txt"
+    },
+    {
+      "doc_id": "sec_LASR_10-Q_2024-05-03_1",
+      "cik": "0001124796",
+      "issuer": "nLIGHT",
+      "form": "10-Q",
+      "filing_date": "2024-05-03",
+      "report_date": "2024-03-31",
+      "accession_number": "0001124796-24-000058",
+      "url": "https://www.sec.gov/Archives/edgar/data/1124796/000112479624000058/lasr-20240331.htm",
+      "fetched_at": "2026-12-01T05:25:36.729167+00:00",
+      "raw_sha256": "700e30c9d8e71fc3860d5b61ba842109c6cec8b6c66441fe8032960fcde43d05",
+      "text_sha256": "8bde919956910d323731a354a4a96f9a3a39ea8aac7fdcd42ce5c2b8756c714b",
+      "text_chars": 64837,
+      "local_text_path": "corpora\\task_139\\text\\sec_LASR_10-Q_2024-05-03_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 158,
+  "chunks_sha256": "a277d95c8071a46e4d6bc7f75f071a1561a29136996b0c7d805fab9315423e5a"
+}

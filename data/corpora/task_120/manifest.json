@@ -1,0 +1,41 @@
+{
+  "dataset_id": 120,
+  "issuer_query": "Restaurant Brands International",
+  "cik": "0001618756",
+  "ticker": "QSR",
+  "docs": [
+    {
+      "doc_id": "sec_QSR_10-K_2021-02-23_0",
+      "cik": "0001618756",
+      "issuer": "Restaurant Brands International",
+      "form": "10-K",
+      "filing_date": "2021-02-23",
+      "report_date": "2020-12-31",
+      "accession_number": "0001618756-21-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1618756/000161875621000007/qsr-20201231.htm",
+      "fetched_at": "2026-12-01T05:25:26.218614+00:00",
+      "raw_sha256": "474148be4e3cc2e7d6a954599db6011434b84ee19cf4243bf418c5c91ca01f92",
+      "text_sha256": "d1bc84e951af0d509d4a08907e875eaef79fe1a0646c831b92b2678110f14133",
+      "text_chars": 431387,
+      "local_text_path": "corpora\\task_120\\text\\sec_QSR_10-K_2021-02-23_0.txt"
+    },
+    {
+      "doc_id": "sec_QSR_10-K_2019-02-22_1",
+      "cik": "0001618756",
+      "issuer": "Restaurant Brands International",
+      "form": "10-K",
+      "filing_date": "2019-02-22",
+      "report_date": "2018-12-31",
+      "accession_number": "0001618756-19-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/1618756/000161875619000005/qsr_20181231x10krounding.htm",
+      "fetched_at": "2026-12-01T05:25:27.236965+00:00",
+      "raw_sha256": "143deb32b15cf879c2ba059d334643e6ba4a6c22458950dd571e6df5ff1d47e0",
+      "text_sha256": "8aef7fcd89fb46be419066eaffb0002699715aa04dd2427e96468475f439e266",
+      "text_chars": 426469,
+      "local_text_path": "corpora\\task_120\\text\\sec_QSR_10-K_2019-02-22_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 447,
+  "chunks_sha256": "f3fbb71aaa7ff39a2e0c848ed12ee3115e42e63ababee68a5ce2283e9a9678bf"
+}

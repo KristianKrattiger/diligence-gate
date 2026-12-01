@@ -1,0 +1,41 @@
+{
+  "dataset_id": 127,
+  "issuer_query": "Synaptics'",
+  "cik": "0000817720",
+  "ticker": "SYNA",
+  "docs": [
+    {
+      "doc_id": "sec_SYNA_10-K_2022-08-22_0",
+      "cik": "0000817720",
+      "issuer": "Synaptics'",
+      "form": "10-K",
+      "filing_date": "2022-08-22",
+      "report_date": "2022-06-25",
+      "accession_number": "0000950170-22-017628",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000095017022017628/syna-20220625.htm",
+      "fetched_at": "2026-12-01T05:03:00.332180+00:00",
+      "raw_sha256": "d2a75bbaf147baad52d71cf6f500e0e1741c06330b24d5a046daca052034cba2",
+      "text_sha256": "bfde3857c196b70bff456033e4ce1a4099818e3e152d5875d02977370d4e5d91",
+      "text_chars": 358730,
+      "local_text_path": "corpora\\task_127\\text\\sec_SYNA_10-K_2022-08-22_0.txt"
+    },
+    {
+      "doc_id": "sec_SYNA_10-K_2018-08-24_1",
+      "cik": "0000817720",
+      "issuer": "Synaptics'",
+      "form": "10-K",
+      "filing_date": "2018-08-24",
+      "report_date": "2018-06-30",
+      "accession_number": "0001564590-18-022311",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000156459018022311/syna-10k_20180630.htm",
+      "fetched_at": "2026-12-01T05:03:01.468462+00:00",
+      "raw_sha256": "4c765747ae9d5bf7993ba9302704fd91e2652afb67b36d03b3192b498614736c",
+      "text_sha256": "af66116cf4153a63fd670cfead89afd3ef2f7f0cd5fd27e530caf9e198fd9906",
+      "text_chars": 343456,
+      "local_text_path": "corpora\\task_127\\text\\sec_SYNA_10-K_2018-08-24_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 375,
+  "chunks_sha256": "ab5771709d2fd8be6c1196286394aa5d95fa6c1777223efef1c585c1ba82a5a2"
+}

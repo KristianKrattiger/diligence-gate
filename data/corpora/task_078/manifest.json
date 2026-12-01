@@ -1,0 +1,41 @@
+{
+  "dataset_id": 78,
+  "issuer_query": "AFG",
+  "cik": "0001042046",
+  "ticker": "AFG",
+  "docs": [
+    {
+      "doc_id": "sec_AFG_10-K_2021-02-25_0",
+      "cik": "0001042046",
+      "issuer": "AFG",
+      "form": "10-K",
+      "filing_date": "2021-02-25",
+      "report_date": "2020-12-31",
+      "accession_number": "0001042046-21-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1042046/000104204621000011/afg-20201231.htm",
+      "fetched_at": "2026-12-01T05:24:54.811066+00:00",
+      "raw_sha256": "f427c488265addafd17a25c8daf34169a7a38b869f4ace164158052245b998cd",
+      "text_sha256": "dd5a4d11e4c73d844522092b82389990066bd30600280921289fda178b21c9a6",
+      "text_chars": 651530,
+      "local_text_path": "corpora\\task_078\\text\\sec_AFG_10-K_2021-02-25_0.txt"
+    },
+    {
+      "doc_id": "sec_AFG_10-K_2020-02-25_1",
+      "cik": "0001042046",
+      "issuer": "AFG",
+      "form": "10-K",
+      "filing_date": "2020-02-25",
+      "report_date": "2019-12-31",
+      "accession_number": "0001042046-20-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/1042046/000104204620000013/afg-2019123110k.htm",
+      "fetched_at": "2026-12-01T05:24:58.167458+00:00",
+      "raw_sha256": "744bbb633626c9d8b154ca0502101e2529e9827c896a29d08c92ee289b16e8ba",
+      "text_sha256": "8018d925983282778e92d04ca6dff141727a32833a00f9a0da69f1b8a1cc4e5d",
+      "text_chars": 631007,
+      "local_text_path": "corpora\\task_078\\text\\sec_AFG_10-K_2020-02-25_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 667,
+  "chunks_sha256": "75ba2e6a01a594e6a8f4f1f625f13e27a467c8069e281eefa296c43f2c4af9d9"
+}

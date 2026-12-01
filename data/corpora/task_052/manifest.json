@@ -1,0 +1,41 @@
+{
+  "dataset_id": 52,
+  "issuer_query": "AESI",
+  "cik": "0001984060",
+  "ticker": "AESI",
+  "docs": [
+    {
+      "doc_id": "sec_AESI_10-Q_2025-08-05_0",
+      "cik": "0001984060",
+      "issuer": "AESI",
+      "form": "10-Q",
+      "filing_date": "2025-08-05",
+      "report_date": "2025-06-30",
+      "accession_number": "0000950170-25-103095",
+      "url": "https://www.sec.gov/Archives/edgar/data/1984060/000095017025103095/aesi-20250630.htm",
+      "fetched_at": "2026-12-01T05:01:44.040506+00:00",
+      "raw_sha256": "048593ac7ed3b4532058ab4c92acc2f4cca794cde6432f2ddc6a63a4acad46dc",
+      "text_sha256": "784e2ec952a4bb4eecabafed6425ea47f55e0af41a2e17ee4d1eef3b6606369b",
+      "text_chars": 239234,
+      "local_text_path": "corpora\\task_052\\text\\sec_AESI_10-Q_2025-08-05_0.txt"
+    },
+    {
+      "doc_id": "sec_AESI_10-Q_2024-08-06_1",
+      "cik": "0001984060",
+      "issuer": "AESI",
+      "form": "10-Q",
+      "filing_date": "2024-08-06",
+      "report_date": "2024-06-30",
+      "accession_number": "0000950170-24-091945",
+      "url": "https://www.sec.gov/Archives/edgar/data/1984060/000095017024091945/aesi-20240630.htm",
+      "fetched_at": "2026-12-01T05:01:44.880319+00:00",
+      "raw_sha256": "4d2eef75338a1537ff913286287d4020f127a5225e3b1ea69debb53b4d22a8be",
+      "text_sha256": "73c6558a6bbdf747d2b3a80ce212b4347f8c84f8fadfdb020d00de1a07c13575",
+      "text_chars": 232412,
+      "local_text_path": "corpora\\task_052\\text\\sec_AESI_10-Q_2024-08-06_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 250,
+  "chunks_sha256": "9935b44070b1ae35ba4c875c84a2a16e8046d4df7c73d387b7e1b459ed912022"
+}

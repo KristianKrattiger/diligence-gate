@@ -1,0 +1,41 @@
+{
+  "dataset_id": 21,
+  "issuer_query": "Collegium Pharmaceutical",
+  "cik": "0001267565",
+  "ticker": "COLL",
+  "docs": [
+    {
+      "doc_id": "sec_COLL_10-K_2023-02-23_0",
+      "cik": "0001267565",
+      "issuer": "Collegium Pharmaceutical",
+      "form": "10-K",
+      "filing_date": "2023-02-23",
+      "report_date": "2022-12-31",
+      "accession_number": "0001558370-23-001900",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000155837023001900/coll-20221231x10k.htm",
+      "fetched_at": "2026-12-01T05:24:01.167234+00:00",
+      "raw_sha256": "770472217bc370bc3369b32773109dfd8cffe67a9c3e407148fe740ac0e1c61b",
+      "text_sha256": "90eed9f15aa7b472c7df86ac425b590e87db498dc3d0cf485565383ca49ea0bd",
+      "text_chars": 467355,
+      "local_text_path": "corpora\\task_021\\text\\sec_COLL_10-K_2023-02-23_0.txt"
+    },
+    {
+      "doc_id": "sec_COLL_10-K_2024-02-22_1",
+      "cik": "0001267565",
+      "issuer": "Collegium Pharmaceutical",
+      "form": "10-K",
+      "filing_date": "2024-02-22",
+      "report_date": "2023-12-31",
+      "accession_number": "0001558370-24-001526",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000155837024001526/coll-20231231x10k.htm",
+      "fetched_at": "2026-12-01T05:24:02.626538+00:00",
+      "raw_sha256": "71cada35a6894c8b544f72d424f6f749126458361b684645199c4be2eafe439e",
+      "text_sha256": "c6c9a75c8e23a4175cf146670b077df10683dc88626b87d8a1a9c6b005dff1a0",
+      "text_chars": 448639,
+      "local_text_path": "corpora\\task_021\\text\\sec_COLL_10-K_2024-02-22_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 488,
+  "chunks_sha256": "6153ec1de74fa48ef775cfc6a983ab82e382b8c0b4cca5bba7d73df641e0e9f7"
+}

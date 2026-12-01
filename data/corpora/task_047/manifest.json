@@ -1,0 +1,41 @@
+{
+  "dataset_id": 47,
+  "issuer_query": "Noble",
+  "cik": "0001895262",
+  "ticker": "NE",
+  "docs": [
+    {
+      "doc_id": "sec_NE_10-Q_2024-05-07_0",
+      "cik": "0001895262",
+      "issuer": "Noble",
+      "form": "10-Q",
+      "filing_date": "2024-05-07",
+      "report_date": "2024-03-31",
+      "accession_number": "0001628280-24-020917",
+      "url": "https://www.sec.gov/Archives/edgar/data/1895262/000162828024020917/ne-20240331.htm",
+      "fetched_at": "2026-12-01T05:01:39.152738+00:00",
+      "raw_sha256": "90620ccffeb7ede961c5e655976ef1122608911f05be61e311aa4134b44082f8",
+      "text_sha256": "065bde289ecfe3923947e62ff57e6593598a5cf2916e727d4a02debefe249191",
+      "text_chars": 96536,
+      "local_text_path": "corpora\\task_047\\text\\sec_NE_10-Q_2024-05-07_0.txt"
+    },
+    {
+      "doc_id": "sec_NE_10-Q_2024-08-01_1",
+      "cik": "0001895262",
+      "issuer": "Noble",
+      "form": "10-Q",
+      "filing_date": "2024-08-01",
+      "report_date": "2024-06-30",
+      "accession_number": "0001628280-24-033932",
+      "url": "https://www.sec.gov/Archives/edgar/data/1895262/000162828024033932/ne-20240630.htm",
+      "fetched_at": "2026-12-01T05:01:39.637945+00:00",
+      "raw_sha256": "2c5c54689104f7d1bce8390d600e4253347491a67cbca6587f3500d83924b07e",
+      "text_sha256": "84558027cebc15db25d7d59a0494ae3fa1ed8c40415f42102b8a95de26e00c70",
+      "text_chars": 124059,
+      "local_text_path": "corpora\\task_047\\text\\sec_NE_10-Q_2024-08-01_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 114,
+  "chunks_sha256": "ff0c473fd79e3243a1bb8252689a9326d7d1d3da6939ac50c44d2b987b1535b6"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 133,
+  "issuer_query": "GitLab",
+  "cik": "0001653482",
+  "ticker": "GTLB",
+  "docs": [
+    {
+      "doc_id": "sec_GTLB_10-K_2022-04-08_0",
+      "cik": "0001653482",
+      "issuer": "GitLab",
+      "form": "10-K",
+      "filing_date": "2022-04-08",
+      "report_date": "2022-01-31",
+      "accession_number": "0001628280-22-008836",
+      "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828022008836/gtlb-20220131.htm",
+      "fetched_at": "2026-12-01T05:03:09.613207+00:00",
+      "raw_sha256": "1170c71d0b445686bb406140dbc0b1fd858802c39a98c639c3afad8bd49748f4",
+      "text_sha256": "c645f64201de168551028febdcdb6d0884d6b51661682466a11fc7e1519e5891",
+      "text_chars": 447625,
+      "local_text_path": "corpora\\task_133\\text\\sec_GTLB_10-K_2022-04-08_0.txt"
+    },
+    {
+      "doc_id": "sec_GTLB_10-Q_2022-06-07_1",
+      "cik": "0001653482",
+      "issuer": "GitLab",
+      "form": "10-Q",
+      "filing_date": "2022-06-07",
+      "report_date": "2022-04-30",
+      "accession_number": "0001628280-22-016380",
+      "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828022016380/gtlb-20220430.htm",
+      "fetched_at": "2026-12-01T05:03:10.219637+00:00",
+      "raw_sha256": "cdcebfba1117712a1d79dfb45e8fa3f2eb7e9582acff58f222e31a82004cd7b3",
+      "text_sha256": "987b428bd18bfd288cefbe2ea51d58f2af6d8b902292ac27850dd9210bbf6c5b",
+      "text_chars": 315605,
+      "local_text_path": "corpora\\task_133\\text\\sec_GTLB_10-Q_2022-06-07_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 397,
+  "chunks_sha256": "c6a6332ef522ff5a39cd5f6cd9536bbac6a889ca50db368911f915b9f2ce203b"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 19,
+  "issuer_query": "Kiniksa",
+  "cik": "0001730430",
+  "ticker": "KNSA",
+  "docs": [
+    {
+      "doc_id": "sec_KNSA_10-K_2024-02-28_0",
+      "cik": "0001730430",
+      "issuer": "Kiniksa",
+      "form": "10-K",
+      "filing_date": "2024-02-28",
+      "report_date": "2023-12-31",
+      "accession_number": "0001558370-24-002005",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730430/000155837024002005/knsa-20231231x10k.htm",
+      "fetched_at": "2026-12-01T05:23:57.631957+00:00",
+      "raw_sha256": "e8803775d137bdeffa3ffccc4900d0840dc8ee3a5566b1775cd3a1d74dd4522b",
+      "text_sha256": "2f86fca3ff21e8943f71cf6e3a0caee5fb75aad6accaf72a9af22e9bee331218",
+      "text_chars": 752810,
+      "local_text_path": "corpora\\task_019\\text\\sec_KNSA_10-K_2024-02-28_0.txt"
+    },
+    {
+      "doc_id": "sec_KNSA_10-K_2023-03-02_1",
+      "cik": "0001730430",
+      "issuer": "Kiniksa",
+      "form": "10-K",
+      "filing_date": "2023-03-02",
+      "report_date": "2022-12-31",
+      "accession_number": "0001558370-23-002684",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730430/000155837023002684/knsa-20221231x10k.htm",
+      "fetched_at": "2026-12-01T05:23:58.535130+00:00",
+      "raw_sha256": "f6df5d4301a78f7644f575bc33ce6bd003daf8250b75f3c4bac960a0893a006d",
+      "text_sha256": "de56af85ad06eb71c6c3b4708813fab366a954eba0353695c91891d7161f43d9",
+      "text_chars": 812861,
+      "local_text_path": "corpora\\task_019\\text\\sec_KNSA_10-K_2023-03-02_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 829,
+  "chunks_sha256": "d007d152fd27a551c41df77ee4e72f2a1135b0cbec520b33aefff1d3b5d98f33"
+}

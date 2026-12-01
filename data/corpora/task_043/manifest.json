@@ -1,0 +1,41 @@
+{
+  "dataset_id": 43,
+  "issuer_query": "Occidental Petroleum",
+  "cik": "0000797468",
+  "ticker": "OXY",
+  "docs": [
+    {
+      "doc_id": "sec_OXY_10-K_2022-02-24_0",
+      "cik": "0000797468",
+      "issuer": "Occidental Petroleum",
+      "form": "10-K",
+      "filing_date": "2022-02-24",
+      "report_date": "2021-12-31",
+      "accession_number": "0000797468-22-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746822000008/oxy-20211231.htm",
+      "fetched_at": "2026-12-01T05:24:21.107123+00:00",
+      "raw_sha256": "b74073a3549423727ec87c2a65f675450d98b82506e7e5eed585034d6fa37f23",
+      "text_sha256": "b3897a09145f73870c0b19fe6aae79d017579969e9e2dd8e8620599d0527a7be",
+      "text_chars": 506023,
+      "local_text_path": "corpora\\task_043\\text\\sec_OXY_10-K_2022-02-24_0.txt"
+    },
+    {
+      "doc_id": "sec_OXY_10-K_2021-02-26_1",
+      "cik": "0000797468",
+      "issuer": "Occidental Petroleum",
+      "form": "10-K",
+      "filing_date": "2021-02-26",
+      "report_date": "2020-12-31",
+      "accession_number": "0000797468-21-000009",
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746821000009/oxy-20201231.htm",
+      "fetched_at": "2026-12-01T05:24:22.505760+00:00",
+      "raw_sha256": "60b0c30c2b89ae0a80c6d31eafd61087864cbe068f61b619b34383797a66c75d",
+      "text_sha256": "868d47b3564199bc6ba409bfc19ab259d64674d62ecc0e83b1bc4241c6d72937",
+      "text_chars": 525406,
+      "local_text_path": "corpora\\task_043\\text\\sec_OXY_10-K_2021-02-26_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 539,
+  "chunks_sha256": "6a1999c20b6561239161fc9936390e527608bdbd746d90f688f2a31354063c38"
+}

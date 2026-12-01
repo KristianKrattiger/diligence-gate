@@ -1,0 +1,41 @@
+{
+  "dataset_id": 59,
+  "issuer_query": "First Solar",
+  "cik": "0001274494",
+  "ticker": "FSLR",
+  "docs": [
+    {
+      "doc_id": "sec_FSLR_10-Q_2025-10-30_0",
+      "cik": "0001274494",
+      "issuer": "First Solar",
+      "form": "10-Q",
+      "filing_date": "2025-10-30",
+      "report_date": "2025-09-30",
+      "accession_number": "0001274494-25-000082",
+      "url": "https://www.sec.gov/Archives/edgar/data/1274494/000127449425000082/fslr-20250930.htm",
+      "fetched_at": "2026-12-01T05:02:01.730533+00:00",
+      "raw_sha256": "cec27be2b00de38d9ef50065a9771282bc73a959b536c7894dd0fb9f473d5b66",
+      "text_sha256": "3570bd23e9a3438ca5a4d6fddd4c3358c7f6530b2ec555eb10407723da5fa7b3",
+      "text_chars": 212239,
+      "local_text_path": "corpora\\task_059\\text\\sec_FSLR_10-Q_2025-10-30_0.txt"
+    },
+    {
+      "doc_id": "sec_FSLR_10-Q_2024-10-29_1",
+      "cik": "0001274494",
+      "issuer": "First Solar",
+      "form": "10-Q",
+      "filing_date": "2024-10-29",
+      "report_date": "2024-09-30",
+      "accession_number": "0001274494-24-000038",
+      "url": "https://www.sec.gov/Archives/edgar/data/1274494/000127449424000038/fslr-20240930.htm",
+      "fetched_at": "2026-12-01T05:02:04.166859+00:00",
+      "raw_sha256": "e0fa43e9eb4ecff1690fb1c19aed9d2c7b1ed5a8fdef20fc42e89c14e5235429",
+      "text_sha256": "f39cff3629e11ba7edbaed2430aa9a40d4f9c517eaba39ae8b4fc9e5860cdc14",
+      "text_chars": 180354,
+      "local_text_path": "corpora\\task_059\\text\\sec_FSLR_10-Q_2024-10-29_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 204,
+  "chunks_sha256": "cb606dd32ee06c23037a5401bce6d0180d6f11388979f70df8801708cc8b409d"
+}

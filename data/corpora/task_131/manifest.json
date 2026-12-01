@@ -1,0 +1,41 @@
+{
+  "dataset_id": 131,
+  "issuer_query": "Zscaler",
+  "cik": "0001713683",
+  "ticker": "ZS",
+  "docs": [
+    {
+      "doc_id": "sec_ZS_10-K_2024-09-12_0",
+      "cik": "0001713683",
+      "issuer": "Zscaler",
+      "form": "10-K",
+      "filing_date": "2024-09-12",
+      "report_date": "2024-07-31",
+      "accession_number": "0001713683-24-000109",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368324000109/zs-20240731.htm",
+      "fetched_at": "2026-12-01T05:03:06.858756+00:00",
+      "raw_sha256": "261a1f2b44f60078a6e0d6ab679fe005e8b596d476529e7fd9d0b2c59d66cf16",
+      "text_sha256": "480bac93063d254006db1c0a0a694d4233a663562870f183be55b5f2fdcc0474",
+      "text_chars": 487491,
+      "local_text_path": "corpora\\task_131\\text\\sec_ZS_10-K_2024-09-12_0.txt"
+    },
+    {
+      "doc_id": "sec_ZS_10-Q_2024-03-06_1",
+      "cik": "0001713683",
+      "issuer": "Zscaler",
+      "form": "10-Q",
+      "filing_date": "2024-03-06",
+      "report_date": "2024-01-31",
+      "accession_number": "0001713683-24-000041",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368324000041/zs-20240131.htm",
+      "fetched_at": "2026-12-01T05:03:07.862933+00:00",
+      "raw_sha256": "771d2c2c4bc3aed2cf7defa27fd1aa15e3772be9c05852b85e0fbd2d05512b03",
+      "text_sha256": "9eeaf0206ac4b909f3bd6dd8439a3169cbb81c264098f0dcb3ca5e79c8a1d798",
+      "text_chars": 314833,
+      "local_text_path": "corpora\\task_131\\text\\sec_ZS_10-Q_2024-03-06_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 414,
+  "chunks_sha256": "90da3847913a2e60e915f4f6652d94460267652757fffd81545fbc0ef88fa08b"
+}

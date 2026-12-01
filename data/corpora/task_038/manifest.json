@@ -1,0 +1,41 @@
+{
+  "dataset_id": 38,
+  "issuer_query": "Wave Life Sciences",
+  "cik": "0001631574",
+  "ticker": "WVE",
+  "docs": [
+    {
+      "doc_id": "sec_WVE_10-K_2023-03-23_0",
+      "cik": "0001631574",
+      "issuer": "Wave Life Sciences",
+      "form": "10-K",
+      "filing_date": "2023-03-23",
+      "report_date": "2022-12-31",
+      "accession_number": "0000950170-23-009319",
+      "url": "https://www.sec.gov/Archives/edgar/data/1631574/000095017023009319/wve-20221231.htm",
+      "fetched_at": "2026-12-01T05:24:12.692883+00:00",
+      "raw_sha256": "f940a9c6369cd82151e170c35575bbdcd11ea302b948a6e35b90ce01ac3769fb",
+      "text_sha256": "c2377acb2c87494ac0c33c74dc136d8a92b19414a82ef12600ede0200a7d026f",
+      "text_chars": 635158,
+      "local_text_path": "corpora\\task_038\\text\\sec_WVE_10-K_2023-03-23_0.txt"
+    },
+    {
+      "doc_id": "sec_WVE_10-K_2022-03-03_1",
+      "cik": "0001631574",
+      "issuer": "Wave Life Sciences",
+      "form": "10-K",
+      "filing_date": "2022-03-03",
+      "report_date": "2021-12-31",
+      "accession_number": "0001564590-22-008414",
+      "url": "https://www.sec.gov/Archives/edgar/data/1631574/000156459022008414/wve-10k_20211231.htm",
+      "fetched_at": "2026-12-01T05:24:13.622440+00:00",
+      "raw_sha256": "6f8e1396252fac2ed7964028c616c1cdafd0dd74edeea893c6322462e9d9b48d",
+      "text_sha256": "174adb18267ae4c786eca9eb46b76b2cfbc63fa3dd1a7e070d6f0ed8f307ed7c",
+      "text_chars": 601176,
+      "local_text_path": "corpora\\task_038\\text\\sec_WVE_10-K_2022-03-03_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 649,
+  "chunks_sha256": "510d8e7a837d6911d0a92510d8b49c7af5cd6c4d999be1c6c322a74f83044c48"
+}

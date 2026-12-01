@@ -1,0 +1,41 @@
+{
+  "dataset_id": 32,
+  "issuer_query": "Agios",
+  "cik": "0001439222",
+  "ticker": "AGIO",
+  "docs": [
+    {
+      "doc_id": "sec_AGIO_10-K_2023-02-23_0",
+      "cik": "0001439222",
+      "issuer": "Agios",
+      "form": "10-K",
+      "filing_date": "2023-02-23",
+      "report_date": "2022-12-31",
+      "accession_number": "0001439222-23-000039",
+      "url": "https://www.sec.gov/Archives/edgar/data/1439222/000143922223000039/agio-20221231.htm",
+      "fetched_at": "2026-12-01T05:24:10.897486+00:00",
+      "raw_sha256": "78c8950ff8f16131853601d2fbaeacb549f3a1fb47c7a15528cdbbd56e3e37dc",
+      "text_sha256": "00d88e07441d84e533b4edfcc1336523d5ed48612a11d2112439fb427a0ffe50",
+      "text_chars": 523961,
+      "local_text_path": "corpora\\task_032\\text\\sec_AGIO_10-K_2023-02-23_0.txt"
+    },
+    {
+      "doc_id": "sec_AGIO_10-Q_2022-05-05_1",
+      "cik": "0001439222",
+      "issuer": "Agios",
+      "form": "10-Q",
+      "filing_date": "2022-05-05",
+      "report_date": "2022-03-31",
+      "accession_number": "0001439222-22-000040",
+      "url": "https://www.sec.gov/Archives/edgar/data/1439222/000143922222000040/agio-20220331.htm",
+      "fetched_at": "2026-12-01T05:24:11.322516+00:00",
+      "raw_sha256": "3828310d7e3fa196cb64a44d6592be9f19516083c49add86bc2f6f951d24f089",
+      "text_sha256": "ff422a7a0b89a0c369617f9afc3c249f98062176b67a79fcbbc5bb2715a09f3c",
+      "text_chars": 258940,
+      "local_text_path": "corpora\\task_032\\text\\sec_AGIO_10-Q_2022-05-05_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 408,
+  "chunks_sha256": "98eaa38232fdfc84fc6cb8297f5e773fb81fb59b142bc50bba4b6a5a8c2dd1ed"
+}

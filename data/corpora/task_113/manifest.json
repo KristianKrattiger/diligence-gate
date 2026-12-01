@@ -1,0 +1,41 @@
+{
+  "dataset_id": 113,
+  "issuer_query": "Cracker Barrel",
+  "cik": "0001067294",
+  "ticker": "CBRL",
+  "docs": [
+    {
+      "doc_id": "sec_CBRL_10-Q_2023-06-06_0",
+      "cik": "0001067294",
+      "issuer": "Cracker Barrel",
+      "form": "10-Q",
+      "filing_date": "2023-06-06",
+      "report_date": "2023-04-28",
+      "accession_number": "0001140361-23-028528",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067294/000114036123028528/brhc20053587_10q.htm",
+      "fetched_at": "2026-12-01T05:02:53.800850+00:00",
+      "raw_sha256": "049453f9296082249794d441f95bfbacf722b1477f73ab8fc737f00116f824d9",
+      "text_sha256": "ce4a09a264df5fbb56e0b46cf52e941b17cbb51dea3803296385127e9fa7fa0f",
+      "text_chars": 101514,
+      "local_text_path": "corpora\\task_113\\text\\sec_CBRL_10-Q_2023-06-06_0.txt"
+    },
+    {
+      "doc_id": "sec_CBRL_10-Q_2022-06-07_1",
+      "cik": "0001067294",
+      "issuer": "Cracker Barrel",
+      "form": "10-Q",
+      "filing_date": "2022-06-07",
+      "report_date": "2022-04-29",
+      "accession_number": "0001140361-22-022215",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067294/000114036122022215/brhc10038254_10q.htm",
+      "fetched_at": "2026-12-01T05:02:54.375580+00:00",
+      "raw_sha256": "36051fd08eb3d5dc0a6c2eabd5dc594beea28e18ebdfbe296186f3b4a46212d0",
+      "text_sha256": "7ac2b6b7ec1331960a5dd4f99ff1a3905213f01715f7d87e2ec50cb59daf679b",
+      "text_chars": 112944,
+      "local_text_path": "corpora\\task_113\\text\\sec_CBRL_10-Q_2022-06-07_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 111,
+  "chunks_sha256": "37198ce5f0fd6649439a5c3cd6e5f0bb0c97f62e40b5d556c70e9fce978119ba"
+}

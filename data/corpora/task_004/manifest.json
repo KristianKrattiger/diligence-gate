@@ -1,0 +1,41 @@
+{
+  "dataset_id": 4,
+  "issuer_query": "Bank of America",
+  "cik": "0000070858",
+  "ticker": "BAC",
+  "docs": [
+    {
+      "doc_id": "sec_BAC_10-K_2026-02-25_0",
+      "cik": "0000070858",
+      "issuer": "Bank of America",
+      "form": "10-K",
+      "filing_date": "2026-02-25",
+      "report_date": "2025-12-31",
+      "accession_number": "0000070858-26-000157",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+      "fetched_at": "2026-12-01T05:00:44.564602+00:00",
+      "raw_sha256": "797176574bb9e68cadd2c7037a70ac3ddb9484f228b6419429662aa2cb9beef6",
+      "text_sha256": "5ecfe86cd3fa5946b50098672a2cb5cf5607830b4c2b109e4988505faa5c7427",
+      "text_chars": 915164,
+      "local_text_path": "corpora\\task_004\\text\\sec_BAC_10-K_2026-02-25_0.txt"
+    },
+    {
+      "doc_id": "sec_BAC_10-Q_2025-07-31_1",
+      "cik": "0000070858",
+      "issuer": "Bank of America",
+      "form": "10-Q",
+      "filing_date": "2025-07-31",
+      "report_date": "2025-06-30",
+      "accession_number": "0000070858-25-000268",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085825000268/bac-20250630.htm",
+      "fetched_at": "2026-12-01T05:00:48.389704+00:00",
+      "raw_sha256": "215b5c7bcc5646991c30f7c1f616f078fbbe8eb0e3fb113d50f27bd234cfbe1a",
+      "text_sha256": "6b5f159501cdc13edaf79b19aacd4d1f9fdfd010d46a3dbdd00326cfbed65ea3",
+      "text_chars": 478185,
+      "local_text_path": "corpora\\task_004\\text\\sec_BAC_10-Q_2025-07-31_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 716,
+  "chunks_sha256": "fda73650533e2f5461eead75a595b356adf1ee1152c5d257280a3bbc5cc97862"
+}

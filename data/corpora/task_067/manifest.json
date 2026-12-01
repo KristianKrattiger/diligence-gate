@@ -1,0 +1,41 @@
+{
+  "dataset_id": 67,
+  "issuer_query": "Arcosa",
+  "cik": "0001739445",
+  "ticker": "ACA",
+  "docs": [
+    {
+      "doc_id": "sec_ACA_10-K_2023-02-24_0",
+      "cik": "0001739445",
+      "issuer": "Arcosa",
+      "form": "10-K",
+      "filing_date": "2023-02-24",
+      "report_date": "2022-12-31",
+      "accession_number": "0001739445-23-000018",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739445/000173944523000018/aca-20221231.htm",
+      "fetched_at": "2026-12-01T05:24:38.929207+00:00",
+      "raw_sha256": "b15137dba53759bbeba2d2e6b6aef750fde7ede4d6ec136707891f8f04ea7792",
+      "text_sha256": "ea7898ce90dc406ac1f4ec566ea4c4bd4c76169cd96b71aabfa2ee44479deeb8",
+      "text_chars": 329149,
+      "local_text_path": "corpora\\task_067\\text\\sec_ACA_10-K_2023-02-24_0.txt"
+    },
+    {
+      "doc_id": "sec_ACA_10-Q_2022-04-29_1",
+      "cik": "0001739445",
+      "issuer": "Arcosa",
+      "form": "10-Q",
+      "filing_date": "2022-04-29",
+      "report_date": "2022-03-31",
+      "accession_number": "0001739445-22-000034",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739445/000173944522000034/aca-20220331.htm",
+      "fetched_at": "2026-12-01T05:24:39.419482+00:00",
+      "raw_sha256": "6db5d0f7d67502547ebe535729f24198717a8d66ca2d7f2905449989d2f42122",
+      "text_sha256": "89c648c5af6d5723843393e0605530004fa12fcee87936802fae8e4d92d9a035",
+      "text_chars": 92095,
+      "local_text_path": "corpora\\task_067\\text\\sec_ACA_10-Q_2022-04-29_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 221,
+  "chunks_sha256": "4f6b4625a7e9ec51b22aa4b3fea69e3ec77a826674990cb2cefac0c459dd4300"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 24,
+  "issuer_query": "Zoetis",
+  "cik": "0001555280",
+  "ticker": "ZTS",
+  "docs": [
+    {
+      "doc_id": "sec_ZTS_10-Q_2023-08-08_0",
+      "cik": "0001555280",
+      "issuer": "Zoetis",
+      "form": "10-Q",
+      "filing_date": "2023-08-08",
+      "report_date": "2023-06-30",
+      "accession_number": "0001555280-23-000205",
+      "url": "https://www.sec.gov/Archives/edgar/data/1555280/000155528023000205/zts-20230630.htm",
+      "fetched_at": "2026-12-01T05:01:18.042115+00:00",
+      "raw_sha256": "7a2fb4fd55ab255822406251598a22970832abb0c66b34c4a8b18c57d6f4bc97",
+      "text_sha256": "f91b3e47dcd1d7383800a5584b82cb86fba193580adc03ac756a0c8585a672f3",
+      "text_chars": 168123,
+      "local_text_path": "corpora\\task_024\\text\\sec_ZTS_10-Q_2023-08-08_0.txt"
+    },
+    {
+      "doc_id": "sec_ZTS_10-Q_2023-05-04_1",
+      "cik": "0001555280",
+      "issuer": "Zoetis",
+      "form": "10-Q",
+      "filing_date": "2023-05-04",
+      "report_date": "2023-03-31",
+      "accession_number": "0001555280-23-000150",
+      "url": "https://www.sec.gov/Archives/edgar/data/1555280/000155528023000150/zts-20230331.htm",
+      "fetched_at": "2026-12-01T05:01:18.724830+00:00",
+      "raw_sha256": "34d55084f48fb34773b30ff9ea9561c71d6a09a1bf6b05106f9bb8db67f1bd62",
+      "text_sha256": "5255cfc3b621dbbc6719782ee88fac2338fe79ac5bfe9b81d2ef1491c6be3c27",
+      "text_chars": 143557,
+      "local_text_path": "corpora\\task_024\\text\\sec_ZTS_10-Q_2023-05-04_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 163,
+  "chunks_sha256": "7ba7760072a24c527c4b0a7261ad52bd85b7f8a6af1d3f3cf4886bca7a4137a8"
+}

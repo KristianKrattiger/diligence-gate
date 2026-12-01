@@ -1,0 +1,41 @@
+{
+  "dataset_id": 30,
+  "issuer_query": "BeiGene",
+  "cik": "0001651308",
+  "ticker": "ONC",
+  "docs": [
+    {
+      "doc_id": "sec_ONC_10-K_2021-02-25_0",
+      "cik": "0001651308",
+      "issuer": "BeiGene",
+      "form": "10-K",
+      "filing_date": "2021-02-25",
+      "report_date": "2020-12-31",
+      "accession_number": "0001651308-21-000039",
+      "url": "https://www.sec.gov/Archives/edgar/data/1651308/000165130821000039/bgne-20201231.htm",
+      "fetched_at": "2026-12-01T05:24:07.255147+00:00",
+      "raw_sha256": "e3f38ce0daec83613cb4ef0d5260075bb6ae35eeeb130b44fdaa5eb007c93803",
+      "text_sha256": "ff0ad19239a318fd01f3d4d23ea6dc9ac8a728b363952487aca1a988132e9e97",
+      "text_chars": 893826,
+      "local_text_path": "corpora\\task_030\\text\\sec_ONC_10-K_2021-02-25_0.txt"
+    },
+    {
+      "doc_id": "sec_ONC_10-Q_2020-05-11_1",
+      "cik": "0001651308",
+      "issuer": "BeiGene",
+      "form": "10-Q",
+      "filing_date": "2020-05-11",
+      "report_date": "2020-03-31",
+      "accession_number": "0001651308-20-000056",
+      "url": "https://www.sec.gov/Archives/edgar/data/1651308/000165130820000056/beigene2020q110-q.htm",
+      "fetched_at": "2026-12-01T05:24:08.199007+00:00",
+      "raw_sha256": "cb9942cc9a6d0074c6be77f50ce6fd62e6eb288881740f67c998fc2dc0f0f8f5",
+      "text_sha256": "8e92e42cf398f06298fb05160c521fe75eb12f59a349841796d8f396f9f24531",
+      "text_chars": 458524,
+      "local_text_path": "corpora\\task_030\\text\\sec_ONC_10-Q_2020-05-11_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 700,
+  "chunks_sha256": "385aab24045e89f73b76eb48bb0b61be4364cbcd62b29104686ba4cbf6b82d6c"
+}

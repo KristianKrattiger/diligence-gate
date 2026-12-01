@@ -1,0 +1,41 @@
+{
+  "dataset_id": 60,
+  "issuer_query": "HEICO",
+  "cik": "0000046619",
+  "ticker": "HEI",
+  "docs": [
+    {
+      "doc_id": "sec_HEI_10-Q_2026-02-27_0",
+      "cik": "0000046619",
+      "issuer": "HEICO",
+      "form": "10-Q",
+      "filing_date": "2026-02-27",
+      "report_date": "2026-01-31",
+      "accession_number": "0000046619-26-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000005/hei-20260131.htm",
+      "fetched_at": "2026-12-01T05:02:05.376759+00:00",
+      "raw_sha256": "14f545f73f3e9bf5a063a4188e420360734a8248d35b83f1d88c6f5dae643680",
+      "text_sha256": "2985810e02c925c40302bae98d1139a7b7d23bff8641d4fcc83bcc74801a8c0f",
+      "text_chars": 75789,
+      "local_text_path": "corpora\\task_060\\text\\sec_HEI_10-Q_2026-02-27_0.txt"
+    },
+    {
+      "doc_id": "sec_HEI_10-Q_2026-05-29_1",
+      "cik": "0000046619",
+      "issuer": "HEICO",
+      "form": "10-Q",
+      "filing_date": "2026-05-29",
+      "report_date": "2026-04-30",
+      "accession_number": "0000046619-26-000016",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000016/hei-20260430.htm",
+      "fetched_at": "2026-12-01T05:02:06.040127+00:00",
+      "raw_sha256": "1c9c7e872952822a95b4a72f87e8bb3fe3f7d4ab7bf6f3e7a65fef97ec7aec8d",
+      "text_sha256": "c2a7ea6df3c13ec04bb16d1696b72a16d5d6ad6d2595029c671c01ad6f281a4f",
+      "text_chars": 100173,
+      "local_text_path": "corpora\\task_060\\text\\sec_HEI_10-Q_2026-05-29_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 92,
+  "chunks_sha256": "285bddb726369be23cd45964ded119fd3c8395aa6eb8690d3123ef1ec334d14b"
+}

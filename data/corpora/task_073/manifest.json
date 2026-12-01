@@ -1,0 +1,41 @@
+{
+  "dataset_id": 73,
+  "issuer_query": "Corebridge Financial",
+  "cik": "0001889539",
+  "ticker": "CRBG",
+  "docs": [
+    {
+      "doc_id": "sec_CRBG_10-Q_2023-08-04_0",
+      "cik": "0001889539",
+      "issuer": "Corebridge Financial",
+      "form": "10-Q",
+      "filing_date": "2023-08-04",
+      "report_date": "2023-06-30",
+      "accession_number": "0001889539-23-000019",
+      "url": "https://www.sec.gov/Archives/edgar/data/1889539/000188953923000019/crbg-20230630.htm",
+      "fetched_at": "2026-12-01T05:24:48.895900+00:00",
+      "raw_sha256": "0a6fc7b51196212e493e8c633ea79ee274077c029e588db540f52942c5128e15",
+      "text_sha256": "71ca7c676d028ceb34b724e765f6d0bf46e74da59c0160d42b2d82a829f97791",
+      "text_chars": 648959,
+      "local_text_path": "corpora\\task_073\\text\\sec_CRBG_10-Q_2023-08-04_0.txt"
+    },
+    {
+      "doc_id": "sec_CRBG_10-Q_2023-05-11_1",
+      "cik": "0001889539",
+      "issuer": "Corebridge Financial",
+      "form": "10-Q",
+      "filing_date": "2023-05-11",
+      "report_date": "2023-03-31",
+      "accession_number": "0001889539-23-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/1889539/000188953923000008/crbg-20230331.htm",
+      "fetched_at": "2026-12-01T05:24:51.740997+00:00",
+      "raw_sha256": "bad4b2a7e9c7fbe6eb55579b789254a5c63e0d6e4fb856f3bc5f13b30b282181",
+      "text_sha256": "ec212a304035205c850743336894c4957fcb461a8fbbc17115eda1cdba857514",
+      "text_chars": 587711,
+      "local_text_path": "corpora\\task_073\\text\\sec_CRBG_10-Q_2023-05-11_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 645,
+  "chunks_sha256": "a921141660f64d3f11ff1aade33ff5db7b78c75e3dca2da76117b7c000064b3b"
+}

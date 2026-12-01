@@ -1,0 +1,41 @@
+{
+  "dataset_id": 149,
+  "issuer_query": "SJW Group",
+  "cik": "0000766829",
+  "ticker": "HTO",
+  "docs": [
+    {
+      "doc_id": "sec_HTO_10-Q_2022-04-29_0",
+      "cik": "0000766829",
+      "issuer": "SJW Group",
+      "form": "10-Q",
+      "filing_date": "2022-04-29",
+      "report_date": "2022-03-31",
+      "accession_number": "0000766829-22-000102",
+      "url": "https://www.sec.gov/Archives/edgar/data/766829/000076682922000102/sjw-20220331.htm",
+      "fetched_at": "2026-12-01T05:25:49.980122+00:00",
+      "raw_sha256": "88533834f02eaf0030724676aad0a271005cc280413cb36558fbf82c6f3faf48",
+      "text_sha256": "77a8541c6e556bb6224cf780138d6c371ac85c04542a33d59c3293fd08a035a1",
+      "text_chars": 95400,
+      "local_text_path": "corpora\\task_149\\text\\sec_HTO_10-Q_2022-04-29_0.txt"
+    },
+    {
+      "doc_id": "sec_HTO_10-Q_2022-07-29_1",
+      "cik": "0000766829",
+      "issuer": "SJW Group",
+      "form": "10-Q",
+      "filing_date": "2022-07-29",
+      "report_date": "2022-06-30",
+      "accession_number": "0000766829-22-000115",
+      "url": "https://www.sec.gov/Archives/edgar/data/766829/000076682922000115/sjw-20220630.htm",
+      "fetched_at": "2026-12-01T05:25:50.601743+00:00",
+      "raw_sha256": "345bc753ef5cf36db7b32705b331906b3a82182b8389eb3768ea9d2edaecfa6c",
+      "text_sha256": "9c0a61843e9dd877e0cad7bd7978b9f684f75560ca720c17de0d320c14b1567f",
+      "text_chars": 114529,
+      "local_text_path": "corpora\\task_149\\text\\sec_HTO_10-Q_2022-07-29_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 109,
+  "chunks_sha256": "fad998b3f3cb2dd36ee45d2a26194a026a17ddadde3418fdf1756feeb1aa003b"
+}

@@ -1,0 +1,26 @@
+{
+  "dataset_id": 16,
+  "issuer_query": "Amicus Therapeutics",
+  "cik": "0001178879",
+  "ticker": "FOLD",
+  "docs": [
+    {
+      "doc_id": "sec_FOLD_10-K_2026-02-20_0",
+      "cik": "0001178879",
+      "issuer": "Amicus Therapeutics",
+      "form": "10-K",
+      "filing_date": "2026-02-20",
+      "report_date": "2025-12-31",
+      "accession_number": "0001178879-26-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/1178879/000117887926000005/fold-20251231.htm",
+      "fetched_at": "2026-12-01T05:23:54.621130+00:00",
+      "raw_sha256": "2f34e4b2d37146987b2da0c7d472ceecdd56dd71e3fc946a30173dba2ce53756",
+      "text_sha256": "7c79e521eccf5a4a19aa8908299ccd2602ba5fd5a95c15140fe54ea42e9f3b5d",
+      "text_chars": 656522,
+      "local_text_path": "corpora\\task_016\\text\\sec_FOLD_10-K_2026-02-20_0.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 344,
+  "chunks_sha256": "8204f13a615bcc3ecb61e7b9a3b3cbdb25afef79cd09541a7c19a2cfc4767b32"
+}

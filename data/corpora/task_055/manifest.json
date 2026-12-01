@@ -1,0 +1,41 @@
+{
+  "dataset_id": 55,
+  "issuer_query": "Halliburton",
+  "cik": "0000045012",
+  "ticker": "HAL",
+  "docs": [
+    {
+      "doc_id": "sec_HAL_10-Q_2023-10-25_0",
+      "cik": "0000045012",
+      "issuer": "Halliburton",
+      "form": "10-Q",
+      "filing_date": "2023-10-25",
+      "report_date": "2023-09-30",
+      "accession_number": "0000045012-23-000056",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501223000056/hal-20230930.htm",
+      "fetched_at": "2026-12-01T05:01:50.018428+00:00",
+      "raw_sha256": "91afeda6ab8f53925a6024a83c461013710d97f5f5ae78b0a5ee761470d47f28",
+      "text_sha256": "b80f464ab88740c62abb867a1dc1f81b14b3239a84cb3ff233f0fc9e82de4840",
+      "text_chars": 81140,
+      "local_text_path": "corpora\\task_055\\text\\sec_HAL_10-Q_2023-10-25_0.txt"
+    },
+    {
+      "doc_id": "sec_HAL_10-Q_2023-04-26_1",
+      "cik": "0000045012",
+      "issuer": "Halliburton",
+      "form": "10-Q",
+      "filing_date": "2023-04-26",
+      "report_date": "2023-03-31",
+      "accession_number": "0000045012-23-000027",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501223000027/hal-20230331.htm",
+      "fetched_at": "2026-12-01T05:01:50.472063+00:00",
+      "raw_sha256": "955fe5cafe21567be2a6c02b81aef976a9c0bbd356b7a6a87bf47f0da7453a26",
+      "text_sha256": "1583d395ae2a2374fcb63383c9130facf6a80b53f3019b6f4c511a934ab29e4e",
+      "text_chars": 63518,
+      "local_text_path": "corpora\\task_055\\text\\sec_HAL_10-Q_2023-04-26_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 76,
+  "chunks_sha256": "c5c0b51453c1dc6a0e90032a20527f6fa92b510310dfb4ed83f32dc6eeb17b11"
+}
