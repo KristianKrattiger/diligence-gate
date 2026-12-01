@@ -70,17 +70,76 @@ class NLIScorer(Protocol):
 
 
 class DebertaNLIScorer:
-    """Lazy wrapper around frozen cross-encoder/nli-deberta-v3-base (CPU)."""
+    """Lazy GPU/CPU batched wrapper around frozen cross-encoder/nli-deberta-v3-base."""
 
-    def __init__(self, model_name: str = "cross-encoder/nli-deberta-v3-base", device: str = "cpu"):
-        from transformers import pipeline
+    def __init__(
+        self,
+        model_name: str = "cross-encoder/nli-deberta-v3-base",
+        device: str = "auto",
+        batch_size: int = 64,
+        max_length: int = 512,
+        local_files_only: bool | None = None,
+    ):
+        import torch
+        from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
         logging.getLogger("transformers.tokenization_utils_base").setLevel(logging.ERROR)
-        self._pipe = pipeline("text-classification", model=model_name, top_k=None, device=device)
+        if device == "auto":
+            self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        else:
+            self.device = torch.device(device)
+        self.batch_size = max(1, int(batch_size))
+        self.max_length = int(max_length)
+        self._use_bf16 = self.device.type == "cuda" and torch.cuda.is_bf16_supported()
+
+        load_kwargs: dict[str, object] = {}
+        if local_files_only is True:
+            load_kwargs["local_files_only"] = True
+        try:
+            self._tokenizer = AutoTokenizer.from_pretrained(model_name, **load_kwargs)
+            self._model = AutoModelForSequenceClassification.from_pretrained(model_name, **load_kwargs)
+        except OSError:
+            if local_files_only is True:
+                raise
+            self._tokenizer = AutoTokenizer.from_pretrained(model_name)
+            self._model = AutoModelForSequenceClassification.from_pretrained(model_name)
+
+        self._model.to(self.device)
+        self._model.eval()
+        self._id2label = {int(k): str(v).lower() for k, v in self._model.config.id2label.items()}
+
+    def scores_batch(self, pairs: list[tuple[str, str]]) -> list[dict[str, float]]:
+        import torch
+
+        if not pairs:
+            return []
+        results: list[dict[str, float]] = []
+        with torch.inference_mode():
+            for i in range(0, len(pairs), self.batch_size):
+                batch = pairs[i : i + self.batch_size]
+                premises = [p for p, _ in batch]
+                hyps = [h for _, h in batch]
+                enc = self._tokenizer(
+                    premises,
+                    hyps,
+                    padding=True,
+                    truncation="only_first",
+                    max_length=self.max_length,
+                    return_tensors="pt",
+                )
+                enc = {k: v.to(self.device) for k, v in enc.items()}
+                if self._use_bf16:
+                    with torch.autocast(device_type="cuda", dtype=torch.bfloat16):
+                        logits = self._model(**enc).logits
+                else:
+                    logits = self._model(**enc).logits
+                probs = torch.softmax(logits.float(), dim=-1).cpu().tolist()
+                for row in probs:
+                    results.append({self._id2label[idx]: float(val) for idx, val in enumerate(row)})
+        return results
 
     def scores(self, premise: str, hypothesis: str) -> dict[str, float]:
-        out = self._pipe({"text": premise, "text_pair": hypothesis})
-        return {s["label"].lower(): float(s["score"]) for s in out}
+        return self.scores_batch([(premise, hypothesis)])[0]
 
 
 def anchor_quote(chunk_id: str, quote: str, chunks_by_id: dict[str, PinnedChunk]) -> AnchorResult:
@@ -338,10 +397,19 @@ def score_nli_support(
         premises.extend(_nli_windows(ev))
     if len(evidence_texts) > 1:
         premises.append(" ".join(evidence_texts))
+    premises = list(dict.fromkeys(premises))
+    if not premises:
+        return 0.0, 0.0
+
+    batch_fn = getattr(scorer, "scores_batch", None)
+    if callable(batch_fn):
+        score_rows = batch_fn([(p, claim_text) for p in premises])
+    else:
+        score_rows = [scorer.scores(p, claim_text) for p in premises]
+
     best_ent = 0.0
     max_con = 0.0
-    for p in premises:
-        sc = scorer.scores(p, claim_text)
+    for sc in score_rows:
         ent = next((v for k, v in sc.items() if k.startswith("entail")), 0.0)
         con = next((v for k, v in sc.items() if k.startswith("contradict")), 0.0)
         best_ent = max(best_ent, ent)

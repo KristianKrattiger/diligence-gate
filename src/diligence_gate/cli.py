@@ -14,6 +14,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from .gate import DebertaNLIScorer, verify_response
+from .gate_v2 import verify_response_v2
 from .judge import GeminiRubricJudge
 from .proposer import CachedProposerClient, arm_from_env, assert_prereg_config
 from .report import build_stage3_report, format_report_text
@@ -100,8 +101,10 @@ def cmd_run(args: argparse.Namespace) -> None:
         "task_count": len(tasks),
         "strict_prereg_checked": strict_prereg,
         "top_k": args.top_k,
+        "gate_version": args.gate_version,
         "phi_abstain": args.phi,
         "skip_nli": args.skip_nli,
+        "nli_mode": args.nli_mode,
         "nli_tau": args.nli_tau,
         "cache_only": args.cache_only,
         "arms": [cfg.public_dict() for cfg in arm_configs],
@@ -109,9 +112,9 @@ def cmd_run(args: argparse.Namespace) -> None:
     (out_dir / "run_manifest.json").write_text(json.dumps(run_manifest, indent=2) + "\n", encoding="utf-8")
 
     nli_scorer = None
-    if not args.skip_nli:
-        print("Loading frozen NLI model (cross-encoder/nli-deberta-v3-base) on CPU...")
-        nli_scorer = DebertaNLIScorer()
+    if not args.skip_nli and args.nli_mode != "off":
+        print("Loading frozen NLI model (cross-encoder/nli-deberta-v3-base, auto GPU/CPU)...")
+        nli_scorer = DebertaNLIScorer(device="auto")
 
     for arm_name, cfg in zip(arms, arm_configs):
         client = CachedProposerClient(cfg, cache_dir=cache_dir)
@@ -159,16 +162,30 @@ def cmd_run(args: argparse.Namespace) -> None:
                     if doc.get("issuer"):
                         issuer_aliases.add(str(doc["issuer"]))
 
-            gate_rep = verify_response(
-                dataset_id=t.dataset_id,
-                model_arm=_arm,
-                response=proposal,
-                chunks=selected,
-                nli_scorer=nli_scorer,
-                nli_tau=args.nli_tau,
-                phi_abstain=args.phi,
-                issuer_aliases=issuer_aliases,
-            )
+            if args.gate_version == "v2":
+                gate_rep = verify_response_v2(
+                    dataset_id=t.dataset_id,
+                    model_arm=_arm,
+                    response=proposal,
+                    chunks=selected,
+                    nli_scorer=nli_scorer,
+                    nli_mode="off" if args.skip_nli else args.nli_mode,
+                    nli_tau=args.nli_tau,
+                    phi_abstain=args.phi,
+                    issuer_aliases=issuer_aliases,
+                    query_text=t.query,
+                )
+            else:
+                gate_rep = verify_response(
+                    dataset_id=t.dataset_id,
+                    model_arm=_arm,
+                    response=proposal,
+                    chunks=selected,
+                    nli_scorer=nli_scorer,
+                    nli_tau=args.nli_tau,
+                    phi_abstain=args.phi,
+                    issuer_aliases=issuer_aliases,
+                )
             print(
                 f"[{_arm} | task {t.dataset_id:>3}] claims={gate_rep.total_claims:>2} "
                 f"strict={gate_rep.strict_survival_rate:>4.0%} arith={gate_rep.arith_aware_survival_rate:>4.0%} "
@@ -429,6 +446,8 @@ def main() -> None:
     p_run.add_argument("--arms", default="glm_base,ultramarine")
     p_run.add_argument("--run-id", default="stage1_dev")
     p_run.add_argument("--top-k", type=int, default=40)
+    p_run.add_argument("--gate-version", choices=("v1", "v2"), default="v1")
+    p_run.add_argument("--nli-mode", choices=("off", "contradiction_only", "hybrid", "strict_all"), default="off")
     p_run.add_argument("--nli-tau", type=float, default=0.5)
     p_run.add_argument("--phi", type=float, default=0.5)
     p_run.add_argument("--limit", type=int, default=None)

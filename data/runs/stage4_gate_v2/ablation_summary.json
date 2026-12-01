@@ -1,0 +1,2065 @@
+[
+  {
+    "name": "v1_det (Stage 3)",
+    "version": "v1",
+    "nli_mode": "off",
+    "nli_tau": 0.5,
+    "nli_con_tau": 0.7,
+    "paired_n": 79,
+    "h3_paired": {
+      "mean_a": 0.6358,
+      "mean_b": 0.6046,
+      "diff_b_minus_a": -0.0311,
+      "ci_95": [
+        -0.0771,
+        0.0172
+      ],
+      "perm_p_two_sided": 0.18998
+    },
+    "per_arm": {
+      "glm_base": {
+        "n_tasks": 79,
+        "abstained": 20,
+        "abstention_rate": 0.2532,
+        "abstention_wilson_95": [
+          0.1703,
+          0.3589
+        ],
+        "total_claims": 1010,
+        "admitted_claims": 658,
+        "claim_survival_rate": 0.6515,
+        "top_denial_codes": {
+          "ADMITTED": 658,
+          "UNGROUNDED_TERM": 320,
+          "ARITHMETIC_MISMATCH": 53,
+          "ANCHOR_WHITESPACE_ONLY": 25,
+          "ANCHOR_NOT_FOUND": 17,
+          "CHUNK_UNKNOWN": 2
+        }
+      },
+      "ultramarine": {
+        "n_tasks": 80,
+        "abstained": 23,
+        "abstention_rate": 0.2875,
+        "abstention_wilson_95": [
+          0.1999,
+          0.3946
+        ],
+        "total_claims": 1109,
+        "admitted_claims": 685,
+        "claim_survival_rate": 0.6177,
+        "top_denial_codes": {
+          "ADMITTED": 685,
+          "UNGROUNDED_TERM": 368,
+          "ARITHMETIC_MISMATCH": 81,
+          "ANCHOR_NOT_FOUND": 38,
+          "ANCHOR_WHITESPACE_ONLY": 28,
+          "CHUNK_UNKNOWN": 6,
+          "UNCITED": 1
+        }
+      }
+    },
+    "manual_audit_30_replay": {
+      "true_ungrounded_caught": "7/7",
+      "true_ungrounded_leaked": [],
+      "false_alarms_rescued": "0/23",
+      "false_alarms_remaining_count": 23,
+      "false_alarms_remaining": [
+        {
+          "audit_id": "glm_base_01",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "CFA"
+          ],
+          "deriv_detail": "ok; ok",
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_02",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "COVID-downgraded"
+          ],
+          "deriv_detail": null,
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_03",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "18.7"
+          ],
+          "deriv_detail": null,
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_04",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "172.3",
+            "185.5"
+          ],
+          "deriv_detail": null,
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_05",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "16.7",
+            "3.1",
+            "14.1"
+          ],
+          "deriv_detail": "ok",
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_06",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "93.1",
+            "190.4",
+            "319.2"
+          ],
+          "deriv_detail": null,
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_07",
+          "denial_codes": [
+            "ARITHMETIC_MISMATCH",
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "Dr",
+            "Ballal",
+            "Ms",
+            "Smith",
+            "89",
+            "NEOs"
+          ],
+          "deriv_detail": "ungrounded_operands: a=0.0",
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_08",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "Cost"
+          ],
+          "deriv_detail": "ok; ok; ok; ok; ok",
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_09",
+          "denial_codes": [
+            "ARITHMETIC_MISMATCH",
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "DD&A",
+            "76"
+          ],
+          "deriv_detail": "ok; ungrounded_operands: a=38.0, b=2.0",
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_10",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "672"
+          ],
+          "deriv_detail": null,
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_11",
+          "denial_codes": [
+            "ANCHOR_WHITESPACE_ONLY"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_12",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "10"
+          ],
+          "deriv_detail": "ok",
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_13",
+          "denial_codes": [
+            "ANCHOR_WHITESPACE_ONLY"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_14",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "Board-authorized"
+          ],
+          "deriv_detail": null,
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "glm_base_15",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "1.56"
+          ],
+          "deriv_detail": "ok; ok",
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "ultramarine_03",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "40.964",
+            "3.649",
+            "37.315"
+          ],
+          "deriv_detail": null,
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "ultramarine_07",
+          "denial_codes": [
+            "ARITHMETIC_MISMATCH",
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "15.9"
+          ],
+          "deriv_detail": "ungrounded_operands: b=9080.0; ungrounded_operands: b=9080.0",
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "ultramarine_08",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "PFT H1"
+          ],
+          "deriv_detail": "ok; ok",
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "ultramarine_09",
+          "denial_codes": [
+            "ARITHMETIC_MISMATCH",
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "658"
+          ],
+          "deriv_detail": "ok; ungrounded_operands: a=900.0",
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "ultramarine_11",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "GSE-guaranteed",
+            "1,806"
+          ],
+          "deriv_detail": "ok; ok",
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "ultramarine_12",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "FY2020-vs-FY2025"
+          ],
+          "deriv_detail": null,
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "ultramarine_14",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "HQ-based"
+          ],
+          "deriv_detail": "ok",
+          "nli_ent": null,
+          "nli_con": null
+        },
+        {
+          "audit_id": "ultramarine_15",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "Unless Zscaler"
+          ],
+          "deriv_detail": null,
+          "nli_ent": null,
+          "nli_con": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "v1_nli_0.50 (4b baseline)",
+    "version": "v1",
+    "nli_mode": "strict_all",
+    "nli_tau": 0.5,
+    "nli_con_tau": 0.99,
+    "paired_n": 79,
+    "h3_paired": {
+      "mean_a": 0.1569,
+      "mean_b": 0.1671,
+      "diff_b_minus_a": 0.0102,
+      "ci_95": [
+        -0.0196,
+        0.0408
+      ],
+      "perm_p_two_sided": 0.52475
+    },
+    "per_arm": {
+      "glm_base": {
+        "n_tasks": 79,
+        "abstained": 78,
+        "abstention_rate": 0.9873,
+        "abstention_wilson_95": [
+          0.9317,
+          0.9978
+        ],
+        "total_claims": 1010,
+        "admitted_claims": 171,
+        "claim_survival_rate": 0.1693,
+        "top_denial_codes": {
+          "NLI_NOT_ENTAILED": 795,
+          "UNGROUNDED_TERM": 320,
+          "ADMITTED": 171,
+          "ARITHMETIC_MISMATCH": 53,
+          "ANCHOR_WHITESPACE_ONLY": 25,
+          "ANCHOR_NOT_FOUND": 17,
+          "CHUNK_UNKNOWN": 2
+        }
+      },
+      "ultramarine": {
+        "n_tasks": 80,
+        "abstained": 76,
+        "abstention_rate": 0.95,
+        "abstention_wilson_95": [
+          0.8784,
+          0.9804
+        ],
+        "total_claims": 1109,
+        "admitted_claims": 192,
+        "claim_survival_rate": 0.1731,
+        "top_denial_codes": {
+          "NLI_NOT_ENTAILED": 855,
+          "UNGROUNDED_TERM": 368,
+          "ADMITTED": 192,
+          "ARITHMETIC_MISMATCH": 81,
+          "ANCHOR_NOT_FOUND": 38,
+          "ANCHOR_WHITESPACE_ONLY": 28,
+          "CHUNK_UNKNOWN": 6,
+          "UNCITED": 1
+        }
+      }
+    },
+    "manual_audit_30_replay": {
+      "true_ungrounded_caught": "7/7",
+      "true_ungrounded_leaked": [],
+      "false_alarms_rescued": "0/23",
+      "false_alarms_remaining_count": 23,
+      "false_alarms_remaining": [
+        {
+          "audit_id": "glm_base_01",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "CFA"
+          ],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.00189,
+          "nli_con": 0.93451
+        },
+        {
+          "audit_id": "glm_base_02",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "COVID-downgraded"
+          ],
+          "deriv_detail": null,
+          "nli_ent": 0.9966,
+          "nli_con": 0.00035
+        },
+        {
+          "audit_id": "glm_base_03",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "18.7"
+          ],
+          "deriv_detail": null,
+          "nli_ent": 0.00013,
+          "nli_con": 0.00032
+        },
+        {
+          "audit_id": "glm_base_04",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "172.3",
+            "185.5"
+          ],
+          "deriv_detail": null,
+          "nli_ent": 0.00846,
+          "nli_con": 0.00151
+        },
+        {
+          "audit_id": "glm_base_05",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "16.7",
+            "3.1",
+            "14.1"
+          ],
+          "deriv_detail": "ok",
+          "nli_ent": 0.00256,
+          "nli_con": 0.01426
+        },
+        {
+          "audit_id": "glm_base_06",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "93.1",
+            "190.4",
+            "319.2"
+          ],
+          "deriv_detail": null,
+          "nli_ent": 0.00101,
+          "nli_con": 0.00128
+        },
+        {
+          "audit_id": "glm_base_07",
+          "denial_codes": [
+            "ARITHMETIC_MISMATCH",
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "Dr",
+            "Ballal",
+            "Ms",
+            "Smith",
+            "89",
+            "NEOs"
+          ],
+          "deriv_detail": "ungrounded_operands: a=0.0",
+          "nli_ent": 1e-05,
+          "nli_con": 0.99995
+        },
+        {
+          "audit_id": "glm_base_08",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "Cost"
+          ],
+          "deriv_detail": "ok; ok; ok; ok; ok",
+          "nli_ent": 0.00031,
+          "nli_con": 0.8242
+        },
+        {
+          "audit_id": "glm_base_09",
+          "denial_codes": [
+            "ARITHMETIC_MISMATCH",
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "DD&A",
+            "76"
+          ],
+          "deriv_detail": "ok; ungrounded_operands: a=38.0, b=2.0",
+          "nli_ent": 0.00592,
+          "nli_con": 0.99152
+        },
+        {
+          "audit_id": "glm_base_10",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "672"
+          ],
+          "deriv_detail": null,
+          "nli_ent": 0.18089,
+          "nli_con": 0.79198
+        },
+        {
+          "audit_id": "glm_base_11",
+          "denial_codes": [
+            "ANCHOR_WHITESPACE_ONLY",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.00072,
+          "nli_con": 0.00021
+        },
+        {
+          "audit_id": "glm_base_12",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "10"
+          ],
+          "deriv_detail": "ok",
+          "nli_ent": 0.00291,
+          "nli_con": 0.00192
+        },
+        {
+          "audit_id": "glm_base_13",
+          "denial_codes": [
+            "ANCHOR_WHITESPACE_ONLY",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.00012,
+          "nli_con": 0.0764
+        },
+        {
+          "audit_id": "glm_base_14",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "Board-authorized"
+          ],
+          "deriv_detail": null,
+          "nli_ent": 0.00036,
+          "nli_con": 0.00028
+        },
+        {
+          "audit_id": "glm_base_15",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "1.56"
+          ],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.00051,
+          "nli_con": 0.00023
+        },
+        {
+          "audit_id": "ultramarine_03",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "40.964",
+            "3.649",
+            "37.315"
+          ],
+          "deriv_detail": null,
+          "nli_ent": 0.00208,
+          "nli_con": 0.0201
+        },
+        {
+          "audit_id": "ultramarine_07",
+          "denial_codes": [
+            "ARITHMETIC_MISMATCH",
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "15.9"
+          ],
+          "deriv_detail": "ungrounded_operands: b=9080.0; ungrounded_operands: b=9080.0",
+          "nli_ent": 0.00047,
+          "nli_con": 0.00095
+        },
+        {
+          "audit_id": "ultramarine_08",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "PFT H1"
+          ],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.00047,
+          "nli_con": 0.00017
+        },
+        {
+          "audit_id": "ultramarine_09",
+          "denial_codes": [
+            "ARITHMETIC_MISMATCH",
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "658"
+          ],
+          "deriv_detail": "ok; ungrounded_operands: a=900.0",
+          "nli_ent": 0.00456,
+          "nli_con": 0.00381
+        },
+        {
+          "audit_id": "ultramarine_11",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "GSE-guaranteed",
+            "1,806"
+          ],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.0011,
+          "nli_con": 0.99794
+        },
+        {
+          "audit_id": "ultramarine_12",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "FY2020-vs-FY2025"
+          ],
+          "deriv_detail": null,
+          "nli_ent": 0.00062,
+          "nli_con": 0.99963
+        },
+        {
+          "audit_id": "ultramarine_14",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "HQ-based"
+          ],
+          "deriv_detail": "ok",
+          "nli_ent": 0.0123,
+          "nli_con": 0.99861
+        },
+        {
+          "audit_id": "ultramarine_15",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "Unless Zscaler"
+          ],
+          "deriv_detail": null,
+          "nli_ent": 0.00066,
+          "nli_con": 0.00021
+        }
+      ]
+    }
+  },
+  {
+    "name": "v2_det (deterministic only)",
+    "version": "v2",
+    "nli_mode": "off",
+    "nli_tau": 0.5,
+    "nli_con_tau": 0.7,
+    "paired_n": 79,
+    "h3_paired": {
+      "mean_a": 0.9011,
+      "mean_b": 0.8583,
+      "diff_b_minus_a": -0.0428,
+      "ci_95": [
+        -0.0802,
+        -0.0061
+      ],
+      "perm_p_two_sided": 0.028
+    },
+    "per_arm": {
+      "glm_base": {
+        "n_tasks": 79,
+        "abstained": 0,
+        "abstention_rate": 0.0,
+        "abstention_wilson_95": [
+          0.0,
+          0.0464
+        ],
+        "total_claims": 1010,
+        "admitted_claims": 913,
+        "claim_survival_rate": 0.904,
+        "top_denial_codes": {
+          "ADMITTED": 913,
+          "UNGROUNDED_TERM": 82,
+          "ARITHMETIC_MISMATCH": 20,
+          "ANCHOR_NOT_FOUND": 17,
+          "CHUNK_UNKNOWN": 2
+        }
+      },
+      "ultramarine": {
+        "n_tasks": 80,
+        "abstained": 3,
+        "abstention_rate": 0.0375,
+        "abstention_wilson_95": [
+          0.0128,
+          0.1045
+        ],
+        "total_claims": 1109,
+        "admitted_claims": 959,
+        "claim_survival_rate": 0.8647,
+        "top_denial_codes": {
+          "ADMITTED": 959,
+          "UNGROUNDED_TERM": 115,
+          "ARITHMETIC_MISMATCH": 39,
+          "ANCHOR_NOT_FOUND": 38,
+          "CHUNK_UNKNOWN": 6,
+          "UNCITED": 1
+        }
+      }
+    },
+    "manual_audit_30_replay": {
+      "true_ungrounded_caught": "7/7",
+      "true_ungrounded_leaked": [],
+      "false_alarms_rescued": "22/23",
+      "false_alarms_remaining_count": 1,
+      "false_alarms_remaining": [
+        {
+          "audit_id": "glm_base_05",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "14.1"
+          ],
+          "deriv_detail": "ok",
+          "nli_ent": null,
+          "nli_con": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "v2_nli_contra_0.70",
+    "version": "v2",
+    "nli_mode": "contradiction_only",
+    "nli_tau": 0.5,
+    "nli_con_tau": 0.7,
+    "paired_n": 79,
+    "h3_paired": {
+      "mean_a": 0.3128,
+      "mean_b": 0.2986,
+      "diff_b_minus_a": -0.0142,
+      "ci_95": [
+        -0.0461,
+        0.0186
+      ],
+      "perm_p_two_sided": 0.39186
+    },
+    "per_arm": {
+      "glm_base": {
+        "n_tasks": 79,
+        "abstained": 61,
+        "abstention_rate": 0.7722,
+        "abstention_wilson_95": [
+          0.6683,
+          0.8507
+        ],
+        "total_claims": 1010,
+        "admitted_claims": 321,
+        "claim_survival_rate": 0.3178,
+        "top_denial_codes": {
+          "NLI_CONTRADICTED": 657,
+          "ADMITTED": 321,
+          "UNGROUNDED_TERM": 82,
+          "ARITHMETIC_MISMATCH": 20,
+          "ANCHOR_NOT_FOUND": 17,
+          "CHUNK_UNKNOWN": 2
+        }
+      },
+      "ultramarine": {
+        "n_tasks": 80,
+        "abstained": 62,
+        "abstention_rate": 0.775,
+        "abstention_wilson_95": [
+          0.6721,
+          0.8527
+        ],
+        "total_claims": 1109,
+        "admitted_claims": 322,
+        "claim_survival_rate": 0.2904,
+        "top_denial_codes": {
+          "NLI_CONTRADICTED": 737,
+          "ADMITTED": 322,
+          "UNGROUNDED_TERM": 115,
+          "ARITHMETIC_MISMATCH": 39,
+          "ANCHOR_NOT_FOUND": 38,
+          "CHUNK_UNKNOWN": 6,
+          "UNCITED": 1
+        }
+      }
+    },
+    "manual_audit_30_replay": {
+      "true_ungrounded_caught": "7/7",
+      "true_ungrounded_leaked": [],
+      "false_alarms_rescued": "7/23",
+      "false_alarms_remaining_count": 16,
+      "false_alarms_remaining": [
+        {
+          "audit_id": "glm_base_02",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.966,
+          "nli_con": 0.99867
+        },
+        {
+          "audit_id": "glm_base_04",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.2328,
+          "nli_con": 0.71914
+        },
+        {
+          "audit_id": "glm_base_05",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "14.1"
+          ],
+          "deriv_detail": "ok",
+          "nli_ent": 0.08081,
+          "nli_con": 0.24667
+        },
+        {
+          "audit_id": "glm_base_07",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.00236,
+          "nli_con": 0.99997
+        },
+        {
+          "audit_id": "glm_base_09",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.03679,
+          "nli_con": 0.99646
+        },
+        {
+          "audit_id": "glm_base_10",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.953,
+          "nli_con": 0.9997
+        },
+        {
+          "audit_id": "glm_base_11",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.04464,
+          "nli_con": 0.99344
+        },
+        {
+          "audit_id": "glm_base_13",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.00657,
+          "nli_con": 0.9982
+        },
+        {
+          "audit_id": "ultramarine_03",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.0045,
+          "nli_con": 0.9994
+        },
+        {
+          "audit_id": "ultramarine_07",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.00547,
+          "nli_con": 0.9799
+        },
+        {
+          "audit_id": "ultramarine_08",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.05684,
+          "nli_con": 0.85512
+        },
+        {
+          "audit_id": "ultramarine_09",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.0408,
+          "nli_con": 0.99746
+        },
+        {
+          "audit_id": "ultramarine_11",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.00463,
+          "nli_con": 0.99824
+        },
+        {
+          "audit_id": "ultramarine_12",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.03846,
+          "nli_con": 0.99964
+        },
+        {
+          "audit_id": "ultramarine_14",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.0124,
+          "nli_con": 0.97908
+        },
+        {
+          "audit_id": "ultramarine_15",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.02054,
+          "nli_con": 0.9986
+        }
+      ]
+    }
+  },
+  {
+    "name": "v2_nli_contra_0.85",
+    "version": "v2",
+    "nli_mode": "contradiction_only",
+    "nli_tau": 0.5,
+    "nli_con_tau": 0.85,
+    "paired_n": 79,
+    "h3_paired": {
+      "mean_a": 0.3422,
+      "mean_b": 0.3309,
+      "diff_b_minus_a": -0.0113,
+      "ci_95": [
+        -0.0442,
+        0.0218
+      ],
+      "perm_p_two_sided": 0.50235
+    },
+    "per_arm": {
+      "glm_base": {
+        "n_tasks": 79,
+        "abstained": 58,
+        "abstention_rate": 0.7342,
+        "abstention_wilson_95": [
+          0.6276,
+          0.8191
+        ],
+        "total_claims": 1010,
+        "admitted_claims": 353,
+        "claim_survival_rate": 0.3495,
+        "top_denial_codes": {
+          "NLI_CONTRADICTED": 623,
+          "ADMITTED": 353,
+          "UNGROUNDED_TERM": 82,
+          "ARITHMETIC_MISMATCH": 20,
+          "ANCHOR_NOT_FOUND": 17,
+          "CHUNK_UNKNOWN": 2
+        }
+      },
+      "ultramarine": {
+        "n_tasks": 80,
+        "abstained": 57,
+        "abstention_rate": 0.7125,
+        "abstention_wilson_95": [
+          0.6054,
+          0.8001
+        ],
+        "total_claims": 1109,
+        "admitted_claims": 359,
+        "claim_survival_rate": 0.3237,
+        "top_denial_codes": {
+          "NLI_CONTRADICTED": 693,
+          "ADMITTED": 359,
+          "UNGROUNDED_TERM": 115,
+          "ARITHMETIC_MISMATCH": 39,
+          "ANCHOR_NOT_FOUND": 38,
+          "CHUNK_UNKNOWN": 6,
+          "UNCITED": 1
+        }
+      }
+    },
+    "manual_audit_30_replay": {
+      "true_ungrounded_caught": "7/7",
+      "true_ungrounded_leaked": [],
+      "false_alarms_rescued": "8/23",
+      "false_alarms_remaining_count": 15,
+      "false_alarms_remaining": [
+        {
+          "audit_id": "glm_base_02",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.966,
+          "nli_con": 0.99867
+        },
+        {
+          "audit_id": "glm_base_05",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "14.1"
+          ],
+          "deriv_detail": "ok",
+          "nli_ent": 0.08081,
+          "nli_con": 0.24667
+        },
+        {
+          "audit_id": "glm_base_07",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.00236,
+          "nli_con": 0.99997
+        },
+        {
+          "audit_id": "glm_base_09",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.03679,
+          "nli_con": 0.99646
+        },
+        {
+          "audit_id": "glm_base_10",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.953,
+          "nli_con": 0.9997
+        },
+        {
+          "audit_id": "glm_base_11",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.04464,
+          "nli_con": 0.99344
+        },
+        {
+          "audit_id": "glm_base_13",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.00657,
+          "nli_con": 0.9982
+        },
+        {
+          "audit_id": "ultramarine_03",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.0045,
+          "nli_con": 0.9994
+        },
+        {
+          "audit_id": "ultramarine_07",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.00547,
+          "nli_con": 0.9799
+        },
+        {
+          "audit_id": "ultramarine_08",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.05684,
+          "nli_con": 0.85512
+        },
+        {
+          "audit_id": "ultramarine_09",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.0408,
+          "nli_con": 0.99746
+        },
+        {
+          "audit_id": "ultramarine_11",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.00463,
+          "nli_con": 0.99824
+        },
+        {
+          "audit_id": "ultramarine_12",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.03846,
+          "nli_con": 0.99964
+        },
+        {
+          "audit_id": "ultramarine_14",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.0124,
+          "nli_con": 0.97908
+        },
+        {
+          "audit_id": "ultramarine_15",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.02054,
+          "nli_con": 0.9986
+        }
+      ]
+    }
+  },
+  {
+    "name": "v2_nli_hybrid_e0.30_c0.70",
+    "version": "v2",
+    "nli_mode": "hybrid",
+    "nli_tau": 0.3,
+    "nli_con_tau": 0.7,
+    "paired_n": 79,
+    "h3_paired": {
+      "mean_a": 0.1947,
+      "mean_b": 0.1929,
+      "diff_b_minus_a": -0.0018,
+      "ci_95": [
+        -0.0312,
+        0.0293
+      ],
+      "perm_p_two_sided": 0.91211
+    },
+    "per_arm": {
+      "glm_base": {
+        "n_tasks": 79,
+        "abstained": 72,
+        "abstention_rate": 0.9114,
+        "abstention_wilson_95": [
+          0.8282,
+          0.9564
+        ],
+        "total_claims": 1010,
+        "admitted_claims": 202,
+        "claim_survival_rate": 0.2,
+        "top_denial_codes": {
+          "NLI_CONTRADICTED": 657,
+          "ADMITTED": 202,
+          "NLI_NOT_ENTAILED": 132,
+          "UNGROUNDED_TERM": 82,
+          "ARITHMETIC_MISMATCH": 20,
+          "ANCHOR_NOT_FOUND": 17,
+          "CHUNK_UNKNOWN": 2
+        }
+      },
+      "ultramarine": {
+        "n_tasks": 80,
+        "abstained": 72,
+        "abstention_rate": 0.9,
+        "abstention_wilson_95": [
+          0.8149,
+          0.9485
+        ],
+        "total_claims": 1109,
+        "admitted_claims": 216,
+        "claim_survival_rate": 0.1948,
+        "top_denial_codes": {
+          "NLI_CONTRADICTED": 737,
+          "ADMITTED": 216,
+          "NLI_NOT_ENTAILED": 119,
+          "UNGROUNDED_TERM": 115,
+          "ARITHMETIC_MISMATCH": 39,
+          "ANCHOR_NOT_FOUND": 38,
+          "CHUNK_UNKNOWN": 6,
+          "UNCITED": 1
+        }
+      }
+    },
+    "manual_audit_30_replay": {
+      "true_ungrounded_caught": "7/7",
+      "true_ungrounded_leaked": [],
+      "false_alarms_rescued": "5/23",
+      "false_alarms_remaining_count": 18,
+      "false_alarms_remaining": [
+        {
+          "audit_id": "glm_base_02",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.966,
+          "nli_con": 0.99867
+        },
+        {
+          "audit_id": "glm_base_03",
+          "denial_codes": [
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.10986,
+          "nli_con": 0.16817
+        },
+        {
+          "audit_id": "glm_base_04",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.2328,
+          "nli_con": 0.71914
+        },
+        {
+          "audit_id": "glm_base_05",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "14.1"
+          ],
+          "deriv_detail": "ok",
+          "nli_ent": 0.08081,
+          "nli_con": 0.24667
+        },
+        {
+          "audit_id": "glm_base_07",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.00236,
+          "nli_con": 0.99997
+        },
+        {
+          "audit_id": "glm_base_09",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.03679,
+          "nli_con": 0.99646
+        },
+        {
+          "audit_id": "glm_base_10",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.953,
+          "nli_con": 0.9997
+        },
+        {
+          "audit_id": "glm_base_11",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.04464,
+          "nli_con": 0.99344
+        },
+        {
+          "audit_id": "glm_base_13",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.00657,
+          "nli_con": 0.9982
+        },
+        {
+          "audit_id": "glm_base_14",
+          "denial_codes": [
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.00943,
+          "nli_con": 0.08268
+        },
+        {
+          "audit_id": "ultramarine_03",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.0045,
+          "nli_con": 0.9994
+        },
+        {
+          "audit_id": "ultramarine_07",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.00547,
+          "nli_con": 0.9799
+        },
+        {
+          "audit_id": "ultramarine_08",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.05684,
+          "nli_con": 0.85512
+        },
+        {
+          "audit_id": "ultramarine_09",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.0408,
+          "nli_con": 0.99746
+        },
+        {
+          "audit_id": "ultramarine_11",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.00463,
+          "nli_con": 0.99824
+        },
+        {
+          "audit_id": "ultramarine_12",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.03846,
+          "nli_con": 0.99964
+        },
+        {
+          "audit_id": "ultramarine_14",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.0124,
+          "nli_con": 0.97908
+        },
+        {
+          "audit_id": "ultramarine_15",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.02054,
+          "nli_con": 0.9986
+        }
+      ]
+    }
+  },
+  {
+    "name": "v2_nli_hybrid_e0.50_c0.70",
+    "version": "v2",
+    "nli_mode": "hybrid",
+    "nli_tau": 0.5,
+    "nli_con_tau": 0.7,
+    "paired_n": 79,
+    "h3_paired": {
+      "mean_a": 0.1863,
+      "mean_b": 0.1834,
+      "diff_b_minus_a": -0.0029,
+      "ci_95": [
+        -0.0299,
+        0.0251
+      ],
+      "perm_p_two_sided": 0.83842
+    },
+    "per_arm": {
+      "glm_base": {
+        "n_tasks": 79,
+        "abstained": 73,
+        "abstention_rate": 0.9241,
+        "abstention_wilson_95": [
+          0.844,
+          0.9647
+        ],
+        "total_claims": 1010,
+        "admitted_claims": 195,
+        "claim_survival_rate": 0.1931,
+        "top_denial_codes": {
+          "NLI_CONTRADICTED": 657,
+          "ADMITTED": 195,
+          "NLI_NOT_ENTAILED": 139,
+          "UNGROUNDED_TERM": 82,
+          "ARITHMETIC_MISMATCH": 20,
+          "ANCHOR_NOT_FOUND": 17,
+          "CHUNK_UNKNOWN": 2
+        }
+      },
+      "ultramarine": {
+        "n_tasks": 80,
+        "abstained": 73,
+        "abstention_rate": 0.9125,
+        "abstention_wilson_95": [
+          0.8302,
+          0.957
+        ],
+        "total_claims": 1109,
+        "admitted_claims": 208,
+        "claim_survival_rate": 0.1876,
+        "top_denial_codes": {
+          "NLI_CONTRADICTED": 737,
+          "ADMITTED": 208,
+          "NLI_NOT_ENTAILED": 128,
+          "UNGROUNDED_TERM": 115,
+          "ARITHMETIC_MISMATCH": 39,
+          "ANCHOR_NOT_FOUND": 38,
+          "CHUNK_UNKNOWN": 6,
+          "UNCITED": 1
+        }
+      }
+    },
+    "manual_audit_30_replay": {
+      "true_ungrounded_caught": "7/7",
+      "true_ungrounded_leaked": [],
+      "false_alarms_rescued": "5/23",
+      "false_alarms_remaining_count": 18,
+      "false_alarms_remaining": [
+        {
+          "audit_id": "glm_base_02",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.966,
+          "nli_con": 0.99867
+        },
+        {
+          "audit_id": "glm_base_03",
+          "denial_codes": [
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.10986,
+          "nli_con": 0.16817
+        },
+        {
+          "audit_id": "glm_base_04",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.2328,
+          "nli_con": 0.71914
+        },
+        {
+          "audit_id": "glm_base_05",
+          "denial_codes": [
+            "UNGROUNDED_TERM"
+          ],
+          "terms": [
+            "14.1"
+          ],
+          "deriv_detail": "ok",
+          "nli_ent": 0.08081,
+          "nli_con": 0.24667
+        },
+        {
+          "audit_id": "glm_base_07",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.00236,
+          "nli_con": 0.99997
+        },
+        {
+          "audit_id": "glm_base_09",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.03679,
+          "nli_con": 0.99646
+        },
+        {
+          "audit_id": "glm_base_10",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.953,
+          "nli_con": 0.9997
+        },
+        {
+          "audit_id": "glm_base_11",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.04464,
+          "nli_con": 0.99344
+        },
+        {
+          "audit_id": "glm_base_13",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.00657,
+          "nli_con": 0.9982
+        },
+        {
+          "audit_id": "glm_base_14",
+          "denial_codes": [
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.00943,
+          "nli_con": 0.08268
+        },
+        {
+          "audit_id": "ultramarine_03",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.0045,
+          "nli_con": 0.9994
+        },
+        {
+          "audit_id": "ultramarine_07",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.00547,
+          "nli_con": 0.9799
+        },
+        {
+          "audit_id": "ultramarine_08",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.05684,
+          "nli_con": 0.85512
+        },
+        {
+          "audit_id": "ultramarine_09",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.0408,
+          "nli_con": 0.99746
+        },
+        {
+          "audit_id": "ultramarine_11",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.00463,
+          "nli_con": 0.99824
+        },
+        {
+          "audit_id": "ultramarine_12",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.03846,
+          "nli_con": 0.99964
+        },
+        {
+          "audit_id": "ultramarine_14",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.0124,
+          "nli_con": 0.97908
+        },
+        {
+          "audit_id": "ultramarine_15",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.02054,
+          "nli_con": 0.9986
+        }
+      ]
+    }
+  },
+  {
+    "name": "v2_nli_strict_e0.50_c0.70",
+    "version": "v2",
+    "nli_mode": "strict_all",
+    "nli_tau": 0.5,
+    "nli_con_tau": 0.7,
+    "paired_n": 79,
+    "h3_paired": {
+      "mean_a": 0.105,
+      "mean_b": 0.1157,
+      "diff_b_minus_a": 0.0107,
+      "ci_95": [
+        -0.0131,
+        0.035
+      ],
+      "perm_p_two_sided": 0.38546
+    },
+    "per_arm": {
+      "glm_base": {
+        "n_tasks": 79,
+        "abstained": 77,
+        "abstention_rate": 0.9747,
+        "abstention_wilson_95": [
+          0.9123,
+          0.993
+        ],
+        "total_claims": 1010,
+        "admitted_claims": 109,
+        "claim_survival_rate": 0.1079,
+        "top_denial_codes": {
+          "NLI_CONTRADICTED": 657,
+          "NLI_NOT_ENTAILED": 237,
+          "ADMITTED": 109,
+          "UNGROUNDED_TERM": 82,
+          "ARITHMETIC_MISMATCH": 20,
+          "ANCHOR_NOT_FOUND": 17,
+          "CHUNK_UNKNOWN": 2
+        }
+      },
+      "ultramarine": {
+        "n_tasks": 80,
+        "abstained": 80,
+        "abstention_rate": 1.0,
+        "abstention_wilson_95": [
+          0.9542,
+          1.0
+        ],
+        "total_claims": 1109,
+        "admitted_claims": 135,
+        "claim_survival_rate": 0.1217,
+        "top_denial_codes": {
+          "NLI_CONTRADICTED": 737,
+          "NLI_NOT_ENTAILED": 222,
+          "ADMITTED": 135,
+          "UNGROUNDED_TERM": 115,
+          "ARITHMETIC_MISMATCH": 39,
+          "ANCHOR_NOT_FOUND": 38,
+          "CHUNK_UNKNOWN": 6,
+          "UNCITED": 1
+        }
+      }
+    },
+    "manual_audit_30_replay": {
+      "true_ungrounded_caught": "7/7",
+      "true_ungrounded_leaked": [],
+      "false_alarms_rescued": "2/23",
+      "false_alarms_remaining_count": 21,
+      "false_alarms_remaining": [
+        {
+          "audit_id": "glm_base_01",
+          "denial_codes": [
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.01855,
+          "nli_con": 0.46857
+        },
+        {
+          "audit_id": "glm_base_02",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.966,
+          "nli_con": 0.99867
+        },
+        {
+          "audit_id": "glm_base_03",
+          "denial_codes": [
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.10986,
+          "nli_con": 0.16817
+        },
+        {
+          "audit_id": "glm_base_04",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.2328,
+          "nli_con": 0.71914
+        },
+        {
+          "audit_id": "glm_base_05",
+          "denial_codes": [
+            "UNGROUNDED_TERM",
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [
+            "14.1"
+          ],
+          "deriv_detail": "ok",
+          "nli_ent": 0.08081,
+          "nli_con": 0.24667
+        },
+        {
+          "audit_id": "glm_base_07",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.00236,
+          "nli_con": 0.99997
+        },
+        {
+          "audit_id": "glm_base_08",
+          "denial_codes": [
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok; ok; ok; ok",
+          "nli_ent": 0.00339,
+          "nli_con": 0.04368
+        },
+        {
+          "audit_id": "glm_base_09",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.03679,
+          "nli_con": 0.99646
+        },
+        {
+          "audit_id": "glm_base_10",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.953,
+          "nli_con": 0.9997
+        },
+        {
+          "audit_id": "glm_base_11",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.04464,
+          "nli_con": 0.99344
+        },
+        {
+          "audit_id": "glm_base_13",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.00657,
+          "nli_con": 0.9982
+        },
+        {
+          "audit_id": "glm_base_14",
+          "denial_codes": [
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.00943,
+          "nli_con": 0.08268
+        },
+        {
+          "audit_id": "glm_base_15",
+          "denial_codes": [
+            "NLI_NOT_ENTAILED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.16087,
+          "nli_con": 0.04443
+        },
+        {
+          "audit_id": "ultramarine_03",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.0045,
+          "nli_con": 0.9994
+        },
+        {
+          "audit_id": "ultramarine_07",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.00547,
+          "nli_con": 0.9799
+        },
+        {
+          "audit_id": "ultramarine_08",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.05684,
+          "nli_con": 0.85512
+        },
+        {
+          "audit_id": "ultramarine_09",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.0408,
+          "nli_con": 0.99746
+        },
+        {
+          "audit_id": "ultramarine_11",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok; ok",
+          "nli_ent": 0.00463,
+          "nli_con": 0.99824
+        },
+        {
+          "audit_id": "ultramarine_12",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.03846,
+          "nli_con": 0.99964
+        },
+        {
+          "audit_id": "ultramarine_14",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": "ok",
+          "nli_ent": 0.0124,
+          "nli_con": 0.97908
+        },
+        {
+          "audit_id": "ultramarine_15",
+          "denial_codes": [
+            "NLI_CONTRADICTED"
+          ],
+          "terms": [],
+          "deriv_detail": null,
+          "nli_ent": 0.02054,
+          "nli_con": 0.9986
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,31 @@
+DILIGENCE-GATE STAGE 3 REPORT — run_id=stage4_gate_v2_replay
+============================================================================
+VERDICT: PROVISIONAL (G2 PENDING) — CLEAN POSITIVE (PROVISIONAL_CLEAN_POSITIVE)
+Paired analyzable tasks: 79 (resamples=10000, seed=42)
+
+1. PRIMARY CONFIRMATORY HYPOTHESES (PREREG §1, Holm-Bonferroni alpha=0.05)
+----------------------------------------------------------------------------
+  H1_overall_rubric          (one_sided_B_gt_A): A=0.2791  B=0.3103  diff=+0.0313 95% CI [+0.0133, +0.0490]  p=0.0007  adj_p=0.0021  [SIGNIFICANT]
+  H2_analytical_reasoning    (one_sided_B_gt_A): A=0.2495  B=0.2650  diff=+0.0155 95% CI [-0.0280, +0.0569]  p=0.2364  adj_p=0.2364  [null]
+  H3_grounding_survival      (two_sided_B_ne_A): A=0.9011  B=0.8583  diff=-0.0428 95% CI [-0.0802, -0.0061]  p=0.0280  adj_p=0.0560  [null]
+
+2. HARD GUARDRAILS (PREREG §4)
+----------------------------------------------------------------------------
+  G-API [PASS]: glm_base=98.8% (79/80), ultramarine=100.0% (80/80), abs_diff=1.2%, paired=79 (floor=65, enforced=False)
+  G1    [PASS]: glm_base abstain=0.0%, fact_ret=86.3% | ultramarine abstain=3.8%, fact_ret=77.8%
+  G2    [PENDING]: judge_kappa=0.9284 (PASS), manual_fa_rate=None (PENDING)
+
+3. REGISTERED SECONDARY & DIAGNOSTIC ENDPOINTS (PREREG §5)
+----------------------------------------------------------------------------
+  Strict survival: A=0.6579 B=0.6369 diff=-0.0210 [-0.0604, +0.0194]
+  Arith  survival: A=0.9011 B=0.8583 diff=-0.0428 [-0.0802, -0.0061]
+  glm_base    : quotes_EXACT=0.9721 {'EXACT': 1707, 'WHITESPACE_ONLY': 30, 'NOT_FOUND': 17, 'CHUNK_UNKNOWN': 2} | active_err raw=24 -> gated=19 (OR=2.9024) | tok=7195.0 (reas=3254.2) ms=56836.8 | abs_floor_rescued=1/1010 | spearman_lp=0.1062 (p=0.351715)
+  ultramarine : quotes_EXACT=0.9565 {'EXACT': 1845, 'WHITESPACE_ONLY': 32, 'NOT_FOUND': 39, 'CHUNK_UNKNOWN': 13} | active_err raw=22 -> gated=22 (OR=7.5) | tok=7293.7 (reas=2688.3) ms=47814.6 | abs_floor_rescued=1/1096 | spearman_lp=0.0482 (p=0.673065)
+
+  Rubric Sections (raw / gated):
+    factual-accuracy       RAW  A=0.3140 B=0.3491 diff=+0.0351 [+0.0172, +0.0530]
+    factual-accuracy       GATE A=0.2709 B=0.2682 diff=-0.0028 [-0.0197, +0.0141]
+    analytical-reasoning   RAW  A=0.2495 B=0.2650 diff=+0.0155 [-0.0280, +0.0569]
+    analytical-reasoning   GATE A=0.0130 B=0.0178 diff=+0.0048 [-0.0242, +0.0345]
+    risk-awareness         RAW  A=0.2068 B=0.2437 diff=+0.0369 [+0.0056, +0.0677]
+    risk-awareness         GATE A=-0.0091 B=-0.0051 diff=+0.0040 [-0.0260, +0.0329]

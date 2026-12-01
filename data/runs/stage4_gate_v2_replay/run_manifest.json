@@ -1,0 +1,49 @@
+{
+  "run_id": "stage4_gate_v2_replay",
+  "created_utc": "2026-12-01T18:31:04.250487+00:00",
+  "git_head": "5c4ece4074dd95d784db2b8b9a191d9811efdf8c",
+  "split": "data/splits/test.jsonl",
+  "task_count": 80,
+  "strict_prereg_checked": false,
+  "top_k": 40,
+  "gate_version": "v2",
+  "phi_abstain": 0.5,
+  "skip_nli": true,
+  "nli_mode": "off",
+  "nli_tau": 0.5,
+  "cache_only": true,
+  "arms": [
+    {
+      "arm_name": "glm_base",
+      "model_id": "accounts/fireworks/models/glm-5p3-flash",
+      "base_url": "https://api.fireworks.ai/inference/v1",
+      "api_key_present": true,
+      "temperature": 0.0,
+      "seed": 42,
+      "max_tokens": 32768,
+      "reasoning_effort": "high",
+      "request_logprobs": true,
+      "top_logprobs": 5,
+      "max_retries": 3,
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    {
+      "arm_name": "ultramarine",
+      "model_id": "ultramarine-1-flash",
+      "base_url": "https://api.paperinstruments.com/v1",
+      "api_key_present": true,
+      "temperature": 0.0,
+      "seed": 42,
+      "max_tokens": 32768,
+      "reasoning_effort": "high",
+      "request_logprobs": true,
+      "top_logprobs": 5,
+      "max_retries": 3,
+      "response_format": {
+        "type": "json_object"
+      }
+    }
+  ]
+}
