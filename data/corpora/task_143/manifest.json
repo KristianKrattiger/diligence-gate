@@ -1,0 +1,41 @@
+{
+  "dataset_id": 143,
+  "issuer_query": "PSEG",
+  "cik": "0000788784",
+  "ticker": "PEG",
+  "docs": [
+    {
+      "doc_id": "sec_PEG_10-Q_2023-10-31_0",
+      "cik": "0000788784",
+      "issuer": "PSEG",
+      "form": "10-Q",
+      "filing_date": "2023-10-31",
+      "report_date": "2023-09-30",
+      "accession_number": "0000788784-23-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000078878423000008/pseg-20230930.htm",
+      "fetched_at": "2026-12-01T20:11:06.817302+00:00",
+      "raw_sha256": "00f0c03e0a22193ae260debb1bea87104fb2d5fa65a08fd62293faa4fe261dd3",
+      "text_sha256": "5fe14047db3f2342e9a6e6650e83166d00d3a4638fa85294acc768c080f40824",
+      "text_chars": 254100,
+      "local_text_path": "corpora\\task_143\\text\\sec_PEG_10-Q_2023-10-31_0.txt"
+    },
+    {
+      "doc_id": "sec_PEG_10-Q_2022-10-31_1",
+      "cik": "0000788784",
+      "issuer": "PSEG",
+      "form": "10-Q",
+      "filing_date": "2022-10-31",
+      "report_date": "2022-09-30",
+      "accession_number": "0001628280-22-027422",
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000162828022027422/pseg-20220930.htm",
+      "fetched_at": "2026-12-01T20:11:08.041717+00:00",
+      "raw_sha256": "4d065422d1233d7d9faa0132abda797b5e32c0064ce8668fc2aad7f3d1ffde0e",
+      "text_sha256": "f8d165f4a1d4eb9365a246247bf8b06426eb44cbb61ae1b3046b653fa7984fe3",
+      "text_chars": 283342,
+      "local_text_path": "corpora\\task_143\\text\\sec_PEG_10-Q_2022-10-31_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 277,
+  "chunks_sha256": "83a5d0b3bee711f8dd6fb35fb27e40f870d6752158b03f550dfb8252bf95c823"
+}

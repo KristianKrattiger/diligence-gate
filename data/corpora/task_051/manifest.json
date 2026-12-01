@@ -1,0 +1,41 @@
+{
+  "dataset_id": 51,
+  "issuer_query": "SM Energy",
+  "cik": "0000893538",
+  "ticker": "SM",
+  "docs": [
+    {
+      "doc_id": "sec_SM_10-K_2025-02-20_0",
+      "cik": "0000893538",
+      "issuer": "SM Energy",
+      "form": "10-K",
+      "filing_date": "2025-02-20",
+      "report_date": "2024-12-31",
+      "accession_number": "0000893538-25-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/893538/000089353825000008/sm-20241231.htm",
+      "fetched_at": "2026-12-01T20:06:25.823999+00:00",
+      "raw_sha256": "61891c4907a5b263eea09e5f706cff646e206738368a44b63d28b54c43122d90",
+      "text_sha256": "c9e7a5e92b04c33e8e7ffedc8d1cdf861c82ea386edd9750d61c14c7983a3457",
+      "text_chars": 477035,
+      "local_text_path": "corpora\\task_051\\text\\sec_SM_10-K_2025-02-20_0.txt"
+    },
+    {
+      "doc_id": "sec_SM_10-Q_2024-11-01_1",
+      "cik": "0000893538",
+      "issuer": "SM Energy",
+      "form": "10-Q",
+      "filing_date": "2024-11-01",
+      "report_date": "2024-09-30",
+      "accession_number": "0000893538-24-000136",
+      "url": "https://www.sec.gov/Archives/edgar/data/893538/000089353824000136/sm-20240930.htm",
+      "fetched_at": "2026-12-01T20:06:26.411780+00:00",
+      "raw_sha256": "a0c87b91340db845d2ace3b86c91fe071f5d73cbd5dc809b7b1eae017b46876f",
+      "text_sha256": "b642d5407b1db192ffe011dbcff5eb177188294dec7a0086afe5172a38c9491b",
+      "text_chars": 160502,
+      "local_text_path": "corpora\\task_051\\text\\sec_SM_10-Q_2024-11-01_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 331,
+  "chunks_sha256": "c3da1d79cbd8afbfd7c838449ee216ca6950ce620c745702d37ccb904a3ae74d"
+}

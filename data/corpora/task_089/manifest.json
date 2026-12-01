@@ -1,0 +1,41 @@
+{
+  "dataset_id": 89,
+  "issuer_query": "DWAC",
+  "cik": "0001849635",
+  "ticker": "DJT",
+  "docs": [
+    {
+      "doc_id": "sec_DJT_10-Q_2026-11-09_0",
+      "cik": "0001849635",
+      "issuer": "DWAC",
+      "form": "10-Q",
+      "filing_date": "2026-11-09",
+      "report_date": "2026-09-30",
+      "accession_number": "0001437749-26-035884",
+      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035884/djt20260930_10q.htm",
+      "fetched_at": "2026-12-01T20:10:28.223925+00:00",
+      "raw_sha256": "3bde982b4d3fb9f53940beb2dfe01f95878cb6bfb4d1586c8d21cd8dcc3a0f03",
+      "text_sha256": "6b0320ef220bc738d6395d4d0a3a3ef355da28d316062a688b9f82313a0714ac",
+      "text_chars": 128411,
+      "local_text_path": "corpora\\task_089\\text\\sec_DJT_10-Q_2026-11-09_0.txt"
+    },
+    {
+      "doc_id": "sec_DJT_10-Q_2026-08-10_1",
+      "cik": "0001849635",
+      "issuer": "DWAC",
+      "form": "10-Q",
+      "filing_date": "2026-08-10",
+      "report_date": "2026-06-30",
+      "accession_number": "0001437749-26-026777",
+      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926026777/djt20260630_10q.htm",
+      "fetched_at": "2026-12-01T20:10:28.931746+00:00",
+      "raw_sha256": "6f5f63ddc5d2491203de181de842bd2a32b092b5a0797b6e409b28759e00b805",
+      "text_sha256": "4811164dd4bb1aceaac190548ccc4229a2447083d839f66a04f5a907d8c8eeef",
+      "text_chars": 108260,
+      "local_text_path": "corpora\\task_089\\text\\sec_DJT_10-Q_2026-08-10_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 123,
+  "chunks_sha256": "c782d50d8139a925d108110a3adf7f7b0a71c36411df3ea289a7c501652995f7"
+}

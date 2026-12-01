@@ -1,0 +1,41 @@
+{
+  "dataset_id": 91,
+  "issuer_query": "Equinix",
+  "cik": "0001101239",
+  "ticker": "EQIX",
+  "docs": [
+    {
+      "doc_id": "sec_EQIX_10-Q_2025-04-30_0",
+      "cik": "0001101239",
+      "issuer": "Equinix",
+      "form": "10-Q",
+      "filing_date": "2025-04-30",
+      "report_date": "2025-03-31",
+      "accession_number": "0001628280-25-021086",
+      "url": "https://www.sec.gov/Archives/edgar/data/1101239/000162828025021086/eqix-20250331.htm",
+      "fetched_at": "2026-12-01T20:06:41.157272+00:00",
+      "raw_sha256": "8c07b821ff165cd3bd543288634d83d8a694329dae0917eda253dbae407e0716",
+      "text_sha256": "5aebb0e5e952eab3226d249b92ece7a070cfc1fd094541b4eeb17bd099851055",
+      "text_chars": 315711,
+      "local_text_path": "corpora\\task_091\\text\\sec_EQIX_10-Q_2025-04-30_0.txt"
+    },
+    {
+      "doc_id": "sec_EQIX_10-Q_2025-10-29_1",
+      "cik": "0001101239",
+      "issuer": "Equinix",
+      "form": "10-Q",
+      "filing_date": "2025-10-29",
+      "report_date": "2025-09-30",
+      "accession_number": "0001101239-25-000062",
+      "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123925000062/eqix-20250930.htm",
+      "fetched_at": "2026-12-01T20:06:41.983878+00:00",
+      "raw_sha256": "da2f4e8bdff5f6bda8824b42ef81ad0550494681c7859e810b5897a712b41043",
+      "text_sha256": "ca1985cace041447e2ec8b5f08f528f17f5cd5878af830b19e20f6e93bfe2191",
+      "text_chars": 348128,
+      "local_text_path": "corpora\\task_091\\text\\sec_EQIX_10-Q_2025-10-29_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 343,
+  "chunks_sha256": "6199b36c674110c4f63d325c113867d564b5b5799244c0f29833130d2f4403b1"
+}

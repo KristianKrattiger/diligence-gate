@@ -1,0 +1,41 @@
+{
+  "dataset_id": 82,
+  "issuer_query": "ProAssurance",
+  "cik": "0001127703",
+  "ticker": "PRA",
+  "docs": [
+    {
+      "doc_id": "sec_PRA_10-K_2026-02-23_0",
+      "cik": "0001127703",
+      "issuer": "ProAssurance",
+      "form": "10-K",
+      "filing_date": "2026-02-23",
+      "report_date": "2025-12-31",
+      "accession_number": "0001127703-26-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/1127703/000112770326000008/pra-20251231.htm",
+      "fetched_at": "2026-12-01T20:10:23.393065+00:00",
+      "raw_sha256": "df7ecbcc42e22bb0244ba1c3c7b4fbb7959083ca9b38e6699d4e3f7fe4b47051",
+      "text_sha256": "0e66213f5993425802f7f05470cccf112d139c355435965710525c1b62238823",
+      "text_chars": 664294,
+      "local_text_path": "corpora\\task_082\\text\\sec_PRA_10-K_2026-02-23_0.txt"
+    },
+    {
+      "doc_id": "sec_PRA_10-Q_2025-11-04_1",
+      "cik": "0001127703",
+      "issuer": "ProAssurance",
+      "form": "10-Q",
+      "filing_date": "2025-11-04",
+      "report_date": "2025-09-30",
+      "accession_number": "0001127703-25-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/1127703/000112770325000013/pra-20250930.htm",
+      "fetched_at": "2026-12-01T20:10:25.009187+00:00",
+      "raw_sha256": "5cfa95353db2dc46f89d214908d41a8edb597178500c925ee0d87542e80c7dbf",
+      "text_sha256": "1049c1eeb3eb8e756d3102f19317208cb4bd05343c6631c529ba5dbbd7ecf74f",
+      "text_chars": 296374,
+      "local_text_path": "corpora\\task_082\\text\\sec_PRA_10-Q_2025-11-04_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 500,
+  "chunks_sha256": "511c3f528695259feb142815b511090bd15b9fb79e94865002b641292e32a731"
+}

@@ -88,6 +88,33 @@ ISSUER_OVERRIDES: dict[str, dict[str, str]] = {
     "DTE Energy": {"cik": "0000936340", "ticker": "DTE"},
     "Middlesex Water Company": {"cik": "0000066004", "ticker": "MSEX"},
     "SJW Group": {"cik": "0000766829", "ticker": "HTO"},  # Renamed H2O America
+    # Stage 5 reserve-split factual SEC CIK overrides (zero rubric inspection; audited in RESERVE_CORPUS_AUDIT.json)
+    "Citigroup": {"cik": "0000831001", "ticker": "C"},
+    "SBC Lending and Acquisitions": {"cik": "0001527590", "ticker": "RC"},  # Ready Capital Corp segment
+    "Ford Credit": {"cik": "0000038009", "ticker": "F"},  # Ford Motor Credit Company LLC
+    "Alnylam": {"cik": "0001178670", "ticker": "ALNY"},
+    "Crinetics": {"cik": "0001658247", "ticker": "CRNX"},
+    "Bristol-Myers Squibb": {"cik": "0000014272", "ticker": "BMY"},
+    "Day One Biopharmaceuticals": {"cik": "0001845337", "ticker": "DAWN"},
+    "IDEAYA Biosciences": {"cik": "0001676725", "ticker": "IDYA"},
+    "Diversified Energy Company": {"cik": "0001922446", "ticker": "DEC"},
+    "Clean Harbors": {"cik": "0000822818", "ticker": "CLH"},
+    "Apollo": {"cik": "0001858681", "ticker": "APO"},
+    "agilon health": {"cik": "0001831097", "ticker": "AGL"},
+    "ProAssurance": {"cik": "0001127703", "ticker": "PRA"},
+    "Digital World Acquisition": {"cik": "0001849635", "ticker": "DJT"},  # Merged -> Trump Media & Technology Group
+    "DWAC": {"cik": "0001849635", "ticker": "DJT"},
+    "PropTech Acquisition": {"cik": "0001784535", "ticker": "PRCH"},  # Merged -> Porch Group, Inc.
+    "New Residential": {"cik": "0001556593", "ticker": "RITM"},  # Renamed Rithm Capital Corp.
+    "Boston Properties": {"cik": "0001037540", "ticker": "BXP"},
+    "Host Hotels & Resorts": {"cik": "0001070750", "ticker": "HST"},
+    "Lowe's": {"cik": "0000060667", "ticker": "LOW"},
+    "Toast": {"cik": "0001650164", "ticker": "TOST"},
+    "Ultra Clean Holdings": {"cik": "0001275014", "ticker": "UCTT"},
+    "Snap": {"cik": "0001564408", "ticker": "SNAP"},
+    "Chesapeake Utilities": {"cik": "0000019745", "ticker": "CPK"},
+    "PSEG": {"cik": "0000788784", "ticker": "PEG"},
+    "CECONY": {"cik": "0000023632", "ticker": "ED"},  # Consolidated Edison Co. of New York, Inc.
 }
 
 STOPWORDS = {

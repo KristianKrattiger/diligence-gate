@@ -1,0 +1,41 @@
+{
+  "dataset_id": 26,
+  "issuer_query": "Bristol-Myers Squibb",
+  "cik": "0000014272",
+  "ticker": "BMY",
+  "docs": [
+    {
+      "doc_id": "sec_BMY_10-Q_2020-05-07_0",
+      "cik": "0000014272",
+      "issuer": "Bristol-Myers Squibb",
+      "form": "10-Q",
+      "filing_date": "2020-05-07",
+      "report_date": "2020-03-31",
+      "accession_number": "0000014272-20-000168",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427220000168/bmy-20200331x10q.htm",
+      "fetched_at": "2026-12-01T20:10:01.280346+00:00",
+      "raw_sha256": "d99b639f3f6e9d87736ea00fd189342207dbf57482e0189845c31256bbbe2ad5",
+      "text_sha256": "0f82114e075585367e627ce87351c7cb3d2296878fc5db22b2a0f3a424916f65",
+      "text_chars": 177727,
+      "local_text_path": "corpora\\task_026\\text\\sec_BMY_10-Q_2020-05-07_0.txt"
+    },
+    {
+      "doc_id": "sec_BMY_10-Q_2019-04-25_1",
+      "cik": "0000014272",
+      "issuer": "Bristol-Myers Squibb",
+      "form": "10-Q",
+      "filing_date": "2019-04-25",
+      "report_date": "2019-03-31",
+      "accession_number": "0000014272-19-000107",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427219000107/bmy-20190331x10q.htm",
+      "fetched_at": "2026-12-01T20:10:01.887686+00:00",
+      "raw_sha256": "bfa0959432a3501c878e70c7ae7b31fd0305110e5402fd640bb1b8bb6dede071",
+      "text_sha256": "9585e57d10ac3dd967793a0ffc44d892ed5da6dbca3066647fd29e83a33706a8",
+      "text_chars": 135609,
+      "local_text_path": "corpora\\task_026\\text\\sec_BMY_10-Q_2019-04-25_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 164,
+  "chunks_sha256": "b514ef9475caf220a282b3cce04d1e141b1029f5f85f825cc7a9c1b7e4f88dd2"
+}

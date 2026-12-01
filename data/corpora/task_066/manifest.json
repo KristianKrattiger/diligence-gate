@@ -1,0 +1,41 @@
+{
+  "dataset_id": 66,
+  "issuer_query": "Clean Harbors",
+  "cik": "0000822818",
+  "ticker": "CLH",
+  "docs": [
+    {
+      "doc_id": "sec_CLH_10-K_2021-02-24_0",
+      "cik": "0000822818",
+      "issuer": "Clean Harbors",
+      "form": "10-K",
+      "filing_date": "2021-02-24",
+      "report_date": "2020-12-31",
+      "accession_number": "0000822818-21-000003",
+      "url": "https://www.sec.gov/Archives/edgar/data/822818/000082281821000003/clh-20201231.htm",
+      "fetched_at": "2026-12-01T20:10:10.954467+00:00",
+      "raw_sha256": "4796bc0f86631497c9c3423c73a149a437900827282940eded7a9582ced79b28",
+      "text_sha256": "ba0b1bcf9bbd5e0bd3a3caaeb04b62dd1434bdc4faf4bf06a7b4eb8c7486912b",
+      "text_chars": 401519,
+      "local_text_path": "corpora\\task_066\\text\\sec_CLH_10-K_2021-02-24_0.txt"
+    },
+    {
+      "doc_id": "sec_CLH_10-Q_2020-11-04_1",
+      "cik": "0000822818",
+      "issuer": "Clean Harbors",
+      "form": "10-Q",
+      "filing_date": "2020-11-04",
+      "report_date": "2020-09-30",
+      "accession_number": "0000822818-20-000027",
+      "url": "https://www.sec.gov/Archives/edgar/data/822818/000082281820000027/clh-20200930.htm",
+      "fetched_at": "2026-12-01T20:10:11.617667+00:00",
+      "raw_sha256": "be511bd113a3956b4f63170b4c629ce809963c701942e972da2afeeea70099b3",
+      "text_sha256": "5385732072c9b56835984a4a0d811b90a745faa4ef9760d6c2a6187f9462fcc6",
+      "text_chars": 145661,
+      "local_text_path": "corpora\\task_066\\text\\sec_CLH_10-Q_2020-11-04_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 285,
+  "chunks_sha256": "0a513acd321c823fce7acbd82e4d1057ede3f91258d59f0ff2b66832de7e8b17"
+}

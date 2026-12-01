@@ -1,0 +1,41 @@
+{
+  "dataset_id": 28,
+  "issuer_query": "Halozyme",
+  "cik": "0001159036",
+  "ticker": "HALO",
+  "docs": [
+    {
+      "doc_id": "sec_HALO_10-Q_2022-11-08_0",
+      "cik": "0001159036",
+      "issuer": "Halozyme",
+      "form": "10-Q",
+      "filing_date": "2022-11-08",
+      "report_date": "2022-09-30",
+      "accession_number": "0001159036-22-000059",
+      "url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903622000059/halo-20220930.htm",
+      "fetched_at": "2026-12-01T20:06:10.919789+00:00",
+      "raw_sha256": "7588d46545567c19f1a879be22c701fd3ee680cb9c8af93b661f06df0217e29d",
+      "text_sha256": "5ae60de80021d1d95dd67ea9fea1c8fd3f62b0f4ab67ca438dea5e17ff46bd6a",
+      "text_chars": 335104,
+      "local_text_path": "corpora\\task_028\\text\\sec_HALO_10-Q_2022-11-08_0.txt"
+    },
+    {
+      "doc_id": "sec_HALO_10-Q_2022-08-09_1",
+      "cik": "0001159036",
+      "issuer": "Halozyme",
+      "form": "10-Q",
+      "filing_date": "2022-08-09",
+      "report_date": "2022-06-30",
+      "accession_number": "0001159036-22-000050",
+      "url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903622000050/halo-20220630.htm",
+      "fetched_at": "2026-12-01T20:06:11.466772+00:00",
+      "raw_sha256": "cd1e57ec4de06e46727956f36f35adace3c770c8bec6e174a742fd0f2a59c135",
+      "text_sha256": "d242f80001cd5c961b8b43747845611f1270f2dd52b513536fac1fb562cedf38",
+      "text_chars": 318567,
+      "local_text_path": "corpora\\task_028\\text\\sec_HALO_10-Q_2022-08-09_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 343,
+  "chunks_sha256": "eba1496053ca36eb21f27232ef367bd4c294de4ead48d5f9642d42783d097b75"
+}

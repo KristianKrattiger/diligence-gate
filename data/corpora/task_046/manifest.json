@@ -1,0 +1,41 @@
+{
+  "dataset_id": 46,
+  "issuer_query": "Liberty Energy",
+  "cik": "0001694028",
+  "ticker": "LBRT",
+  "docs": [
+    {
+      "doc_id": "sec_LBRT_10-Q_2026-10-22_0",
+      "cik": "0001694028",
+      "issuer": "Liberty Energy",
+      "form": "10-Q",
+      "filing_date": "2026-10-22",
+      "report_date": "2026-09-30",
+      "accession_number": "0001694028-26-000062",
+      "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/lbrt-20260930.htm",
+      "fetched_at": "2026-12-01T20:06:23.769340+00:00",
+      "raw_sha256": "c1ad9497660568306071b33ef0c864812912d75f3a642bc3d6d466447ea0d595",
+      "text_sha256": "ca39b239b289eba2a84a4ab8d45a816d95b5fe82c94dd7517b461fbde5d6b51a",
+      "text_chars": 146011,
+      "local_text_path": "corpora\\task_046\\text\\sec_LBRT_10-Q_2026-10-22_0.txt"
+    },
+    {
+      "doc_id": "sec_LBRT_10-Q_2026-07-23_1",
+      "cik": "0001694028",
+      "issuer": "Liberty Energy",
+      "form": "10-Q",
+      "filing_date": "2026-07-23",
+      "report_date": "2026-06-30",
+      "accession_number": "0001694028-26-000039",
+      "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000039/lbrt-20260630.htm",
+      "fetched_at": "2026-12-01T20:06:24.232243+00:00",
+      "raw_sha256": "bbc99f4b0797fc8dd17aae51d8f9d7da5bfea71428e3491b459561926fa84c9c",
+      "text_sha256": "c0d4f7ebe2ec22869519d27061675bd8b2175353945021b0a9447da90df1ba02",
+      "text_chars": 143675,
+      "local_text_path": "corpora\\task_046\\text\\sec_LBRT_10-Q_2026-07-23_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 150,
+  "chunks_sha256": "dceec27e16e9fff209ff044f48f6afc14eef020d02acaeb49e16563cce530022"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 121,
+  "issuer_query": "Toast",
+  "cik": "0001650164",
+  "ticker": "TOST",
+  "docs": [
+    {
+      "doc_id": "sec_TOST_10-K_2022-03-01_0",
+      "cik": "0001650164",
+      "issuer": "Toast",
+      "form": "10-K",
+      "filing_date": "2022-03-01",
+      "report_date": "2021-12-31",
+      "accession_number": "0001650164-22-000009",
+      "url": "https://www.sec.gov/Archives/edgar/data/1650164/000165016422000009/tost-20211231.htm",
+      "fetched_at": "2026-12-01T20:10:56.544232+00:00",
+      "raw_sha256": "28b9a538f86ee31ec3ec88f582c48c3407d73d2eaaedb12778f7414df3c8b11d",
+      "text_sha256": "cedb3e0ec1e24e1087fb972191608f46cb650a4b3b72d1ee2972735839f013b7",
+      "text_chars": 541354,
+      "local_text_path": "corpora\\task_121\\text\\sec_TOST_10-K_2022-03-01_0.txt"
+    },
+    {
+      "doc_id": "sec_TOST_10-Q_2021-11-09_1",
+      "cik": "0001650164",
+      "issuer": "Toast",
+      "form": "10-Q",
+      "filing_date": "2021-11-09",
+      "report_date": "2021-09-30",
+      "accession_number": "0001650164-21-000018",
+      "url": "https://www.sec.gov/Archives/edgar/data/1650164/000165016421000018/tost-20210930.htm",
+      "fetched_at": "2026-12-01T20:10:57.232723+00:00",
+      "raw_sha256": "1fc16d90b7be272caa94b700279ea9de471315ee82f64755eb8bce1a5539bcab",
+      "text_sha256": "2aee758fc790169eab321ccd46a21ef9fb4948c864f346c88cdcc4b158c3d47a",
+      "text_chars": 421873,
+      "local_text_path": "corpora\\task_121\\text\\sec_TOST_10-Q_2021-11-09_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 498,
+  "chunks_sha256": "8c42e305368c39bed4eb3fba80875cd94d466eec9f442875d6e872f22fe546e2"
+}

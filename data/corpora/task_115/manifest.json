@@ -1,0 +1,41 @@
+{
+  "dataset_id": 115,
+  "issuer_query": "Jack in the Box",
+  "cik": "0000807882",
+  "ticker": "JACK",
+  "docs": [
+    {
+      "doc_id": "sec_JACK_10-K_2025-11-19_0",
+      "cik": "0000807882",
+      "issuer": "Jack in the Box",
+      "form": "10-K",
+      "filing_date": "2025-11-19",
+      "report_date": "2025-09-28",
+      "accession_number": "0000807882-25-000072",
+      "url": "https://www.sec.gov/Archives/edgar/data/807882/000080788225000072/jack-20250928.htm",
+      "fetched_at": "2026-12-01T20:07:03.636946+00:00",
+      "raw_sha256": "909b1b703bb368ea6d266f81c995fce72c9aa3b8e947130e5c11ea511d6c4c81",
+      "text_sha256": "673e8a84cf0199062a8e3cae186a307de7cf3dee2c0e13b3d182062c19eeff01",
+      "text_chars": 329106,
+      "local_text_path": "corpora\\task_115\\text\\sec_JACK_10-K_2025-11-19_0.txt"
+    },
+    {
+      "doc_id": "sec_JACK_10-Q_2025-08-06_1",
+      "cik": "0000807882",
+      "issuer": "Jack in the Box",
+      "form": "10-Q",
+      "filing_date": "2025-08-06",
+      "report_date": "2025-07-06",
+      "accession_number": "0000807882-25-000043",
+      "url": "https://www.sec.gov/Archives/edgar/data/807882/000080788225000043/jack-20250706.htm",
+      "fetched_at": "2026-12-01T20:07:04.106774+00:00",
+      "raw_sha256": "a945bd9829d2432feeeb97580462057824633a0769ca6de3071471683e4db634",
+      "text_sha256": "0d96c30dead79550d8b326d4bd1c673c77afe830ddd4621f7a33d15383f02660",
+      "text_chars": 118007,
+      "local_text_path": "corpora\\task_115\\text\\sec_JACK_10-Q_2025-08-06_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 232,
+  "chunks_sha256": "da118076c6ec57d7842726a2b3548ed29f1e1947fb217420efbe6247a5b4f577"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 90,
+  "issuer_query": "PropTech Acquisition",
+  "cik": "0001784535",
+  "ticker": "PRCH",
+  "docs": [
+    {
+      "doc_id": "sec_PRCH_10-Q_2020-11-04_0",
+      "cik": "0001784535",
+      "issuer": "PropTech Acquisition",
+      "form": "10-Q",
+      "filing_date": "2020-11-04",
+      "report_date": "2020-09-30",
+      "accession_number": "0001213900-20-035026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1784535/000121390020035026/f10q0920_proptechacq.htm",
+      "fetched_at": "2026-12-01T20:10:29.632934+00:00",
+      "raw_sha256": "004c3de7d15b9174e80a3cc241baff5797b6a1e27f9687bf3d4034e7c8af0af7",
+      "text_sha256": "5f781cbe01497443c6df7323325a37aa069bad5a07948577f2479585bd928208",
+      "text_chars": 104458,
+      "local_text_path": "corpora\\task_090\\text\\sec_PRCH_10-Q_2020-11-04_0.txt"
+    },
+    {
+      "doc_id": "sec_PRCH_10-Q_2020-08-11_1",
+      "cik": "0001784535",
+      "issuer": "PropTech Acquisition",
+      "form": "10-Q",
+      "filing_date": "2020-08-11",
+      "report_date": "2020-06-30",
+      "accession_number": "0001213900-20-021408",
+      "url": "https://www.sec.gov/Archives/edgar/data/1784535/000121390020021408/f10q0620_proptechacq.htm",
+      "fetched_at": "2026-12-01T20:10:29.893280+00:00",
+      "raw_sha256": "d43b09ae9fb6258b68a230c023ab66f3cb661b29647b9cfd81cc4d37114ee96e",
+      "text_sha256": "fcb03b55609b2a0e44fb1baf5ad9a7d7d74981149b0b9c97d0b9bd12676ade30",
+      "text_chars": 92293,
+      "local_text_path": "corpora\\task_090\\text\\sec_PRCH_10-Q_2020-08-11_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 107,
+  "chunks_sha256": "1441685e0bee4918f2aad6d3f45032e9fa665073806217e3f93fbd353af7af4f"
+}

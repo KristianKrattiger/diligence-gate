@@ -1,0 +1,41 @@
+{
+  "dataset_id": 29,
+  "issuer_query": "IDEAYA Biosciences",
+  "cik": "0001676725",
+  "ticker": "IDYA",
+  "docs": [
+    {
+      "doc_id": "sec_IDYA_10-Q_2025-08-05_0",
+      "cik": "0001676725",
+      "issuer": "IDEAYA Biosciences",
+      "form": "10-Q",
+      "filing_date": "2025-08-05",
+      "report_date": "2025-06-30",
+      "accession_number": "0000950170-25-102967",
+      "url": "https://www.sec.gov/Archives/edgar/data/1676725/000095017025102967/idya-20250630.htm",
+      "fetched_at": "2026-12-01T20:10:05.851302+00:00",
+      "raw_sha256": "f87e127c81eb323560e8ab5e8b3349098ca2127bdf0f134747c1b1062a66d505",
+      "text_sha256": "31146abf855c6931c1ae2145792138c6eec7a77494a916fdfa8ba4f8fa671638",
+      "text_chars": 130498,
+      "local_text_path": "corpora\\task_029\\text\\sec_IDYA_10-Q_2025-08-05_0.txt"
+    },
+    {
+      "doc_id": "sec_IDYA_10-Q_2024-08-06_1",
+      "cik": "0001676725",
+      "issuer": "IDEAYA Biosciences",
+      "form": "10-Q",
+      "filing_date": "2024-08-06",
+      "report_date": "2024-06-30",
+      "accession_number": "0000950170-24-091823",
+      "url": "https://www.sec.gov/Archives/edgar/data/1676725/000095017024091823/idya-20240630.htm",
+      "fetched_at": "2026-12-01T20:10:06.563462+00:00",
+      "raw_sha256": "5f817a51c85375a232a5297d55795ca9119e14649de4981b9264a34eed25871a",
+      "text_sha256": "dab5fad7f3c140f1dd2df19cff909de77a92e682f273ff5b9742740bfea4fd7b",
+      "text_chars": 179433,
+      "local_text_path": "corpora\\task_029\\text\\sec_IDYA_10-Q_2024-08-06_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 164,
+  "chunks_sha256": "309b359d63b7360f84f96dac0c8386b0e731d37230e98638b560c5792961a0e1"
+}

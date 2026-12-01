@@ -1,0 +1,41 @@
+{
+  "dataset_id": 10,
+  "issuer_query": "Morgan Stanley",
+  "cik": "0000895421",
+  "ticker": "MS",
+  "docs": [
+    {
+      "doc_id": "sec_MS_10-K_2026-02-19_0",
+      "cik": "0000895421",
+      "issuer": "Morgan Stanley",
+      "form": "10-K",
+      "filing_date": "2026-02-19",
+      "report_date": "2025-12-31",
+      "accession_number": "0000895421-26-000086",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+      "fetched_at": "2026-12-01T20:06:04.444142+00:00",
+      "raw_sha256": "3f77e9937b3be603b9cc6850d4d2bf37b457d94ceac5e978c3989499f27ad7d2",
+      "text_sha256": "3ee1bb7625c6d664492577fd1f69d828cec478e366c58f23559495dc89169e8f",
+      "text_chars": 797476,
+      "local_text_path": "corpora\\task_010\\text\\sec_MS_10-K_2026-02-19_0.txt"
+    },
+    {
+      "doc_id": "sec_MS_10-Q_2025-11-03_1",
+      "cik": "0000895421",
+      "issuer": "Morgan Stanley",
+      "form": "10-Q",
+      "filing_date": "2025-11-03",
+      "report_date": "2025-09-30",
+      "accession_number": "0000895421-25-000539",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542125000539/ms-20250930.htm",
+      "fetched_at": "2026-12-01T20:06:06.864665+00:00",
+      "raw_sha256": "89a149c2e540c5db4819c7cd761b5d82137d4b0c7c2689eca6d7c570f2c30fbb",
+      "text_sha256": "be9390cabcae08126bb1f47ec31fe45caf4795cea5781075cad092967621fd51",
+      "text_chars": 359202,
+      "local_text_path": "corpora\\task_010\\text\\sec_MS_10-Q_2025-11-03_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 598,
+  "chunks_sha256": "929ed34f0906e4ff1f2683751f0fe8b73aeeb515e64617b8c2849712c48064f8"
+}

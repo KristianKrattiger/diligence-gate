@@ -1,0 +1,41 @@
+{
+  "dataset_id": 15,
+  "issuer_query": "Alnylam",
+  "cik": "0001178670",
+  "ticker": "ALNY",
+  "docs": [
+    {
+      "doc_id": "sec_ALNY_10-Q_2022-07-28_0",
+      "cik": "0001178670",
+      "issuer": "Alnylam",
+      "form": "10-Q",
+      "filing_date": "2022-07-28",
+      "report_date": "2022-06-30",
+      "accession_number": "0001178670-22-000020",
+      "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867022000020/alny-20220630.htm",
+      "fetched_at": "2026-12-01T20:09:56.589593+00:00",
+      "raw_sha256": "c67bf2a9d5e1be6fff19c7c48074eb8ecf14896677ba273b20b99a59ad6a358a",
+      "text_sha256": "511ace6c389d8869a71b06c46affe5c260a7e15cd6fb1f0d8164261cd7debdb0",
+      "text_chars": 369027,
+      "local_text_path": "corpora\\task_015\\text\\sec_ALNY_10-Q_2022-07-28_0.txt"
+    },
+    {
+      "doc_id": "sec_ALNY_10-Q_2022-10-27_1",
+      "cik": "0001178670",
+      "issuer": "Alnylam",
+      "form": "10-Q",
+      "filing_date": "2022-10-27",
+      "report_date": "2022-09-30",
+      "accession_number": "0001178670-22-000026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867022000026/alny-20220930.htm",
+      "fetched_at": "2026-12-01T20:09:57.423427+00:00",
+      "raw_sha256": "84fdf3eddd341e88aff872445cc5dc7d28e43323321844e9b38511bbf8bc5e8c",
+      "text_sha256": "3668c7eb6922cd3b61cab636212a9cca062d8edc394904c42d8a518ad6f5e2cc",
+      "text_chars": 391030,
+      "local_text_path": "corpora\\task_015\\text\\sec_ALNY_10-Q_2022-10-27_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 389,
+  "chunks_sha256": "75628c7030824e00f0b8ec607213f38c4d4636ed0005abb562545839decf8ebe"
+}

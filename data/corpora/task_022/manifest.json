@@ -1,0 +1,41 @@
+{
+  "dataset_id": 22,
+  "issuer_query": "Crinetics",
+  "cik": "0001658247",
+  "ticker": "CRNX",
+  "docs": [
+    {
+      "doc_id": "sec_CRNX_10-Q_2022-05-12_0",
+      "cik": "0001658247",
+      "issuer": "Crinetics",
+      "form": "10-Q",
+      "filing_date": "2022-05-12",
+      "report_date": "2022-03-31",
+      "accession_number": "0000950170-22-009740",
+      "url": "https://www.sec.gov/Archives/edgar/data/1658247/000095017022009740/crnx-20220331.htm",
+      "fetched_at": "2026-12-01T20:09:58.562630+00:00",
+      "raw_sha256": "f3a3b934d718b833256225a850b6f4a91d70f922b512a9bb5e8871d12790e876",
+      "text_sha256": "87d62798e0e56c8720f69d1d5ede9fb21eaa54fba50cd87acf1263ff8c5d2f9e",
+      "text_chars": 130976,
+      "local_text_path": "corpora\\task_022\\text\\sec_CRNX_10-Q_2022-05-12_0.txt"
+    },
+    {
+      "doc_id": "sec_CRNX_10-Q_2021-05-06_1",
+      "cik": "0001658247",
+      "issuer": "Crinetics",
+      "form": "10-Q",
+      "filing_date": "2021-05-06",
+      "report_date": "2021-03-31",
+      "accession_number": "0001564590-21-024927",
+      "url": "https://www.sec.gov/Archives/edgar/data/1658247/000156459021024927/crnx-10q_20210331.htm",
+      "fetched_at": "2026-12-01T20:09:59.086290+00:00",
+      "raw_sha256": "413b9a04f7bbdcfae28742a275850dd94b393155227e11e4fbc1e014fc73931c",
+      "text_sha256": "48c51bc548b8f970e6932b6a347e6cbd01fe3c2bdd4e5a896da4e64e7bff3119",
+      "text_chars": 91856,
+      "local_text_path": "corpora\\task_022\\text\\sec_CRNX_10-Q_2021-05-06_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 118,
+  "chunks_sha256": "832a4ab2d8d887036409650cd9ca4185a0a0f8c6af3021f4438cd9016a9dd9f6"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 71,
+  "issuer_query": "Apollo",
+  "cik": "0001858681",
+  "ticker": "APO",
+  "docs": [
+    {
+      "doc_id": "sec_APO_10-K_2025-02-24_0",
+      "cik": "0001858681",
+      "issuer": "Apollo",
+      "form": "10-K",
+      "filing_date": "2025-02-24",
+      "report_date": "2024-12-31",
+      "accession_number": "0001858681-25-000034",
+      "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868125000034/apo-20241231.htm",
+      "fetched_at": "2026-12-01T20:10:14.590091+00:00",
+      "raw_sha256": "95e649630b7cd0b8222c1817d57fef758c95bc1fb0154f001ef367696ca4d4b4",
+      "text_sha256": "90bc6c0b052dd169f9275fafca26306f7a71089abdf1cb84ac82999df3296b04",
+      "text_chars": 1066728,
+      "local_text_path": "corpora\\task_071\\text\\sec_APO_10-K_2025-02-24_0.txt"
+    },
+    {
+      "doc_id": "sec_APO_10-Q_2024-11-06_1",
+      "cik": "0001858681",
+      "issuer": "Apollo",
+      "form": "10-Q",
+      "filing_date": "2024-11-06",
+      "report_date": "2024-09-30",
+      "accession_number": "0001858681-24-000120",
+      "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868124000120/apo-20240930.htm",
+      "fetched_at": "2026-12-01T20:10:17.490899+00:00",
+      "raw_sha256": "978e14b9befe7db26319054e7bae941d923183a922df32ffb0579fc91a5ca6a2",
+      "text_sha256": "91724296fa48e9439ae72f600e877fa4a5390bc741f7871b55e2c207da0cd434",
+      "text_chars": 589535,
+      "local_text_path": "corpora\\task_071\\text\\sec_APO_10-Q_2024-11-06_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 855,
+  "chunks_sha256": "296204bd4b33baa818129d8662aa302fdf296d44f8872e653652be119a5d330e"
+}

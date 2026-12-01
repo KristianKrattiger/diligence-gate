@@ -1,0 +1,41 @@
+{
+  "dataset_id": 135,
+  "issuer_query": "Snap",
+  "cik": "0001564408",
+  "ticker": "SNAP",
+  "docs": [
+    {
+      "doc_id": "sec_SNAP_10-K_2023-02-01_0",
+      "cik": "0001564408",
+      "issuer": "Snap",
+      "form": "10-K",
+      "filing_date": "2023-02-01",
+      "report_date": "2022-12-31",
+      "accession_number": "0001564408-23-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564408/000156440823000013/snap-20221231.htm",
+      "fetched_at": "2026-12-01T20:11:00.474294+00:00",
+      "raw_sha256": "a94c588f9512d6c7d6e32f408a63cdc6e50cd9cbac39d2144b78957c82fddd2c",
+      "text_sha256": "3ce27c51ef899de3494e9818704efe9c8839d2ef2d1e2cb0c8e50fa6374b24c0",
+      "text_chars": 592622,
+      "local_text_path": "corpora\\task_135\\text\\sec_SNAP_10-K_2023-02-01_0.txt"
+    },
+    {
+      "doc_id": "sec_SNAP_10-Q_2022-10-21_1",
+      "cik": "0001564408",
+      "issuer": "Snap",
+      "form": "10-Q",
+      "filing_date": "2022-10-21",
+      "report_date": "2022-09-30",
+      "accession_number": "0001564590-22-034804",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564408/000156459022034804/snap-10q_20220930.htm",
+      "fetched_at": "2026-12-01T20:11:01.581045+00:00",
+      "raw_sha256": "27525839ef1be91c3929819a74ae79345bdc2448b25168b0b7e4047a8a92415a",
+      "text_sha256": "140fef313c21763510e07afc2cfdd9b6c7629f317653d7f7a8524e24c94df884",
+      "text_chars": 342175,
+      "local_text_path": "corpora\\task_135\\text\\sec_SNAP_10-Q_2022-10-21_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 483,
+  "chunks_sha256": "3f31fed73786d49c0a32e55aaf4e24b19bcea34efc4f421adb9b2e638a9f69e3"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 12,
+  "issuer_query": "SBC Lending and Acquisitions",
+  "cik": "0001527590",
+  "ticker": "RC",
+  "docs": [
+    {
+      "doc_id": "sec_RC_10-Q_2022-08-05_0",
+      "cik": "0001527590",
+      "issuer": "SBC Lending and Acquisitions",
+      "form": "10-Q",
+      "filing_date": "2022-08-05",
+      "report_date": "2022-06-30",
+      "accession_number": "0001558370-22-012449",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527590/000155837022012449/rc-20220630x10q.htm",
+      "fetched_at": "2026-12-01T20:09:48.564841+00:00",
+      "raw_sha256": "6029ae5a878bb779cc8343ecd336df64ff9c9632a44ae73afa37c0b9cb3ce8ed",
+      "text_sha256": "4579b6481cf5ef869dadfeff832043bb406acb74be9d527122c10e3a84f2b38f",
+      "text_chars": 472451,
+      "local_text_path": "corpora\\task_012\\text\\sec_RC_10-Q_2022-08-05_0.txt"
+    },
+    {
+      "doc_id": "sec_RC_10-Q_2022-11-08_1",
+      "cik": "0001527590",
+      "issuer": "SBC Lending and Acquisitions",
+      "form": "10-Q",
+      "filing_date": "2022-11-08",
+      "report_date": "2022-09-30",
+      "accession_number": "0001558370-22-016912",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527590/000155837022016912/rc-20220930x10q.htm",
+      "fetched_at": "2026-12-01T20:09:51.444430+00:00",
+      "raw_sha256": "1ad2464d53c5d746659776c66550a289b2ff5cbf167425aaa344ceede5e6ae25",
+      "text_sha256": "84b49e6b42f128a3466d89aa2d8ce10e63d85684086fb92162402d1f48ab17d8",
+      "text_chars": 485338,
+      "local_text_path": "corpora\\task_012\\text\\sec_RC_10-Q_2022-11-08_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 508,
+  "chunks_sha256": "2750356522584e3a4cee633bd567a848ebd71408feed2c7db730d684072992e0"
+}

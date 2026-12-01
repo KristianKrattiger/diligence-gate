@@ -1,0 +1,41 @@
+{
+  "dataset_id": 41,
+  "issuer_query": "Diversified Energy Company",
+  "cik": "0001922446",
+  "ticker": "DEC",
+  "docs": [
+    {
+      "doc_id": "sec_DEC_10-Q_2026-11-04_0",
+      "cik": "0001922446",
+      "issuer": "Diversified Energy Company",
+      "form": "10-Q",
+      "filing_date": "2026-11-04",
+      "report_date": "2026-09-30",
+      "accession_number": "0001922446-26-000108",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922446/000192244626000108/dec-20260930.htm",
+      "fetched_at": "2026-12-01T20:10:07.929261+00:00",
+      "raw_sha256": "f904483a2b8363e588478e466742809cce738a1fe1ee84ad3df177c78c3a228c",
+      "text_sha256": "b10a16b52ec30d53a96da23ae62a7fed082f5a60999de5da27f36d4509556017",
+      "text_chars": 182479,
+      "local_text_path": "corpora\\task_041\\text\\sec_DEC_10-Q_2026-11-04_0.txt"
+    },
+    {
+      "doc_id": "sec_DEC_10-Q_2026-08-05_1",
+      "cik": "0001922446",
+      "issuer": "Diversified Energy Company",
+      "form": "10-Q",
+      "filing_date": "2026-08-05",
+      "report_date": "2026-06-30",
+      "accession_number": "0001922446-26-000067",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922446/000192244626000067/dec-20260630.htm",
+      "fetched_at": "2026-12-01T20:10:08.882313+00:00",
+      "raw_sha256": "39fe387a9f9694814cb714be4e0452ba691e1fbccd494778fed67c01898af031",
+      "text_sha256": "2a0ee6034a194c6fb43897e9308431e41d28a1c8a144d22dd533b1775fa80b45",
+      "text_chars": 166539,
+      "local_text_path": "corpora\\task_041\\text\\sec_DEC_10-Q_2026-08-05_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 172,
+  "chunks_sha256": "13adb7507c7b6dfb531d377526ba01348e9fee480523a55f5d5df4093f9295cf"
+}

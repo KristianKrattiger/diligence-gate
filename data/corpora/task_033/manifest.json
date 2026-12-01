@@ -1,0 +1,41 @@
+{
+  "dataset_id": 33,
+  "issuer_query": "Janx",
+  "cik": "0001817713",
+  "ticker": "JANX",
+  "docs": [
+    {
+      "doc_id": "sec_JANX_10-Q_2021-11-09_0",
+      "cik": "0001817713",
+      "issuer": "Janx",
+      "form": "10-Q",
+      "filing_date": "2021-11-09",
+      "report_date": "2021-09-30",
+      "accession_number": "0000950170-21-003738",
+      "url": "https://www.sec.gov/Archives/edgar/data/1817713/000095017021003738/janx-20210930.htm",
+      "fetched_at": "2026-12-01T20:06:15.459770+00:00",
+      "raw_sha256": "4f156ab02e367915d40320708e14bbea25c1bc4c5063f214d3471a74df824690",
+      "text_sha256": "9fff68d3af75c19d81da0db7ad692112600df72f52149f32d0132d8c3f1afdee",
+      "text_chars": 362332,
+      "local_text_path": "corpora\\task_033\\text\\sec_JANX_10-Q_2021-11-09_0.txt"
+    },
+    {
+      "doc_id": "sec_JANX_10-Q_2021-08-10_1",
+      "cik": "0001817713",
+      "issuer": "Janx",
+      "form": "10-Q",
+      "filing_date": "2021-08-10",
+      "report_date": "2021-06-30",
+      "accession_number": "0000950170-21-001188",
+      "url": "https://www.sec.gov/Archives/edgar/data/1817713/000095017021001188/janx-20210630.htm",
+      "fetched_at": "2026-12-01T20:06:16.134726+00:00",
+      "raw_sha256": "e51eb0d4509f4df66e49034b1591c4dbb81ae1b6285409f34364548f5c1cc1cf",
+      "text_sha256": "c1353e5980cc52ae971bd671cbdbd938e695b6375d53d4bfdca2efcd9d1e7c59",
+      "text_chars": 355987,
+      "local_text_path": "corpora\\task_033\\text\\sec_JANX_10-Q_2021-08-10_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 376,
+  "chunks_sha256": "530f46d9405084f6e28c8294e0579156b4a215ccf6c0e9b006a3fe90aa189da5"
+}

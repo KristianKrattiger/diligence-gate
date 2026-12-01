@@ -1,0 +1,41 @@
+{
+  "dataset_id": 88,
+  "issuer_query": "Brookdale Senior Living",
+  "cik": "0001332349",
+  "ticker": "BKD",
+  "docs": [
+    {
+      "doc_id": "sec_BKD_10-K_2026-02-19_0",
+      "cik": "0001332349",
+      "issuer": "Brookdale Senior Living",
+      "form": "10-K",
+      "filing_date": "2026-02-19",
+      "report_date": "2025-12-31",
+      "accession_number": "0001332349-26-000032",
+      "url": "https://www.sec.gov/Archives/edgar/data/1332349/000133234926000032/bkd-20251231.htm",
+      "fetched_at": "2026-12-01T20:06:38.948378+00:00",
+      "raw_sha256": "9f84cda646806ea585ea1af6c303a8357503df44f6998f1089a03d3edaf61d3f",
+      "text_sha256": "2cd10c1e0a86ffa61fc287bd6050f90c6915be628545e04f91d824693847679a",
+      "text_chars": 427286,
+      "local_text_path": "corpora\\task_088\\text\\sec_BKD_10-K_2026-02-19_0.txt"
+    },
+    {
+      "doc_id": "sec_BKD_10-Q_2025-11-07_1",
+      "cik": "0001332349",
+      "issuer": "Brookdale Senior Living",
+      "form": "10-Q",
+      "filing_date": "2025-11-07",
+      "report_date": "2025-09-30",
+      "accession_number": "0001332349-25-000143",
+      "url": "https://www.sec.gov/Archives/edgar/data/1332349/000133234925000143/bkd-20250930.htm",
+      "fetched_at": "2026-12-01T20:06:39.492761+00:00",
+      "raw_sha256": "042df2023de65beedba8d71426ad8b3f4a592392585f9de5490a2bfa784330f3",
+      "text_sha256": "151a0583462052db89b49474d4ec3e4c563f0cf96e5da9af351d15cb3981503e",
+      "text_chars": 150350,
+      "local_text_path": "corpora\\task_088\\text\\sec_BKD_10-Q_2025-11-07_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 299,
+  "chunks_sha256": "d1ed18893f9cbd608d5025aae61b000e74fc6eedc0ae5314d84494d5dd8855a8"
+}

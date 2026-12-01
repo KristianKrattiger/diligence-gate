@@ -1,0 +1,41 @@
+{
+  "dataset_id": 100,
+  "issuer_query": "Boston Properties",
+  "cik": "0001037540",
+  "ticker": "BXP",
+  "docs": [
+    {
+      "doc_id": "sec_BXP_10-K_2026-02-27_0",
+      "cik": "0001037540",
+      "issuer": "Boston Properties",
+      "form": "10-K",
+      "filing_date": "2026-02-27",
+      "report_date": "2025-12-31",
+      "accession_number": "0001037540-26-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000103754026000006/bxp-20251231.htm",
+      "fetched_at": "2026-12-01T20:10:47.818310+00:00",
+      "raw_sha256": "6a6330cea8f95a78af86522fa5e1332ddf1c6a31bd5f36496daa5881d54e89bb",
+      "text_sha256": "59cc4999863be4606a8079ecbf2f27276f3323fdd9b5cfdb3f03195c4e433c8b",
+      "text_chars": 709859,
+      "local_text_path": "corpora\\task_100\\text\\sec_BXP_10-K_2026-02-27_0.txt"
+    },
+    {
+      "doc_id": "sec_BXP_10-Q_2025-11-07_1",
+      "cik": "0001037540",
+      "issuer": "Boston Properties",
+      "form": "10-Q",
+      "filing_date": "2025-11-07",
+      "report_date": "2025-09-30",
+      "accession_number": "0001037540-25-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000103754025000013/bxp-20250930.htm",
+      "fetched_at": "2026-12-01T20:10:49.418626+00:00",
+      "raw_sha256": "d60bf921a0c50d858da1bafe7cbcd5f643502d282932543ab41efdfbdb850e0c",
+      "text_sha256": "d2cac14b7f1afef25aded8ac9dbb455a85adcf18a80cc778e0155504bbac5ac7",
+      "text_chars": 338862,
+      "local_text_path": "corpora\\task_100\\text\\sec_BXP_10-Q_2025-11-07_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 540,
+  "chunks_sha256": "b220c3e870969a12a9c687def5dd5f71a148a5e90d6a9b6d2722c3ad8e187716"
+}

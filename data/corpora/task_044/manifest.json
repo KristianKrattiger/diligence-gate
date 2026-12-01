@@ -1,0 +1,41 @@
+{
+  "dataset_id": 44,
+  "issuer_query": "Chevron",
+  "cik": "0000093410",
+  "ticker": "CVX",
+  "docs": [
+    {
+      "doc_id": "sec_CVX_10-K_2026-02-24_0",
+      "cik": "0000093410",
+      "issuer": "Chevron",
+      "form": "10-K",
+      "filing_date": "2026-02-24",
+      "report_date": "2025-12-31",
+      "accession_number": "0000093410-26-000078",
+      "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+      "fetched_at": "2026-12-01T20:06:22.306058+00:00",
+      "raw_sha256": "9d6f1b7cca2551e3dadf878c785be4e2aaea807f85bf4cb0b3956512c3f2be71",
+      "text_sha256": "30fc2b7e038f7087ed51369391f939f283c639058a08fd31708f33cc2681398b",
+      "text_chars": 504954,
+      "local_text_path": "corpora\\task_044\\text\\sec_CVX_10-K_2026-02-24_0.txt"
+    },
+    {
+      "doc_id": "sec_CVX_10-Q_2025-11-06_1",
+      "cik": "0000093410",
+      "issuer": "Chevron",
+      "form": "10-Q",
+      "filing_date": "2025-11-06",
+      "report_date": "2025-09-30",
+      "accession_number": "0000093410-25-000108",
+      "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000108/cvx-20250930.htm",
+      "fetched_at": "2026-12-01T20:06:22.914754+00:00",
+      "raw_sha256": "cb9ca5ac7169f1f5741d076e1552fbe5b153f268cf4a0f9f48478a9359e92a50",
+      "text_sha256": "43304fdcdc3c0e24ce46562c8e3339c6280108886e85e06cddec9df4ed1be45c",
+      "text_chars": 161687,
+      "local_text_path": "corpora\\task_044\\text\\sec_CVX_10-Q_2025-11-06_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 346,
+  "chunks_sha256": "5de4b09361f7766a44980bb3cc4035eee51a66b35a35bc00af75f1a4f2d92342"
+}

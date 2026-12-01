@@ -1,0 +1,41 @@
+{
+  "dataset_id": 150,
+  "issuer_query": "NEE",
+  "cik": "0000753308",
+  "ticker": "NEE",
+  "docs": [
+    {
+      "doc_id": "sec_NEE_10-K_2024-02-16_0",
+      "cik": "0000753308",
+      "issuer": "NEE",
+      "form": "10-K",
+      "filing_date": "2024-02-16",
+      "report_date": "2023-12-31",
+      "accession_number": "0000753308-24-000008",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330824000008/nee-20231231.htm",
+      "fetched_at": "2026-12-01T20:07:23.772112+00:00",
+      "raw_sha256": "1bbc1f0dff38c3c5a250d3833d9c55d2ac25c66c3611140f9f96939cda6b08db",
+      "text_sha256": "52aaa26072cc3cc5da926854bf013681ed59eb00458f983c0924a060f2201fab",
+      "text_chars": 540220,
+      "local_text_path": "corpora\\task_150\\text\\sec_NEE_10-K_2024-02-16_0.txt"
+    },
+    {
+      "doc_id": "sec_NEE_10-Q_2023-11-07_1",
+      "cik": "0000753308",
+      "issuer": "NEE",
+      "form": "10-Q",
+      "filing_date": "2023-11-07",
+      "report_date": "2023-09-30",
+      "accession_number": "0000753308-23-000058",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330823000058/nee-20230930.htm",
+      "fetched_at": "2026-12-01T20:07:24.679269+00:00",
+      "raw_sha256": "5eb3fc623289e6823e85320b677b7658c29e3a741092f8d9b1170ecb2f537d27",
+      "text_sha256": "891f55f0079a198f87798f9677b76ad5fc9ae6be09a91f04e77742f23f022ae6",
+      "text_chars": 216952,
+      "local_text_path": "corpora\\task_150\\text\\sec_NEE_10-Q_2023-11-07_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 392,
+  "chunks_sha256": "6a99a59acad961f7e78618afc70a1db8879c99671d4e27c7a432ddcd144f2cef"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 108,
+  "issuer_query": "Yum China",
+  "cik": "0001673358",
+  "ticker": "YUMC",
+  "docs": [
+    {
+      "doc_id": "sec_YUMC_10-Q_2026-11-05_0",
+      "cik": "0001673358",
+      "issuer": "Yum China",
+      "form": "10-Q",
+      "filing_date": "2026-11-05",
+      "report_date": "2026-09-30",
+      "accession_number": "0001193125-26-448295",
+      "url": "https://www.sec.gov/Archives/edgar/data/1673358/000119312526448295/yumc-20260930.htm",
+      "fetched_at": "2026-12-01T20:06:56.989005+00:00",
+      "raw_sha256": "571672bf1bbd1bd8587357cc8724ef33004d6de87fbb717cdda04eccee7d6289",
+      "text_sha256": "5a2df6fa85a1402fa83d6f9b0c64f075fe03805b3da67e72a7216d9788f28e64",
+      "text_chars": 171480,
+      "local_text_path": "corpora\\task_108\\text\\sec_YUMC_10-Q_2026-11-05_0.txt"
+    },
+    {
+      "doc_id": "sec_YUMC_10-Q_2026-08-10_1",
+      "cik": "0001673358",
+      "issuer": "Yum China",
+      "form": "10-Q",
+      "filing_date": "2026-08-10",
+      "report_date": "2026-06-30",
+      "accession_number": "0001193125-26-341077",
+      "url": "https://www.sec.gov/Archives/edgar/data/1673358/000119312526341077/yumc-20260630.htm",
+      "fetched_at": "2026-12-01T20:06:58.473002+00:00",
+      "raw_sha256": "f4649c8b9d5edff6158d924541bb64d6432a2ce0cccfb462670f9e653afe92ca",
+      "text_sha256": "4528e4786f3b7887e34969fb6f05aaf486a4dd5b76a8d50824307fb95dfa6d18",
+      "text_chars": 165129,
+      "local_text_path": "corpora\\task_108\\text\\sec_YUMC_10-Q_2026-08-10_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 174,
+  "chunks_sha256": "3c60664440d8310fbc6b09c05879734d55b0fa0cdb87ccf9d0ce59838b778bc5"
+}

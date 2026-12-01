@@ -1,0 +1,41 @@
+{
+  "dataset_id": 9,
+  "issuer_query": "JPMorgan Chase",
+  "cik": "0000019617",
+  "ticker": "JPM",
+  "docs": [
+    {
+      "doc_id": "sec_JPM_10-Q_2025-11-04_0",
+      "cik": "0000019617",
+      "issuer": "JPMorgan Chase",
+      "form": "10-Q",
+      "filing_date": "2025-11-04",
+      "report_date": "2025-09-30",
+      "accession_number": "0001628280-25-048859",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828025048859/jpm-20250930.htm",
+      "fetched_at": "2026-12-01T20:05:55.241886+00:00",
+      "raw_sha256": "a6bfdedd16a6fdfab5e16f83c0401cdf0987b65c7aeea8122ace94b68fbf7656",
+      "text_sha256": "81b606a0495c0fcc347a7c9d867ab64e30f72cd312e3a79ba81f81dbdb9a8301",
+      "text_chars": 675532,
+      "local_text_path": "corpora\\task_009\\text\\sec_JPM_10-Q_2025-11-04_0.txt"
+    },
+    {
+      "doc_id": "sec_JPM_10-K_2026-02-13_1",
+      "cik": "0000019617",
+      "issuer": "JPMorgan Chase",
+      "form": "10-K",
+      "filing_date": "2026-02-13",
+      "report_date": "2025-12-31",
+      "accession_number": "0001628280-26-008131",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+      "fetched_at": "2026-12-01T20:05:58.776314+00:00",
+      "raw_sha256": "d138c70e22f48b9e2a82f9258e5d46ed91994dcd21e528f360483fc44114266e",
+      "text_sha256": "43daed0a5e4b57c1b36a3412e29d748b45364edac670a84e2c559aec930d2c33",
+      "text_chars": 1218317,
+      "local_text_path": "corpora\\task_009\\text\\sec_JPM_10-K_2026-02-13_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 981,
+  "chunks_sha256": "4975eec720b82cf170e0149ebc1a8fdc35e02fd9683cea7abc06c3c179ec704c"
+}

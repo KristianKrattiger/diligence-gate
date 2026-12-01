@@ -1,0 +1,41 @@
+{
+  "dataset_id": 14,
+  "issuer_query": "Ford Credit",
+  "cik": "0000038009",
+  "ticker": "F",
+  "docs": [
+    {
+      "doc_id": "sec_F_10-K_2021-02-05_0",
+      "cik": "0000038009",
+      "issuer": "Ford Credit",
+      "form": "10-K",
+      "filing_date": "2021-02-05",
+      "report_date": "2020-12-31",
+      "accession_number": "0000038009-21-000015",
+      "url": "https://www.sec.gov/Archives/edgar/data/38009/000003800921000015/fmcc-20201231.htm",
+      "fetched_at": "2026-12-01T20:09:54.042989+00:00",
+      "raw_sha256": "ef741bbb4ad747abd72860f9bac10adac4455119223a41f24764345e82b44b81",
+      "text_sha256": "0e1c61715cbaec66273a8caeb8c2cf0aabfe3a2df2cb407aaf7cd13d76d1648b",
+      "text_chars": 359842,
+      "local_text_path": "corpora\\task_014\\text\\sec_F_10-K_2021-02-05_0.txt"
+    },
+    {
+      "doc_id": "sec_F_10-Q_2020-10-29_1",
+      "cik": "0000038009",
+      "issuer": "Ford Credit",
+      "form": "10-Q",
+      "filing_date": "2020-10-29",
+      "report_date": "2020-09-30",
+      "accession_number": "0000038009-20-000092",
+      "url": "https://www.sec.gov/Archives/edgar/data/38009/000003800920000092/fmcc-20200930.htm",
+      "fetched_at": "2026-12-01T20:09:54.900930+00:00",
+      "raw_sha256": "62391386357603377c7792e80a17eb8d44bed453e5430e0406e0b38b98961c8c",
+      "text_sha256": "fa5cc90dcc823410e8c64058bd460bdf429ead636b4ac113ce37014c170bf329",
+      "text_chars": 141433,
+      "local_text_path": "corpora\\task_014\\text\\sec_F_10-Q_2020-10-29_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 260,
+  "chunks_sha256": "a02e17e15b0e9d83822cdcfb13fef88859ff9dc5c9ffeff14f4cbe7cd9d3e1ab"
+}

@@ -1,0 +1,1275 @@
+{
+  "generated_at": "2026-12-01T20:11:34.168910+00:00",
+  "registration_commit": "7492d5fdfb6cb3dc768efbd5cfb492e78061f9f1",
+  "split": "data/splits/reserve.jsonl",
+  "total_tasks": 55,
+  "pinned_tasks": 55,
+  "coverage_rate": 1.0,
+  "tasks": [
+    {
+      "dataset_id": 3,
+      "issuer_query": "Wells Fargo",
+      "cik": "0000072971",
+      "ticker": "WFC",
+      "doc_count": 2,
+      "chunk_count": 519,
+      "chunks_sha256": "fc53326cf97aff9a16eba4246fdd03c74e1a7415948423b88ca2dbe543cb8678",
+      "docs": [
+        {
+          "doc_id": "sec_WFC_10-Q_2024-10-31_0",
+          "form": "10-Q",
+          "filing_date": "2024-10-31",
+          "raw_sha256": "3c4cabae25766c8695b6a4937a2da2ceedd24074c84aa9479429c218e767b895"
+        },
+        {
+          "doc_id": "sec_WFC_10-Q_2024-08-01_1",
+          "form": "10-Q",
+          "filing_date": "2024-08-01",
+          "raw_sha256": "9609dfdb074cac1f212ad366560b1b47d528053b5192b28d12213338307efd79"
+        }
+      ]
+    },
+    {
+      "dataset_id": 6,
+      "issuer_query": "Truist",
+      "cik": "0000092230",
+      "ticker": "TFC",
+      "doc_count": 2,
+      "chunk_count": 226,
+      "chunks_sha256": "4d4f8e81fccc29b1b7199f5acc8b93ab075a50ca342645030f2573484e20325b",
+      "docs": [
+        {
+          "doc_id": "sec_TFC_10-Q_2023-05-01_0",
+          "form": "10-Q",
+          "filing_date": "2023-05-01",
+          "raw_sha256": "c769e609e8b19b52bdc52511b4eaf108a73e5c3ec26a8dda47803a79d7987842"
+        },
+        {
+          "doc_id": "sec_TFC_10-Q_2022-05-05_1",
+          "form": "10-Q",
+          "filing_date": "2022-05-05",
+          "raw_sha256": "b503c4a180c1860c7c6aeda9ef1e71afea2351fc3d4722aa4627f3fd6980747f"
+        }
+      ]
+    },
+    {
+      "dataset_id": 7,
+      "issuer_query": "Citigroup",
+      "cik": "0000831001",
+      "ticker": "C",
+      "doc_count": 2,
+      "chunk_count": 994,
+      "chunks_sha256": "a4a6cd30e3f68bfedde9b5b586ca26506aba4187c7c63e347597906b452674ff",
+      "docs": [
+        {
+          "doc_id": "sec_C_10-K_2026-02-20_0",
+          "form": "10-K",
+          "filing_date": "2026-02-20",
+          "raw_sha256": "0962eaabe3b3b92cb241c84f2ea34a525054a85e68815732bfe74f69931b8476"
+        },
+        {
+          "doc_id": "sec_C_10-Q_2025-11-06_1",
+          "form": "10-Q",
+          "filing_date": "2025-11-06",
+          "raw_sha256": "24d13cf62f22fe76c19e79b0b9b55877576017bc59efb42e6de62be95f4f30d0"
+        }
+      ]
+    },
+    {
+      "dataset_id": 9,
+      "issuer_query": "JPMorgan Chase",
+      "cik": "0000019617",
+      "ticker": "JPM",
+      "doc_count": 2,
+      "chunk_count": 981,
+      "chunks_sha256": "4975eec720b82cf170e0149ebc1a8fdc35e02fd9683cea7abc06c3c179ec704c",
+      "docs": [
+        {
+          "doc_id": "sec_JPM_10-Q_2025-11-04_0",
+          "form": "10-Q",
+          "filing_date": "2025-11-04",
+          "raw_sha256": "a6bfdedd16a6fdfab5e16f83c0401cdf0987b65c7aeea8122ace94b68fbf7656"
+        },
+        {
+          "doc_id": "sec_JPM_10-K_2026-02-13_1",
+          "form": "10-K",
+          "filing_date": "2026-02-13",
+          "raw_sha256": "d138c70e22f48b9e2a82f9258e5d46ed91994dcd21e528f360483fc44114266e"
+        }
+      ]
+    },
+    {
+      "dataset_id": 10,
+      "issuer_query": "Morgan Stanley",
+      "cik": "0000895421",
+      "ticker": "MS",
+      "doc_count": 2,
+      "chunk_count": 598,
+      "chunks_sha256": "929ed34f0906e4ff1f2683751f0fe8b73aeeb515e64617b8c2849712c48064f8",
+      "docs": [
+        {
+          "doc_id": "sec_MS_10-K_2026-02-19_0",
+          "form": "10-K",
+          "filing_date": "2026-02-19",
+          "raw_sha256": "3f77e9937b3be603b9cc6850d4d2bf37b457d94ceac5e978c3989499f27ad7d2"
+        },
+        {
+          "doc_id": "sec_MS_10-Q_2025-11-03_1",
+          "form": "10-Q",
+          "filing_date": "2025-11-03",
+          "raw_sha256": "89a149c2e540c5db4819c7cd761b5d82137d4b0c7c2689eca6d7c570f2c30fbb"
+        }
+      ]
+    },
+    {
+      "dataset_id": 12,
+      "issuer_query": "SBC Lending and Acquisitions",
+      "cik": "0001527590",
+      "ticker": "RC",
+      "doc_count": 2,
+      "chunk_count": 508,
+      "chunks_sha256": "2750356522584e3a4cee633bd567a848ebd71408feed2c7db730d684072992e0",
+      "docs": [
+        {
+          "doc_id": "sec_RC_10-Q_2022-08-05_0",
+          "form": "10-Q",
+          "filing_date": "2022-08-05",
+          "raw_sha256": "6029ae5a878bb779cc8343ecd336df64ff9c9632a44ae73afa37c0b9cb3ce8ed"
+        },
+        {
+          "doc_id": "sec_RC_10-Q_2022-11-08_1",
+          "form": "10-Q",
+          "filing_date": "2022-11-08",
+          "raw_sha256": "1ad2464d53c5d746659776c66550a289b2ff5cbf167425aaa344ceede5e6ae25"
+        }
+      ]
+    },
+    {
+      "dataset_id": 14,
+      "issuer_query": "Ford Credit",
+      "cik": "0000038009",
+      "ticker": "F",
+      "doc_count": 2,
+      "chunk_count": 260,
+      "chunks_sha256": "a02e17e15b0e9d83822cdcfb13fef88859ff9dc5c9ffeff14f4cbe7cd9d3e1ab",
+      "docs": [
+        {
+          "doc_id": "sec_F_10-K_2021-02-05_0",
+          "form": "10-K",
+          "filing_date": "2021-02-05",
+          "raw_sha256": "ef741bbb4ad747abd72860f9bac10adac4455119223a41f24764345e82b44b81"
+        },
+        {
+          "doc_id": "sec_F_10-Q_2020-10-29_1",
+          "form": "10-Q",
+          "filing_date": "2020-10-29",
+          "raw_sha256": "62391386357603377c7792e80a17eb8d44bed453e5430e0406e0b38b98961c8c"
+        }
+      ]
+    },
+    {
+      "dataset_id": 15,
+      "issuer_query": "Alnylam",
+      "cik": "0001178670",
+      "ticker": "ALNY",
+      "doc_count": 2,
+      "chunk_count": 389,
+      "chunks_sha256": "75628c7030824e00f0b8ec607213f38c4d4636ed0005abb562545839decf8ebe",
+      "docs": [
+        {
+          "doc_id": "sec_ALNY_10-Q_2022-07-28_0",
+          "form": "10-Q",
+          "filing_date": "2022-07-28",
+          "raw_sha256": "c67bf2a9d5e1be6fff19c7c48074eb8ecf14896677ba273b20b99a59ad6a358a"
+        },
+        {
+          "doc_id": "sec_ALNY_10-Q_2022-10-27_1",
+          "form": "10-Q",
+          "filing_date": "2022-10-27",
+          "raw_sha256": "84fdf3eddd341e88aff872445cc5dc7d28e43323321844e9b38511bbf8bc5e8c"
+        }
+      ]
+    },
+    {
+      "dataset_id": 22,
+      "issuer_query": "Crinetics",
+      "cik": "0001658247",
+      "ticker": "CRNX",
+      "doc_count": 2,
+      "chunk_count": 118,
+      "chunks_sha256": "832a4ab2d8d887036409650cd9ca4185a0a0f8c6af3021f4438cd9016a9dd9f6",
+      "docs": [
+        {
+          "doc_id": "sec_CRNX_10-Q_2022-05-12_0",
+          "form": "10-Q",
+          "filing_date": "2022-05-12",
+          "raw_sha256": "f3a3b934d718b833256225a850b6f4a91d70f922b512a9bb5e8871d12790e876"
+        },
+        {
+          "doc_id": "sec_CRNX_10-Q_2021-05-06_1",
+          "form": "10-Q",
+          "filing_date": "2021-05-06",
+          "raw_sha256": "413b9a04f7bbdcfae28742a275850dd94b393155227e11e4fbc1e014fc73931c"
+        }
+      ]
+    },
+    {
+      "dataset_id": 26,
+      "issuer_query": "Bristol-Myers Squibb",
+      "cik": "0000014272",
+      "ticker": "BMY",
+      "doc_count": 2,
+      "chunk_count": 164,
+      "chunks_sha256": "b514ef9475caf220a282b3cce04d1e141b1029f5f85f825cc7a9c1b7e4f88dd2",
+      "docs": [
+        {
+          "doc_id": "sec_BMY_10-Q_2020-05-07_0",
+          "form": "10-Q",
+          "filing_date": "2020-05-07",
+          "raw_sha256": "d99b639f3f6e9d87736ea00fd189342207dbf57482e0189845c31256bbbe2ad5"
+        },
+        {
+          "doc_id": "sec_BMY_10-Q_2019-04-25_1",
+          "form": "10-Q",
+          "filing_date": "2019-04-25",
+          "raw_sha256": "bfa0959432a3501c878e70c7ae7b31fd0305110e5402fd640bb1b8bb6dede071"
+        }
+      ]
+    },
+    {
+      "dataset_id": 27,
+      "issuer_query": "Day One Biopharmaceuticals",
+      "cik": "0001845337",
+      "ticker": "DAWN",
+      "doc_count": 2,
+      "chunk_count": 483,
+      "chunks_sha256": "1cc7c93b8ad906ead7a113e0247d8ab10145d4bdb34f2649ca2a9c66be31603c",
+      "docs": [
+        {
+          "doc_id": "sec_DAWN_10-Q_2023-11-06_0",
+          "form": "10-Q",
+          "filing_date": "2023-11-06",
+          "raw_sha256": "26a64a02840c227b25334e8e8045e6c03b5eeac4d57bb81219bc1d2ad480abcc"
+        },
+        {
+          "doc_id": "sec_DAWN_10-Q_2021-11-08_1",
+          "form": "10-Q",
+          "filing_date": "2021-11-08",
+          "raw_sha256": "87abd9cd8d8897620f64adc8c928f605626de29db978169c27110174965ec1db"
+        }
+      ]
+    },
+    {
+      "dataset_id": 28,
+      "issuer_query": "Halozyme",
+      "cik": "0001159036",
+      "ticker": "HALO",
+      "doc_count": 2,
+      "chunk_count": 343,
+      "chunks_sha256": "eba1496053ca36eb21f27232ef367bd4c294de4ead48d5f9642d42783d097b75",
+      "docs": [
+        {
+          "doc_id": "sec_HALO_10-Q_2022-11-08_0",
+          "form": "10-Q",
+          "filing_date": "2022-11-08",
+          "raw_sha256": "7588d46545567c19f1a879be22c701fd3ee680cb9c8af93b661f06df0217e29d"
+        },
+        {
+          "doc_id": "sec_HALO_10-Q_2022-08-09_1",
+          "form": "10-Q",
+          "filing_date": "2022-08-09",
+          "raw_sha256": "cd1e57ec4de06e46727956f36f35adace3c770c8bec6e174a742fd0f2a59c135"
+        }
+      ]
+    },
+    {
+      "dataset_id": 29,
+      "issuer_query": "IDEAYA Biosciences",
+      "cik": "0001676725",
+      "ticker": "IDYA",
+      "doc_count": 2,
+      "chunk_count": 164,
+      "chunks_sha256": "309b359d63b7360f84f96dac0c8386b0e731d37230e98638b560c5792961a0e1",
+      "docs": [
+        {
+          "doc_id": "sec_IDYA_10-Q_2025-08-05_0",
+          "form": "10-Q",
+          "filing_date": "2025-08-05",
+          "raw_sha256": "f87e127c81eb323560e8ab5e8b3349098ca2127bdf0f134747c1b1062a66d505"
+        },
+        {
+          "doc_id": "sec_IDYA_10-Q_2024-08-06_1",
+          "form": "10-Q",
+          "filing_date": "2024-08-06",
+          "raw_sha256": "5f817a51c85375a232a5297d55795ca9119e14649de4981b9264a34eed25871a"
+        }
+      ]
+    },
+    {
+      "dataset_id": 33,
+      "issuer_query": "Janx",
+      "cik": "0001817713",
+      "ticker": "JANX",
+      "doc_count": 2,
+      "chunk_count": 376,
+      "chunks_sha256": "530f46d9405084f6e28c8294e0579156b4a215ccf6c0e9b006a3fe90aa189da5",
+      "docs": [
+        {
+          "doc_id": "sec_JANX_10-Q_2021-11-09_0",
+          "form": "10-Q",
+          "filing_date": "2021-11-09",
+          "raw_sha256": "4f156ab02e367915d40320708e14bbea25c1bc4c5063f214d3471a74df824690"
+        },
+        {
+          "doc_id": "sec_JANX_10-Q_2021-08-10_1",
+          "form": "10-Q",
+          "filing_date": "2021-08-10",
+          "raw_sha256": "e51eb0d4509f4df66e49034b1591c4dbb81ae1b6285409f34364548f5c1cc1cf"
+        }
+      ]
+    },
+    {
+      "dataset_id": 34,
+      "issuer_query": "Arrowhead",
+      "cik": "0000879407",
+      "ticker": "ARWR",
+      "doc_count": 2,
+      "chunk_count": 401,
+      "chunks_sha256": "317b523447f16676f622c265b1440918a7ba32de604973b32bc60b2db869008b",
+      "docs": [
+        {
+          "doc_id": "sec_ARWR_10-K_2026-11-12_0",
+          "form": "10-K",
+          "filing_date": "2026-11-12",
+          "raw_sha256": "328d0e8d39bc8ace26848487268e4c6ea229f531e944054de33efe137e573d1a"
+        },
+        {
+          "doc_id": "sec_ARWR_10-Q_2026-08-04_1",
+          "form": "10-Q",
+          "filing_date": "2026-08-04",
+          "raw_sha256": "c6206292421ec3764a60f921cb4d026199c569a106ff71451bd6806891e418f0"
+        }
+      ]
+    },
+    {
+      "dataset_id": 37,
+      "issuer_query": "Twist Bioscience",
+      "cik": "0001581280",
+      "ticker": "TWST",
+      "doc_count": 2,
+      "chunk_count": 298,
+      "chunks_sha256": "c78493aac0421d79761ad27ea1854e583fa5f87ec0eb2b773d4434bb501375b9",
+      "docs": [
+        {
+          "doc_id": "sec_TWST_10-K_2022-11-28_0",
+          "form": "10-K",
+          "filing_date": "2022-11-28",
+          "raw_sha256": "4bbd4d682ea1cdd10e608d529b82a33b6772373aa42ce35d54ac23d59142cc57"
+        },
+        {
+          "doc_id": "sec_TWST_10-K_A_2023-06-05_1",
+          "form": "10-K/A",
+          "filing_date": "2023-06-05",
+          "raw_sha256": "bbd2d77d64d423f2d963364ba6da76309154d2075073810a45b6939cb119b68a"
+        }
+      ]
+    },
+    {
+      "dataset_id": 41,
+      "issuer_query": "Diversified Energy Company",
+      "cik": "0001922446",
+      "ticker": "DEC",
+      "doc_count": 2,
+      "chunk_count": 172,
+      "chunks_sha256": "13adb7507c7b6dfb531d377526ba01348e9fee480523a55f5d5df4093f9295cf",
+      "docs": [
+        {
+          "doc_id": "sec_DEC_10-Q_2026-11-04_0",
+          "form": "10-Q",
+          "filing_date": "2026-11-04",
+          "raw_sha256": "f904483a2b8363e588478e466742809cce738a1fe1ee84ad3df177c78c3a228c"
+        },
+        {
+          "doc_id": "sec_DEC_10-Q_2026-08-05_1",
+          "form": "10-Q",
+          "filing_date": "2026-08-05",
+          "raw_sha256": "39fe387a9f9694814cb714be4e0452ba691e1fbccd494778fed67c01898af031"
+        }
+      ]
+    },
+    {
+      "dataset_id": 44,
+      "issuer_query": "Chevron",
+      "cik": "0000093410",
+      "ticker": "CVX",
+      "doc_count": 2,
+      "chunk_count": 346,
+      "chunks_sha256": "5de4b09361f7766a44980bb3cc4035eee51a66b35a35bc00af75f1a4f2d92342",
+      "docs": [
+        {
+          "doc_id": "sec_CVX_10-K_2026-02-24_0",
+          "form": "10-K",
+          "filing_date": "2026-02-24",
+          "raw_sha256": "9d6f1b7cca2551e3dadf878c785be4e2aaea807f85bf4cb0b3956512c3f2be71"
+        },
+        {
+          "doc_id": "sec_CVX_10-Q_2025-11-06_1",
+          "form": "10-Q",
+          "filing_date": "2025-11-06",
+          "raw_sha256": "cb9ca5ac7169f1f5741d076e1552fbe5b153f268cf4a0f9f48478a9359e92a50"
+        }
+      ]
+    },
+    {
+      "dataset_id": 46,
+      "issuer_query": "Liberty Energy",
+      "cik": "0001694028",
+      "ticker": "LBRT",
+      "doc_count": 2,
+      "chunk_count": 150,
+      "chunks_sha256": "dceec27e16e9fff209ff044f48f6afc14eef020d02acaeb49e16563cce530022",
+      "docs": [
+        {
+          "doc_id": "sec_LBRT_10-Q_2026-10-22_0",
+          "form": "10-Q",
+          "filing_date": "2026-10-22",
+          "raw_sha256": "c1ad9497660568306071b33ef0c864812912d75f3a642bc3d6d466447ea0d595"
+        },
+        {
+          "doc_id": "sec_LBRT_10-Q_2026-07-23_1",
+          "form": "10-Q",
+          "filing_date": "2026-07-23",
+          "raw_sha256": "bbc99f4b0797fc8dd17aae51d8f9d7da5bfea71428e3491b459561926fa84c9c"
+        }
+      ]
+    },
+    {
+      "dataset_id": 51,
+      "issuer_query": "SM Energy",
+      "cik": "0000893538",
+      "ticker": "SM",
+      "doc_count": 2,
+      "chunk_count": 331,
+      "chunks_sha256": "c3da1d79cbd8afbfd7c838449ee216ca6950ce620c745702d37ccb904a3ae74d",
+      "docs": [
+        {
+          "doc_id": "sec_SM_10-K_2025-02-20_0",
+          "form": "10-K",
+          "filing_date": "2025-02-20",
+          "raw_sha256": "61891c4907a5b263eea09e5f706cff646e206738368a44b63d28b54c43122d90"
+        },
+        {
+          "doc_id": "sec_SM_10-Q_2024-11-01_1",
+          "form": "10-Q",
+          "filing_date": "2024-11-01",
+          "raw_sha256": "a0c87b91340db845d2ace3b86c91fe071f5d73cbd5dc809b7b1eae017b46876f"
+        }
+      ]
+    },
+    {
+      "dataset_id": 65,
+      "issuer_query": "Wabtec",
+      "cik": "0000943452",
+      "ticker": "WAB",
+      "doc_count": 2,
+      "chunk_count": 147,
+      "chunks_sha256": "78b1de2a5c3e2ee4968ac656f7fe92a8e9e23b37f384faafadb71e6673e6adce",
+      "docs": [
+        {
+          "doc_id": "sec_WAB_10-Q_2026-10-21_0",
+          "form": "10-Q",
+          "filing_date": "2026-10-21",
+          "raw_sha256": "799922a81ad31c774be0de7e733182dd414f230b6925ddc36d1ce4c56808e418"
+        },
+        {
+          "doc_id": "sec_WAB_10-Q_2026-07-22_1",
+          "form": "10-Q",
+          "filing_date": "2026-07-22",
+          "raw_sha256": "11c668c9c6160f8dc124bafd58c6e1cfb433aa4cb3c403f147ef48d18b170c6e"
+        }
+      ]
+    },
+    {
+      "dataset_id": 66,
+      "issuer_query": "Clean Harbors",
+      "cik": "0000822818",
+      "ticker": "CLH",
+      "doc_count": 2,
+      "chunk_count": 285,
+      "chunks_sha256": "0a513acd321c823fce7acbd82e4d1057ede3f91258d59f0ff2b66832de7e8b17",
+      "docs": [
+        {
+          "doc_id": "sec_CLH_10-K_2021-02-24_0",
+          "form": "10-K",
+          "filing_date": "2021-02-24",
+          "raw_sha256": "4796bc0f86631497c9c3423c73a149a437900827282940eded7a9582ced79b28"
+        },
+        {
+          "doc_id": "sec_CLH_10-Q_2020-11-04_1",
+          "form": "10-Q",
+          "filing_date": "2020-11-04",
+          "raw_sha256": "be511bd113a3956b4f63170b4c629ce809963c701942e972da2afeeea70099b3"
+        }
+      ]
+    },
+    {
+      "dataset_id": 71,
+      "issuer_query": "Apollo",
+      "cik": "0001858681",
+      "ticker": "APO",
+      "doc_count": 2,
+      "chunk_count": 855,
+      "chunks_sha256": "296204bd4b33baa818129d8662aa302fdf296d44f8872e653652be119a5d330e",
+      "docs": [
+        {
+          "doc_id": "sec_APO_10-K_2025-02-24_0",
+          "form": "10-K",
+          "filing_date": "2025-02-24",
+          "raw_sha256": "95e649630b7cd0b8222c1817d57fef758c95bc1fb0154f001ef367696ca4d4b4"
+        },
+        {
+          "doc_id": "sec_APO_10-Q_2024-11-06_1",
+          "form": "10-Q",
+          "filing_date": "2024-11-06",
+          "raw_sha256": "978e14b9befe7db26319054e7bae941d923183a922df32ffb0579fc91a5ca6a2"
+        }
+      ]
+    },
+    {
+      "dataset_id": 74,
+      "issuer_query": "Trupanion",
+      "cik": "0001371285",
+      "ticker": "TRUP",
+      "doc_count": 2,
+      "chunk_count": 286,
+      "chunks_sha256": "145d04a6f9c5eac219437b346ebdc70d5cfe6242094f0abd1d86037539ed092b",
+      "docs": [
+        {
+          "doc_id": "sec_TRUP_10-K_2021-02-12_0",
+          "form": "10-K",
+          "filing_date": "2021-02-12",
+          "raw_sha256": "dbdddd576d5f13e6680bf8b328003a6de882755d3f73ac71d3ca5d5e14bb9874"
+        },
+        {
+          "doc_id": "sec_TRUP_10-Q_2020-10-30_1",
+          "form": "10-Q",
+          "filing_date": "2020-10-30",
+          "raw_sha256": "e497586661771df7ff7658e1e42bbbfe4967d236dd83aae1d4b81bdc911506c1"
+        }
+      ]
+    },
+    {
+      "dataset_id": 79,
+      "issuer_query": "Markel",
+      "cik": "0001096343",
+      "ticker": "MKL",
+      "doc_count": 2,
+      "chunk_count": 390,
+      "chunks_sha256": "d65946042a5ac9fcc0d4a4f6fa0bd8e81ef78679b6c9c9c45e36b2cadea87b15",
+      "docs": [
+        {
+          "doc_id": "sec_MKL_10-K_2024-02-23_0",
+          "form": "10-K",
+          "filing_date": "2024-02-23",
+          "raw_sha256": "fc686e1705d66d4e0ca4a95f1aad60f4f4b0cb8f7f68be439449e331418373df"
+        },
+        {
+          "doc_id": "sec_MKL_10-Q_2023-11-01_1",
+          "form": "10-Q",
+          "filing_date": "2023-11-01",
+          "raw_sha256": "e9505dceee3d555c2c413c6a15eea984e18088ef0a29f7491be40b109aac47ab"
+        }
+      ]
+    },
+    {
+      "dataset_id": 80,
+      "issuer_query": "RLI Corp.",
+      "cik": "0000084246",
+      "ticker": "RLI",
+      "doc_count": 2,
+      "chunk_count": 285,
+      "chunks_sha256": "940f04700e3cd59314a5525e1c8afc5fee08313063b75a64c346de423e47ca09",
+      "docs": [
+        {
+          "doc_id": "sec_RLI_10-K_2025-02-21_0",
+          "form": "10-K",
+          "filing_date": "2025-02-21",
+          "raw_sha256": "97f90612b34e3a2005815770ce5b96cbc2029527242b5270db35efca90e17dec"
+        },
+        {
+          "doc_id": "sec_RLI_10-Q_2024-10-23_1",
+          "form": "10-Q",
+          "filing_date": "2024-10-23",
+          "raw_sha256": "e44409bf372267d85e8e67f2c060f212926873a6c33dfd072a00809327de757c"
+        }
+      ]
+    },
+    {
+      "dataset_id": 81,
+      "issuer_query": "agilon health",
+      "cik": "0001831097",
+      "ticker": "AGL",
+      "doc_count": 2,
+      "chunk_count": 142,
+      "chunks_sha256": "3528c59cbfa5176cbc66a6b562953bae571efb84ea7360f21a90c88f71f0d0d8",
+      "docs": [
+        {
+          "doc_id": "sec_AGL_10-Q_2021-10-28_0",
+          "form": "10-Q",
+          "filing_date": "2021-10-28",
+          "raw_sha256": "1f2daf3d6a59bad35659fb102b7a68519b7ecc57a2d7910fcc809b256a39f6b2"
+        },
+        {
+          "doc_id": "sec_AGL_10-Q_2021-08-04_1",
+          "form": "10-Q",
+          "filing_date": "2021-08-04",
+          "raw_sha256": "7d103ed1f5e7a0da0c5a0f5fe8354383fadc797964d365cbd3551995822261f9"
+        }
+      ]
+    },
+    {
+      "dataset_id": 82,
+      "issuer_query": "ProAssurance",
+      "cik": "0001127703",
+      "ticker": "PRA",
+      "doc_count": 2,
+      "chunk_count": 500,
+      "chunks_sha256": "511c3f528695259feb142815b511090bd15b9fb79e94865002b641292e32a731",
+      "docs": [
+        {
+          "doc_id": "sec_PRA_10-K_2026-02-23_0",
+          "form": "10-K",
+          "filing_date": "2026-02-23",
+          "raw_sha256": "df7ecbcc42e22bb0244ba1c3c7b4fbb7959083ca9b38e6699d4e3f7fe4b47051"
+        },
+        {
+          "doc_id": "sec_PRA_10-Q_2025-11-04_1",
+          "form": "10-Q",
+          "filing_date": "2025-11-04",
+          "raw_sha256": "5cfa95353db2dc46f89d214908d41a8edb597178500c925ee0d87542e80c7dbf"
+        }
+      ]
+    },
+    {
+      "dataset_id": 84,
+      "issuer_query": "Digital World Acquisition",
+      "cik": "0001849635",
+      "ticker": "DJT",
+      "doc_count": 2,
+      "chunk_count": 421,
+      "chunks_sha256": "67bd10cbdda22f48d4359eb486f43a240dc41869351bf879027b81a578396b96",
+      "docs": [
+        {
+          "doc_id": "sec_DJT_10-K_2025-02-14_0",
+          "form": "10-K",
+          "filing_date": "2025-02-14",
+          "raw_sha256": "8884e2a570e433ce202e708477401451eba9405a300e8ab9b991ec1e4d4f4d6d"
+        },
+        {
+          "doc_id": "sec_DJT_10-Q_2024-11-05_1",
+          "form": "10-Q",
+          "filing_date": "2024-11-05",
+          "raw_sha256": "a53a224b05d491f9c2994d1f9a8cc970a902b10d17b60a2f88a21509f7ccb6db"
+        }
+      ]
+    },
+    {
+      "dataset_id": 88,
+      "issuer_query": "Brookdale Senior Living",
+      "cik": "0001332349",
+      "ticker": "BKD",
+      "doc_count": 2,
+      "chunk_count": 299,
+      "chunks_sha256": "d1ed18893f9cbd608d5025aae61b000e74fc6eedc0ae5314d84494d5dd8855a8",
+      "docs": [
+        {
+          "doc_id": "sec_BKD_10-K_2026-02-19_0",
+          "form": "10-K",
+          "filing_date": "2026-02-19",
+          "raw_sha256": "9f84cda646806ea585ea1af6c303a8357503df44f6998f1089a03d3edaf61d3f"
+        },
+        {
+          "doc_id": "sec_BKD_10-Q_2025-11-07_1",
+          "form": "10-Q",
+          "filing_date": "2025-11-07",
+          "raw_sha256": "042df2023de65beedba8d71426ad8b3f4a592392585f9de5490a2bfa784330f3"
+        }
+      ]
+    },
+    {
+      "dataset_id": 89,
+      "issuer_query": "DWAC",
+      "cik": "0001849635",
+      "ticker": "DJT",
+      "doc_count": 2,
+      "chunk_count": 123,
+      "chunks_sha256": "c782d50d8139a925d108110a3adf7f7b0a71c36411df3ea289a7c501652995f7",
+      "docs": [
+        {
+          "doc_id": "sec_DJT_10-Q_2026-11-09_0",
+          "form": "10-Q",
+          "filing_date": "2026-11-09",
+          "raw_sha256": "3bde982b4d3fb9f53940beb2dfe01f95878cb6bfb4d1586c8d21cd8dcc3a0f03"
+        },
+        {
+          "doc_id": "sec_DJT_10-Q_2026-08-10_1",
+          "form": "10-Q",
+          "filing_date": "2026-08-10",
+          "raw_sha256": "6f5f63ddc5d2491203de181de842bd2a32b092b5a0797b6e409b28759e00b805"
+        }
+      ]
+    },
+    {
+      "dataset_id": 90,
+      "issuer_query": "PropTech Acquisition",
+      "cik": "0001784535",
+      "ticker": "PRCH",
+      "doc_count": 2,
+      "chunk_count": 107,
+      "chunks_sha256": "1441685e0bee4918f2aad6d3f45032e9fa665073806217e3f93fbd353af7af4f",
+      "docs": [
+        {
+          "doc_id": "sec_PRCH_10-Q_2020-11-04_0",
+          "form": "10-Q",
+          "filing_date": "2020-11-04",
+          "raw_sha256": "004c3de7d15b9174e80a3cc241baff5797b6a1e27f9687bf3d4034e7c8af0af7"
+        },
+        {
+          "doc_id": "sec_PRCH_10-Q_2020-08-11_1",
+          "form": "10-Q",
+          "filing_date": "2020-08-11",
+          "raw_sha256": "d43b09ae9fb6258b68a230c023ab66f3cb661b29647b9cfd81cc4d37114ee96e"
+        }
+      ]
+    },
+    {
+      "dataset_id": 91,
+      "issuer_query": "Equinix",
+      "cik": "0001101239",
+      "ticker": "EQIX",
+      "doc_count": 2,
+      "chunk_count": 343,
+      "chunks_sha256": "6199b36c674110c4f63d325c113867d564b5b5799244c0f29833130d2f4403b1",
+      "docs": [
+        {
+          "doc_id": "sec_EQIX_10-Q_2025-04-30_0",
+          "form": "10-Q",
+          "filing_date": "2025-04-30",
+          "raw_sha256": "8c07b821ff165cd3bd543288634d83d8a694329dae0917eda253dbae407e0716"
+        },
+        {
+          "doc_id": "sec_EQIX_10-Q_2025-10-29_1",
+          "form": "10-Q",
+          "filing_date": "2025-10-29",
+          "raw_sha256": "da2f4e8bdff5f6bda8824b42ef81ad0550494681c7859e810b5897a712b41043"
+        }
+      ]
+    },
+    {
+      "dataset_id": 93,
+      "issuer_query": "New Residential",
+      "cik": "0001556593",
+      "ticker": "RITM",
+      "doc_count": 2,
+      "chunk_count": 734,
+      "chunks_sha256": "df016ce7f76667ba6d6fe6bb4132f6688fff696c402fa02840eb7db2a19b1782",
+      "docs": [
+        {
+          "doc_id": "sec_RITM_10-Q_2020-07-27_0",
+          "form": "10-Q",
+          "filing_date": "2020-07-27",
+          "raw_sha256": "cb9c507e57b30ba955a07adaaa2fa4713e1cde7e454867ffae8283749b506701"
+        },
+        {
+          "doc_id": "sec_RITM_10-Q_2019-08-01_1",
+          "form": "10-Q",
+          "filing_date": "2019-08-01",
+          "raw_sha256": "6611e99dfa71bdedfd4b4f32f360a4da4a15ba1b3ea8d015a80c5d5167b33945"
+        }
+      ]
+    },
+    {
+      "dataset_id": 96,
+      "issuer_query": "New Residential",
+      "cik": "0001556593",
+      "ticker": "RITM",
+      "doc_count": 2,
+      "chunk_count": 880,
+      "chunks_sha256": "784180ea42afaedcb4cdb2de19891740b41c29209249b3821342782d312bcf28",
+      "docs": [
+        {
+          "doc_id": "sec_RITM_10-K_2020-02-20_0",
+          "form": "10-K",
+          "filing_date": "2020-02-20",
+          "raw_sha256": "c3b5945f70a5418b5e2f01720ed80fed1a83b6d4ffbbf01379f158c56ac3e8d6"
+        },
+        {
+          "doc_id": "sec_RITM_10-Q_2019-10-29_1",
+          "form": "10-Q",
+          "filing_date": "2019-10-29",
+          "raw_sha256": "024e99c0c25d9d9d4755c064739dd7d2d023aa5ed49e5cd57ed6f426e8b69f8d"
+        }
+      ]
+    },
+    {
+      "dataset_id": 99,
+      "issuer_query": "Ready Capital",
+      "cik": "0001527590",
+      "ticker": "RC",
+      "doc_count": 2,
+      "chunk_count": 480,
+      "chunks_sha256": "7a3942ff3caea23678b803930b41b1f637a5fc9848754685eebc9031d64f9d27",
+      "docs": [
+        {
+          "doc_id": "sec_RC_10-Q_2023-11-08_0",
+          "form": "10-Q",
+          "filing_date": "2023-11-08",
+          "raw_sha256": "c5e6c6f607a1405583adfca9c2b74be07c35e25aaf09075d8910e294d4008fc7"
+        },
+        {
+          "doc_id": "sec_RC_10-Q_2022-11-08_1",
+          "form": "10-Q",
+          "filing_date": "2022-11-08",
+          "raw_sha256": "1ad2464d53c5d746659776c66550a289b2ff5cbf167425aaa344ceede5e6ae25"
+        }
+      ]
+    },
+    {
+      "dataset_id": 100,
+      "issuer_query": "Boston Properties",
+      "cik": "0001037540",
+      "ticker": "BXP",
+      "doc_count": 2,
+      "chunk_count": 540,
+      "chunks_sha256": "b220c3e870969a12a9c687def5dd5f71a148a5e90d6a9b6d2722c3ad8e187716",
+      "docs": [
+        {
+          "doc_id": "sec_BXP_10-K_2026-02-27_0",
+          "form": "10-K",
+          "filing_date": "2026-02-27",
+          "raw_sha256": "6a6330cea8f95a78af86522fa5e1332ddf1c6a31bd5f36496daa5881d54e89bb"
+        },
+        {
+          "doc_id": "sec_BXP_10-Q_2025-11-07_1",
+          "form": "10-Q",
+          "filing_date": "2025-11-07",
+          "raw_sha256": "d60bf921a0c50d858da1bafe7cbcd5f643502d282932543ab41efdfbdb850e0c"
+        }
+      ]
+    },
+    {
+      "dataset_id": 101,
+      "issuer_query": "Host Hotels & Resorts",
+      "cik": "0001070750",
+      "ticker": "HST",
+      "doc_count": 2,
+      "chunk_count": 348,
+      "chunks_sha256": "5211624c68317d28a9ad0e4babfdee98711bedd9e999df720cad28ad5c840347",
+      "docs": [
+        {
+          "doc_id": "sec_HST_10-K_2026-02-25_0",
+          "form": "10-K",
+          "filing_date": "2026-02-25",
+          "raw_sha256": "f8c4b55c542c3813cee277dd1c5a4389cddb2e4ab234b075fecac16cf1127730"
+        },
+        {
+          "doc_id": "sec_HST_10-Q_2025-11-07_1",
+          "form": "10-Q",
+          "filing_date": "2025-11-07",
+          "raw_sha256": "94c5385652d860391f6bb54886e891342a13a9ba9daa4f80183300cd05913046"
+        }
+      ]
+    },
+    {
+      "dataset_id": 102,
+      "issuer_query": "Ready Capital",
+      "cik": "0001527590",
+      "ticker": "RC",
+      "doc_count": 2,
+      "chunk_count": 676,
+      "chunks_sha256": "6bacd4c6b33a6705158c9da6549b98af526a14ff5859dea7b8b8fc56c6d63e4b",
+      "docs": [
+        {
+          "doc_id": "sec_RC_10-K_2022-02-28_0",
+          "form": "10-K",
+          "filing_date": "2022-02-28",
+          "raw_sha256": "195f3d7e541dd2b98597af695a4ded5aba4e71e23bc41d98f7c2143ccf1511cd"
+        },
+        {
+          "doc_id": "sec_RC_10-Q_2021-11-05_1",
+          "form": "10-Q",
+          "filing_date": "2021-11-05",
+          "raw_sha256": "d9d6e4e2635b83d1dbfc0987883e744ec41a8404e8ea72bd1b20bca8bbdea010"
+        }
+      ]
+    },
+    {
+      "dataset_id": 108,
+      "issuer_query": "Yum China",
+      "cik": "0001673358",
+      "ticker": "YUMC",
+      "doc_count": 2,
+      "chunk_count": 174,
+      "chunks_sha256": "3c60664440d8310fbc6b09c05879734d55b0fa0cdb87ccf9d0ce59838b778bc5",
+      "docs": [
+        {
+          "doc_id": "sec_YUMC_10-Q_2026-11-05_0",
+          "form": "10-Q",
+          "filing_date": "2026-11-05",
+          "raw_sha256": "571672bf1bbd1bd8587357cc8724ef33004d6de87fbb717cdda04eccee7d6289"
+        },
+        {
+          "doc_id": "sec_YUMC_10-Q_2026-08-10_1",
+          "form": "10-Q",
+          "filing_date": "2026-08-10",
+          "raw_sha256": "f4649c8b9d5edff6158d924541bb64d6432a2ce0cccfb462670f9e653afe92ca"
+        }
+      ]
+    },
+    {
+      "dataset_id": 109,
+      "issuer_query": "Boot Barn",
+      "cik": "0001610250",
+      "ticker": "BOOT",
+      "doc_count": 2,
+      "chunk_count": 238,
+      "chunks_sha256": "c15bbb9c1178252823fe82afd46a97c8d27cfee797d00f42f48218a44be53fd0",
+      "docs": [
+        {
+          "doc_id": "sec_BOOT_10-K_2025-05-15_0",
+          "form": "10-K",
+          "filing_date": "2025-05-15",
+          "raw_sha256": "8304a2be9b4bacc95a251e8ce2a3f724ab7e003ca53b593d4be69d42bc994dc7"
+        },
+        {
+          "doc_id": "sec_BOOT_10-Q_2026-02-05_1",
+          "form": "10-Q",
+          "filing_date": "2026-02-05",
+          "raw_sha256": "5729273e32578cb63c7966f11a6dc38e403a82e8aaecb06667044d64c871f64f"
+        }
+      ]
+    },
+    {
+      "dataset_id": 110,
+      "issuer_query": "RH",
+      "cik": "0001528849",
+      "ticker": "RH",
+      "doc_count": 2,
+      "chunk_count": 348,
+      "chunks_sha256": "5992414158ad4200b078390e2f30aa1bca265d8b81c996dc136b4bbbfd1d70cc",
+      "docs": [
+        {
+          "doc_id": "sec_RH_10-K_2024-03-28_0",
+          "form": "10-K",
+          "filing_date": "2024-03-28",
+          "raw_sha256": "2852c12ef9626a13f82a59eed1079dcc44186ee8206a728ecb23d123e562c54c"
+        },
+        {
+          "doc_id": "sec_RH_10-Q_2024-12-12_1",
+          "form": "10-Q",
+          "filing_date": "2024-12-12",
+          "raw_sha256": "f8675e2959e1e8a8a350cd62a476f1fd0a5b9b61241b2318ca64062537e46c28"
+        }
+      ]
+    },
+    {
+      "dataset_id": 115,
+      "issuer_query": "Jack in the Box",
+      "cik": "0000807882",
+      "ticker": "JACK",
+      "doc_count": 2,
+      "chunk_count": 232,
+      "chunks_sha256": "da118076c6ec57d7842726a2b3548ed29f1e1947fb217420efbe6247a5b4f577",
+      "docs": [
+        {
+          "doc_id": "sec_JACK_10-K_2025-11-19_0",
+          "form": "10-K",
+          "filing_date": "2025-11-19",
+          "raw_sha256": "909b1b703bb368ea6d266f81c995fce72c9aa3b8e947130e5c11ea511d6c4c81"
+        },
+        {
+          "doc_id": "sec_JACK_10-Q_2025-08-06_1",
+          "form": "10-Q",
+          "filing_date": "2025-08-06",
+          "raw_sha256": "a945bd9829d2432feeeb97580462057824633a0769ca6de3071471683e4db634"
+        }
+      ]
+    },
+    {
+      "dataset_id": 116,
+      "issuer_query": "Lowe's",
+      "cik": "0000060667",
+      "ticker": "LOW",
+      "doc_count": 2,
+      "chunk_count": 198,
+      "chunks_sha256": "4faa39998e96a6a0dee7060ebaea11fb685d89870002e6aadff7cc011bdb9609",
+      "docs": [
+        {
+          "doc_id": "sec_LOW_10-K_2022-03-21_0",
+          "form": "10-K",
+          "filing_date": "2022-03-21",
+          "raw_sha256": "46f92831f7e5560609fc5bada83028c1fdbada7804f265aa8476bad3a32e8fbe"
+        },
+        {
+          "doc_id": "sec_LOW_10-Q_2022-11-23_1",
+          "form": "10-Q",
+          "filing_date": "2022-11-23",
+          "raw_sha256": "98460aa7669f53479ec9e0ca0a9c0ca3981dc92afd4c59a5148d1e6e86937157"
+        }
+      ]
+    },
+    {
+      "dataset_id": 117,
+      "issuer_query": "Yum!",
+      "cik": "0001041061",
+      "ticker": "YUM",
+      "doc_count": 2,
+      "chunk_count": 273,
+      "chunks_sha256": "2cc222a0cd863093ef50d39bd4bb6eeea80e1907a6eaaa8c21442b5015a6b6fb",
+      "docs": [
+        {
+          "doc_id": "sec_YUM_10-K_2024-02-20_0",
+          "form": "10-K",
+          "filing_date": "2024-02-20",
+          "raw_sha256": "f08892306545f196c7e286726f49be84005379986e0e879cf8a3d9c9d276fa66"
+        },
+        {
+          "doc_id": "sec_YUM_10-Q_2023-11-07_1",
+          "form": "10-Q",
+          "filing_date": "2023-11-07",
+          "raw_sha256": "9615de7f44e89a47e7bdf544499277520a35ad97c8ef15b17bc61147bb01fb12"
+        }
+      ]
+    },
+    {
+      "dataset_id": 119,
+      "issuer_query": "Brookdale",
+      "cik": "0001332349",
+      "ticker": "BKD",
+      "doc_count": 2,
+      "chunk_count": 307,
+      "chunks_sha256": "dfcb089a402e29242c0baa4c86fa5f21c7e3aeaf195d74c8b19379f095979238",
+      "docs": [
+        {
+          "doc_id": "sec_BKD_10-K_2024-02-21_0",
+          "form": "10-K",
+          "filing_date": "2024-02-21",
+          "raw_sha256": "4a215a74e94c630d7c9b542da920d9d734f9dab318f47d1992c7d1fb17bfeab6"
+        },
+        {
+          "doc_id": "sec_BKD_10-Q_2023-11-07_1",
+          "form": "10-Q",
+          "filing_date": "2023-11-07",
+          "raw_sha256": "c96e9c0248529fb3417d01e54541f7cd42cf6ca5427b27138f7e2fb373b7eaf8"
+        }
+      ]
+    },
+    {
+      "dataset_id": 121,
+      "issuer_query": "Toast",
+      "cik": "0001650164",
+      "ticker": "TOST",
+      "doc_count": 2,
+      "chunk_count": 498,
+      "chunks_sha256": "8c42e305368c39bed4eb3fba80875cd94d466eec9f442875d6e872f22fe546e2",
+      "docs": [
+        {
+          "doc_id": "sec_TOST_10-K_2022-03-01_0",
+          "form": "10-K",
+          "filing_date": "2022-03-01",
+          "raw_sha256": "28b9a538f86ee31ec3ec88f582c48c3407d73d2eaaedb12778f7414df3c8b11d"
+        },
+        {
+          "doc_id": "sec_TOST_10-Q_2021-11-09_1",
+          "form": "10-Q",
+          "filing_date": "2021-11-09",
+          "raw_sha256": "1fc16d90b7be272caa94b700279ea9de471315ee82f64755eb8bce1a5539bcab"
+        }
+      ]
+    },
+    {
+      "dataset_id": 122,
+      "issuer_query": "UiPath",
+      "cik": "0001734722",
+      "ticker": "PATH",
+      "doc_count": 2,
+      "chunk_count": 315,
+      "chunks_sha256": "1a44c90444a70f5029c6506b18899cc105013c8b1a1c84948be135d4ed1577c8",
+      "docs": [
+        {
+          "doc_id": "sec_PATH_10-K_2024-03-27_0",
+          "form": "10-K",
+          "filing_date": "2024-03-27",
+          "raw_sha256": "43723dabd09a535584e8f09513baa17877b699e29060dffe7ff977bd1305f4b5"
+        },
+        {
+          "doc_id": "sec_PATH_10-Q_2024-12-09_1",
+          "form": "10-Q",
+          "filing_date": "2024-12-09",
+          "raw_sha256": "7100a0f90cc31095ec08b31e8d4b06a7e6626ea558f2fa1ba905ddf70cb93f8d"
+        }
+      ]
+    },
+    {
+      "dataset_id": 125,
+      "issuer_query": "Amplitude",
+      "cik": "0001866692",
+      "ticker": "AMPL",
+      "doc_count": 2,
+      "chunk_count": 303,
+      "chunks_sha256": "0312cb5f0e29ce10cfc3ac681c287f6daedd35140353e8071dde5e6dafe4a2b9",
+      "docs": [
+        {
+          "doc_id": "sec_AMPL_10-Q_2022-11-03_0",
+          "form": "10-Q",
+          "filing_date": "2022-11-03",
+          "raw_sha256": "e395c2e93fa2c654d13e90ea4dcc2adaa3895edfb0743aaebd5a4956b0411d91"
+        },
+        {
+          "doc_id": "sec_AMPL_10-Q_2021-11-09_1",
+          "form": "10-Q",
+          "filing_date": "2021-11-09",
+          "raw_sha256": "bd92631d79f3ca4669440db6dcfadef641dcf69d81fa7afacb7d953001839109"
+        }
+      ]
+    },
+    {
+      "dataset_id": 128,
+      "issuer_query": "Ultra Clean Holdings",
+      "cik": "0001275014",
+      "ticker": "UCTT",
+      "doc_count": 2,
+      "chunk_count": 127,
+      "chunks_sha256": "baea367cba6ae827dd10fbdef38cc9553d6fce9af899d73b4c48ea3e3654c6ec",
+      "docs": [
+        {
+          "doc_id": "sec_UCTT_10-Q_2026-10-28_0",
+          "form": "10-Q",
+          "filing_date": "2026-10-28",
+          "raw_sha256": "5da242c2e9b4d24dcea265ddf500a31323ffd4b49602ea000ed2c30fa2b594d6"
+        },
+        {
+          "doc_id": "sec_UCTT_10-Q_2026-08-04_1",
+          "form": "10-Q",
+          "filing_date": "2026-08-04",
+          "raw_sha256": "466b3991aef3e4d3639b627bbf5179f46a7bf861d40368896e94bb6dcf560e42"
+        }
+      ]
+    },
+    {
+      "dataset_id": 135,
+      "issuer_query": "Snap",
+      "cik": "0001564408",
+      "ticker": "SNAP",
+      "doc_count": 2,
+      "chunk_count": 483,
+      "chunks_sha256": "3f31fed73786d49c0a32e55aaf4e24b19bcea34efc4f421adb9b2e638a9f69e3",
+      "docs": [
+        {
+          "doc_id": "sec_SNAP_10-K_2023-02-01_0",
+          "form": "10-K",
+          "filing_date": "2023-02-01",
+          "raw_sha256": "a94c588f9512d6c7d6e32f408a63cdc6e50cd9cbac39d2144b78957c82fddd2c"
+        },
+        {
+          "doc_id": "sec_SNAP_10-Q_2022-10-21_1",
+          "form": "10-Q",
+          "filing_date": "2022-10-21",
+          "raw_sha256": "27525839ef1be91c3929819a74ae79345bdc2448b25168b0b7e4047a8a92415a"
+        }
+      ]
+    },
+    {
+      "dataset_id": 142,
+      "issuer_query": "Chesapeake Utilities",
+      "cik": "0000019745",
+      "ticker": "CPK",
+      "doc_count": 2,
+      "chunk_count": 202,
+      "chunks_sha256": "12bf522a31a4c67393c5272fb029bb4c249f3f115c6d7791aacd78b0f5e1cb89",
+      "docs": [
+        {
+          "doc_id": "sec_CPK_10-Q_2023-05-03_0",
+          "form": "10-Q",
+          "filing_date": "2023-05-03",
+          "raw_sha256": "59ede36b7611073e044cb702bb3b0c1bbc862311dc98dcccfd24bf1f46e6614a"
+        },
+        {
+          "doc_id": "sec_CPK_10-Q_2023-11-02_1",
+          "form": "10-Q",
+          "filing_date": "2023-11-02",
+          "raw_sha256": "acd69e3ae9b18f35012695549f38fda734f1779217d966224401ca4f58d2eb58"
+        }
+      ]
+    },
+    {
+      "dataset_id": 143,
+      "issuer_query": "PSEG",
+      "cik": "0000788784",
+      "ticker": "PEG",
+      "doc_count": 2,
+      "chunk_count": 277,
+      "chunks_sha256": "83a5d0b3bee711f8dd6fb35fb27e40f870d6752158b03f550dfb8252bf95c823",
+      "docs": [
+        {
+          "doc_id": "sec_PEG_10-Q_2023-10-31_0",
+          "form": "10-Q",
+          "filing_date": "2023-10-31",
+          "raw_sha256": "00f0c03e0a22193ae260debb1bea87104fb2d5fa65a08fd62293faa4fe261dd3"
+        },
+        {
+          "doc_id": "sec_PEG_10-Q_2022-10-31_1",
+          "form": "10-Q",
+          "filing_date": "2022-10-31",
+          "raw_sha256": "4d065422d1233d7d9faa0132abda797b5e32c0064ce8668fc2aad7f3d1ffde0e"
+        }
+      ]
+    },
+    {
+      "dataset_id": 146,
+      "issuer_query": "CECONY",
+      "cik": "0000023632",
+      "ticker": "ED",
+      "doc_count": 2,
+      "chunk_count": 283,
+      "chunks_sha256": "92212fb90edcec3527196fda49a780004aaa2e4250e87715b757ace6fad63795",
+      "docs": [
+        {
+          "doc_id": "sec_ED_10-Q_2021-05-06_0",
+          "form": "10-Q",
+          "filing_date": "2021-05-06",
+          "raw_sha256": "552abe4ea15f15e38dade4a09b4367aa605ad515cc671d8b28fb3980e1d3d81a"
+        },
+        {
+          "doc_id": "sec_ED_10-Q_2021-11-04_1",
+          "form": "10-Q",
+          "filing_date": "2021-11-04",
+          "raw_sha256": "c60b244ab1a13fd14f16a07bb92ebcb769fb9e9a033321112cf7ea3f3ee36f85"
+        }
+      ]
+    },
+    {
+      "dataset_id": 150,
+      "issuer_query": "NEE",
+      "cik": "0000753308",
+      "ticker": "NEE",
+      "doc_count": 2,
+      "chunk_count": 392,
+      "chunks_sha256": "6a99a59acad961f7e78618afc70a1db8879c99671d4e27c7a432ddcd144f2cef",
+      "docs": [
+        {
+          "doc_id": "sec_NEE_10-K_2024-02-16_0",
+          "form": "10-K",
+          "filing_date": "2024-02-16",
+          "raw_sha256": "1bbc1f0dff38c3c5a250d3833d9c55d2ac25c66c3611140f9f96939cda6b08db"
+        },
+        {
+          "doc_id": "sec_NEE_10-Q_2023-11-07_1",
+          "form": "10-Q",
+          "filing_date": "2023-11-07",
+          "raw_sha256": "5eb3fc623289e6823e85320b677b7658c29e3a741092f8d9b1170ecb2f537d27"
+        }
+      ]
+    }
+  ]
+}

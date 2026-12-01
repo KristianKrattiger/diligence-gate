@@ -1,0 +1,41 @@
+{
+  "dataset_id": 101,
+  "issuer_query": "Host Hotels & Resorts",
+  "cik": "0001070750",
+  "ticker": "HST",
+  "docs": [
+    {
+      "doc_id": "sec_HST_10-K_2026-02-25_0",
+      "cik": "0001070750",
+      "issuer": "Host Hotels & Resorts",
+      "form": "10-K",
+      "filing_date": "2026-02-25",
+      "report_date": "2025-12-31",
+      "accession_number": "0001070750-26-000054",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070750/000107075026000054/hst-20251231.htm",
+      "fetched_at": "2026-12-01T20:10:51.315145+00:00",
+      "raw_sha256": "f8c4b55c542c3813cee277dd1c5a4389cddb2e4ab234b075fecac16cf1127730",
+      "text_sha256": "03c43d49f34454ad36a1d4bde79e0959a08630f322d8365f1d7072704f67acb3",
+      "text_chars": 493188,
+      "local_text_path": "corpora\\task_101\\text\\sec_HST_10-K_2026-02-25_0.txt"
+    },
+    {
+      "doc_id": "sec_HST_10-Q_2025-11-07_1",
+      "cik": "0001070750",
+      "issuer": "Host Hotels & Resorts",
+      "form": "10-Q",
+      "filing_date": "2025-11-07",
+      "report_date": "2025-09-30",
+      "accession_number": "0001070750-25-000168",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070750/000107075025000168/hst-20250930.htm",
+      "fetched_at": "2026-12-01T20:10:52.118262+00:00",
+      "raw_sha256": "94c5385652d860391f6bb54886e891342a13a9ba9daa4f80183300cd05913046",
+      "text_sha256": "38024fa8aa89e049e0979679b09cdde4e0484d2b8f0b87da6f33e9187393a4e6",
+      "text_chars": 176767,
+      "local_text_path": "corpora\\task_101\\text\\sec_HST_10-Q_2025-11-07_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 348,
+  "chunks_sha256": "5211624c68317d28a9ad0e4babfdee98711bedd9e999df720cad28ad5c840347"
+}

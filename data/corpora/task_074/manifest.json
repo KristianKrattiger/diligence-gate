@@ -1,0 +1,41 @@
+{
+  "dataset_id": 74,
+  "issuer_query": "Trupanion",
+  "cik": "0001371285",
+  "ticker": "TRUP",
+  "docs": [
+    {
+      "doc_id": "sec_TRUP_10-K_2021-02-12_0",
+      "cik": "0001371285",
+      "issuer": "Trupanion",
+      "form": "10-K",
+      "filing_date": "2021-02-12",
+      "report_date": "2020-12-31",
+      "accession_number": "0001371285-21-000041",
+      "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128521000041/trup-20201231.htm",
+      "fetched_at": "2026-12-01T20:06:30.932985+00:00",
+      "raw_sha256": "dbdddd576d5f13e6680bf8b328003a6de882755d3f73ac71d3ca5d5e14bb9874",
+      "text_sha256": "0c3ced6c93a7b9c1e0c39c83e2e0ede40a02302c7dd5986913decaa0ee7a3e47",
+      "text_chars": 325951,
+      "local_text_path": "corpora\\task_074\\text\\sec_TRUP_10-K_2021-02-12_0.txt"
+    },
+    {
+      "doc_id": "sec_TRUP_10-Q_2020-10-30_1",
+      "cik": "0001371285",
+      "issuer": "Trupanion",
+      "form": "10-Q",
+      "filing_date": "2020-10-30",
+      "report_date": "2020-09-30",
+      "accession_number": "0001371285-20-000267",
+      "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128520000267/trup-20200930.htm",
+      "fetched_at": "2026-12-01T20:06:31.366908+00:00",
+      "raw_sha256": "e497586661771df7ff7658e1e42bbbfe4967d236dd83aae1d4b81bdc911506c1",
+      "text_sha256": "6f6b7ec1d1c8ed296751a7b30bfab1f69a49a4ea8df5f002c6bf0f56dff33ac7",
+      "text_chars": 223789,
+      "local_text_path": "corpora\\task_074\\text\\sec_TRUP_10-Q_2020-10-30_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 286,
+  "chunks_sha256": "145d04a6f9c5eac219437b346ebdc70d5cfe6242094f0abd1d86037539ed092b"
+}

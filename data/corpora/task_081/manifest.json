@@ -1,0 +1,41 @@
+{
+  "dataset_id": 81,
+  "issuer_query": "agilon health",
+  "cik": "0001831097",
+  "ticker": "AGL",
+  "docs": [
+    {
+      "doc_id": "sec_AGL_10-Q_2021-10-28_0",
+      "cik": "0001831097",
+      "issuer": "agilon health",
+      "form": "10-Q",
+      "filing_date": "2021-10-28",
+      "report_date": "2021-09-30",
+      "accession_number": "0000950170-21-002473",
+      "url": "https://www.sec.gov/Archives/edgar/data/1831097/000095017021002473/agl-20210930.htm",
+      "fetched_at": "2026-12-01T20:10:19.006337+00:00",
+      "raw_sha256": "1f2daf3d6a59bad35659fb102b7a68519b7ecc57a2d7910fcc809b256a39f6b2",
+      "text_sha256": "c626ff5e8eee4d1b656945f5c45b87a816303f59a0656cb18eddf87c284813f9",
+      "text_chars": 137957,
+      "local_text_path": "corpora\\task_081\\text\\sec_AGL_10-Q_2021-10-28_0.txt"
+    },
+    {
+      "doc_id": "sec_AGL_10-Q_2021-08-04_1",
+      "cik": "0001831097",
+      "issuer": "agilon health",
+      "form": "10-Q",
+      "filing_date": "2021-08-04",
+      "report_date": "2021-06-30",
+      "accession_number": "0000950170-21-000796",
+      "url": "https://www.sec.gov/Archives/edgar/data/1831097/000095017021000796/agl-20210630.htm",
+      "fetched_at": "2026-12-01T20:10:20.524439+00:00",
+      "raw_sha256": "7d103ed1f5e7a0da0c5a0f5fe8354383fadc797964d365cbd3551995822261f9",
+      "text_sha256": "733e913b7d4ad2ec0d9ced27b65a7da865f31d9d70a0c43396b29bc9fcef2c71",
+      "text_chars": 136394,
+      "local_text_path": "corpora\\task_081\\text\\sec_AGL_10-Q_2021-08-04_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 142,
+  "chunks_sha256": "3528c59cbfa5176cbc66a6b562953bae571efb84ea7360f21a90c88f71f0d0d8"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 125,
+  "issuer_query": "Amplitude",
+  "cik": "0001866692",
+  "ticker": "AMPL",
+  "docs": [
+    {
+      "doc_id": "sec_AMPL_10-Q_2022-11-03_0",
+      "cik": "0001866692",
+      "issuer": "Amplitude",
+      "form": "10-Q",
+      "filing_date": "2022-11-03",
+      "report_date": "2022-09-30",
+      "accession_number": "0000950170-22-021850",
+      "url": "https://www.sec.gov/Archives/edgar/data/1866692/000095017022021850/ampl-20220930.htm",
+      "fetched_at": "2026-12-01T20:07:16.209256+00:00",
+      "raw_sha256": "e395c2e93fa2c654d13e90ea4dcc2adaa3895edfb0743aaebd5a4956b0411d91",
+      "text_sha256": "2b0ce8499b457ae45a941c80429fb3aa76d0e1dcc6773212a16f89a58229fb11",
+      "text_chars": 294447,
+      "local_text_path": "corpora\\task_125\\text\\sec_AMPL_10-Q_2022-11-03_0.txt"
+    },
+    {
+      "doc_id": "sec_AMPL_10-Q_2021-11-09_1",
+      "cik": "0001866692",
+      "issuer": "Amplitude",
+      "form": "10-Q",
+      "filing_date": "2021-11-09",
+      "report_date": "2021-09-30",
+      "accession_number": "0000950170-21-003770",
+      "url": "https://www.sec.gov/Archives/edgar/data/1866692/000095017021003770/ampl-20210930.htm",
+      "fetched_at": "2026-12-01T20:07:16.952055+00:00",
+      "raw_sha256": "bd92631d79f3ca4669440db6dcfadef641dcf69d81fa7afacb7d953001839109",
+      "text_sha256": "abc95a9e1ab14679c9daba66652c441fa50211330ce8aef0b1d2a7e6ddb56e10",
+      "text_chars": 280791,
+      "local_text_path": "corpora\\task_125\\text\\sec_AMPL_10-Q_2021-11-09_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 303,
+  "chunks_sha256": "0312cb5f0e29ce10cfc3ac681c287f6daedd35140353e8071dde5e6dafe4a2b9"
+}

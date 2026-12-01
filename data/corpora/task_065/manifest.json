@@ -1,0 +1,41 @@
+{
+  "dataset_id": 65,
+  "issuer_query": "Wabtec",
+  "cik": "0000943452",
+  "ticker": "WAB",
+  "docs": [
+    {
+      "doc_id": "sec_WAB_10-Q_2026-10-21_0",
+      "cik": "0000943452",
+      "issuer": "Wabtec",
+      "form": "10-Q",
+      "filing_date": "2026-10-21",
+      "report_date": "2026-09-30",
+      "accession_number": "0001628280-26-066629",
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000162828026066629/wab-20260930.htm",
+      "fetched_at": "2026-12-01T20:06:27.671846+00:00",
+      "raw_sha256": "799922a81ad31c774be0de7e733182dd414f230b6925ddc36d1ce4c56808e418",
+      "text_sha256": "eb62bd00dce77838e18220a9e496c0c6e5aeb8281c6369a598dac8d110aba0ca",
+      "text_chars": 142961,
+      "local_text_path": "corpora\\task_065\\text\\sec_WAB_10-Q_2026-10-21_0.txt"
+    },
+    {
+      "doc_id": "sec_WAB_10-Q_2026-07-22_1",
+      "cik": "0000943452",
+      "issuer": "Wabtec",
+      "form": "10-Q",
+      "filing_date": "2026-07-22",
+      "report_date": "2026-06-30",
+      "accession_number": "0001628280-26-049139",
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000162828026049139/wab-20260630.htm",
+      "fetched_at": "2026-12-01T20:06:28.147556+00:00",
+      "raw_sha256": "11c668c9c6160f8dc124bafd58c6e1cfb433aa4cb3c403f147ef48d18b170c6e",
+      "text_sha256": "fdb31346f912d803ad340df9db67859a10d5267f9a97f41df104ca2cda7ca207",
+      "text_chars": 140216,
+      "local_text_path": "corpora\\task_065\\text\\sec_WAB_10-Q_2026-07-22_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 147,
+  "chunks_sha256": "78b1de2a5c3e2ee4968ac656f7fe92a8e9e23b37f384faafadb71e6673e6adce"
+}

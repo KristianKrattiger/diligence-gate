@@ -1,0 +1,41 @@
+{
+  "dataset_id": 116,
+  "issuer_query": "Lowe's",
+  "cik": "0000060667",
+  "ticker": "LOW",
+  "docs": [
+    {
+      "doc_id": "sec_LOW_10-K_2022-03-21_0",
+      "cik": "0000060667",
+      "issuer": "Lowe's",
+      "form": "10-K",
+      "filing_date": "2022-03-21",
+      "report_date": "2022-01-28",
+      "accession_number": "0000060667-22-000038",
+      "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066722000038/low-20220128.htm",
+      "fetched_at": "2026-12-01T20:10:53.829533+00:00",
+      "raw_sha256": "46f92831f7e5560609fc5bada83028c1fdbada7804f265aa8476bad3a32e8fbe",
+      "text_sha256": "5dd9d0c3de63fccc03c4d32f31bba6912a58c3c161b2c0ee1e4e540a4e9b8356",
+      "text_chars": 285761,
+      "local_text_path": "corpora\\task_116\\text\\sec_LOW_10-K_2022-03-21_0.txt"
+    },
+    {
+      "doc_id": "sec_LOW_10-Q_2022-11-23_1",
+      "cik": "0000060667",
+      "issuer": "Lowe's",
+      "form": "10-Q",
+      "filing_date": "2022-11-23",
+      "report_date": "2022-10-28",
+      "accession_number": "0000060667-22-000170",
+      "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066722000170/low-20221028.htm",
+      "fetched_at": "2026-12-01T20:10:54.395066+00:00",
+      "raw_sha256": "98460aa7669f53479ec9e0ca0a9c0ca3981dc92afd4c59a5148d1e6e86937157",
+      "text_sha256": "07bb51fe601256c2c2c10b4a4948255359d56a99ba0f2e2cf884bbf2cc0e0b4b",
+      "text_chars": 91721,
+      "local_text_path": "corpora\\task_116\\text\\sec_LOW_10-Q_2022-11-23_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 198,
+  "chunks_sha256": "4faa39998e96a6a0dee7060ebaea11fb685d89870002e6aadff7cc011bdb9609"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 109,
+  "issuer_query": "Boot Barn",
+  "cik": "0001610250",
+  "ticker": "BOOT",
+  "docs": [
+    {
+      "doc_id": "sec_BOOT_10-K_2025-05-15_0",
+      "cik": "0001610250",
+      "issuer": "Boot Barn",
+      "form": "10-K",
+      "filing_date": "2025-05-15",
+      "report_date": "2025-03-29",
+      "accession_number": "0001558370-25-007889",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610250/000155837025007889/boot-20250329x10k.htm",
+      "fetched_at": "2026-12-01T20:06:59.533245+00:00",
+      "raw_sha256": "8304a2be9b4bacc95a251e8ce2a3f724ab7e003ca53b593d4be69d42bc994dc7",
+      "text_sha256": "c22cc51eb8290208219f0aa2f15cc7dce2286e839123d0f07e8e1f1fbb3f4a01",
+      "text_chars": 332611,
+      "local_text_path": "corpora\\task_109\\text\\sec_BOOT_10-K_2025-05-15_0.txt"
+    },
+    {
+      "doc_id": "sec_BOOT_10-Q_2026-02-05_1",
+      "cik": "0001610250",
+      "issuer": "Boot Barn",
+      "form": "10-Q",
+      "filing_date": "2026-02-05",
+      "report_date": "2025-12-27",
+      "accession_number": "0001104659-26-010386",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610250/000110465926010386/boot-20251227x10q.htm",
+      "fetched_at": "2026-12-01T20:07:00.096812+00:00",
+      "raw_sha256": "5729273e32578cb63c7966f11a6dc38e403a82e8aaecb06667044d64c871f64f",
+      "text_sha256": "f9ed471ece29668d2904b5b5f77064a17453be7a1b5ad9fa2cff5a6af21cfb38",
+      "text_chars": 116466,
+      "local_text_path": "corpora\\task_109\\text\\sec_BOOT_10-Q_2026-02-05_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 238,
+  "chunks_sha256": "c15bbb9c1178252823fe82afd46a97c8d27cfee797d00f42f48218a44be53fd0"
+}

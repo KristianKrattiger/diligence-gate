@@ -1,0 +1,41 @@
+{
+  "dataset_id": 37,
+  "issuer_query": "Twist Bioscience",
+  "cik": "0001581280",
+  "ticker": "TWST",
+  "docs": [
+    {
+      "doc_id": "sec_TWST_10-K_2022-11-28_0",
+      "cik": "0001581280",
+      "issuer": "Twist Bioscience",
+      "form": "10-K",
+      "filing_date": "2022-11-28",
+      "report_date": "2022-09-30",
+      "accession_number": "0001628280-22-030817",
+      "url": "https://www.sec.gov/Archives/edgar/data/1581280/000162828022030817/twst-20220930.htm",
+      "fetched_at": "2026-12-01T20:06:19.537050+00:00",
+      "raw_sha256": "4bbd4d682ea1cdd10e608d529b82a33b6772373aa42ce35d54ac23d59142cc57",
+      "text_sha256": "efcae25212c3c249516ea5e23e3445722a2005085eb675a03781100d8cc6b8ca",
+      "text_chars": 430843,
+      "local_text_path": "corpora\\task_037\\text\\sec_TWST_10-K_2022-11-28_0.txt"
+    },
+    {
+      "doc_id": "sec_TWST_10-K_A_2023-06-05_1",
+      "cik": "0001581280",
+      "issuer": "Twist Bioscience",
+      "form": "10-K/A",
+      "filing_date": "2023-06-05",
+      "report_date": "2022-09-30",
+      "accession_number": "0001628280-23-020881",
+      "url": "https://www.sec.gov/Archives/edgar/data/1581280/000162828023020881/twst-20220930.htm",
+      "fetched_at": "2026-12-01T20:06:20.174837+00:00",
+      "raw_sha256": "bbd2d77d64d423f2d963364ba6da76309154d2075073810a45b6939cb119b68a",
+      "text_sha256": "4acb6372a98f41aaf28ff47e827a655efe8aae58b2a4bda3f9b80a69195e9ad1",
+      "text_chars": 137730,
+      "local_text_path": "corpora\\task_037\\text\\sec_TWST_10-K_A_2023-06-05_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 298,
+  "chunks_sha256": "c78493aac0421d79761ad27ea1854e583fa5f87ec0eb2b773d4434bb501375b9"
+}

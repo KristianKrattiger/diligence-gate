@@ -1,0 +1,41 @@
+{
+  "dataset_id": 3,
+  "issuer_query": "Wells Fargo",
+  "cik": "0000072971",
+  "ticker": "WFC",
+  "docs": [
+    {
+      "doc_id": "sec_WFC_10-Q_2024-10-31_0",
+      "cik": "0000072971",
+      "issuer": "Wells Fargo",
+      "form": "10-Q",
+      "filing_date": "2024-10-31",
+      "report_date": "2024-09-30",
+      "accession_number": "0000072971-24-000243",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000243/wfc-20240930.htm",
+      "fetched_at": "2026-12-01T20:05:42.006378+00:00",
+      "raw_sha256": "3c4cabae25766c8695b6a4937a2da2ceedd24074c84aa9479429c218e767b895",
+      "text_sha256": "36a603559a3a82f40e31dbb318a6daa9e0db9db4eb65a643188366a5dcd73703",
+      "text_chars": 501857,
+      "local_text_path": "corpora\\task_003\\text\\sec_WFC_10-Q_2024-10-31_0.txt"
+    },
+    {
+      "doc_id": "sec_WFC_10-Q_2024-08-01_1",
+      "cik": "0000072971",
+      "issuer": "Wells Fargo",
+      "form": "10-Q",
+      "filing_date": "2024-08-01",
+      "report_date": "2024-06-30",
+      "accession_number": "0000072971-24-000185",
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297124000185/wfc-20240630.htm",
+      "fetched_at": "2026-12-01T20:05:44.918023+00:00",
+      "raw_sha256": "9609dfdb074cac1f212ad366560b1b47d528053b5192b28d12213338307efd79",
+      "text_sha256": "40688248b0d3b4951859879a52a8c64e402fcee0af3953275a01d3893143a67a",
+      "text_chars": 503484,
+      "local_text_path": "corpora\\task_003\\text\\sec_WFC_10-Q_2024-08-01_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 519,
+  "chunks_sha256": "fc53326cf97aff9a16eba4246fdd03c74e1a7415948423b88ca2dbe543cb8678"
+}

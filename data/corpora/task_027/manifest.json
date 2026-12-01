@@ -1,0 +1,41 @@
+{
+  "dataset_id": 27,
+  "issuer_query": "Day One Biopharmaceuticals",
+  "cik": "0001845337",
+  "ticker": "DAWN",
+  "docs": [
+    {
+      "doc_id": "sec_DAWN_10-Q_2023-11-06_0",
+      "cik": "0001845337",
+      "issuer": "Day One Biopharmaceuticals",
+      "form": "10-Q",
+      "filing_date": "2023-11-06",
+      "report_date": "2023-09-30",
+      "accession_number": "0000950170-23-059485",
+      "url": "https://www.sec.gov/Archives/edgar/data/1845337/000095017023059485/dawn-20230930.htm",
+      "fetched_at": "2026-12-01T20:10:03.839092+00:00",
+      "raw_sha256": "26a64a02840c227b25334e8e8045e6c03b5eeac4d57bb81219bc1d2ad480abcc",
+      "text_sha256": "7f4cf6ad8a09eac65cd36c116de3de047e626d9bc694f3ccb4192a6457630d65",
+      "text_chars": 477322,
+      "local_text_path": "corpora\\task_027\\text\\sec_DAWN_10-Q_2023-11-06_0.txt"
+    },
+    {
+      "doc_id": "sec_DAWN_10-Q_2021-11-08_1",
+      "cik": "0001845337",
+      "issuer": "Day One Biopharmaceuticals",
+      "form": "10-Q",
+      "filing_date": "2021-11-08",
+      "report_date": "2021-09-30",
+      "accession_number": "0000950170-21-003496",
+      "url": "https://www.sec.gov/Archives/edgar/data/1845337/000095017021003496/dawn-20210930.htm",
+      "fetched_at": "2026-12-01T20:10:04.749823+00:00",
+      "raw_sha256": "87abd9cd8d8897620f64adc8c928f605626de29db978169c27110174965ec1db",
+      "text_sha256": "44b6ae45bd1478ad5c17c8c0f5fc3d0b2608098459553ac014cd4204e61bfafb",
+      "text_chars": 443700,
+      "local_text_path": "corpora\\task_027\\text\\sec_DAWN_10-Q_2021-11-08_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 483,
+  "chunks_sha256": "1cc7c93b8ad906ead7a113e0247d8ab10145d4bdb34f2649ca2a9c66be31603c"
+}

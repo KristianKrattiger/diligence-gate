@@ -1,0 +1,41 @@
+{
+  "dataset_id": 110,
+  "issuer_query": "RH",
+  "cik": "0001528849",
+  "ticker": "RH",
+  "docs": [
+    {
+      "doc_id": "sec_RH_10-K_2024-03-28_0",
+      "cik": "0001528849",
+      "issuer": "RH",
+      "form": "10-K",
+      "filing_date": "2024-03-28",
+      "report_date": "2024-02-03",
+      "accession_number": "0001558370-24-004248",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000155837024004248/rh-20240203x10k.htm",
+      "fetched_at": "2026-12-01T20:07:01.412891+00:00",
+      "raw_sha256": "2852c12ef9626a13f82a59eed1079dcc44186ee8206a728ecb23d123e562c54c",
+      "text_sha256": "5b2f4633140a40856e3ce35101181e468743d93da8acac001ef1f198c307f818",
+      "text_chars": 493950,
+      "local_text_path": "corpora\\task_110\\text\\sec_RH_10-K_2024-03-28_0.txt"
+    },
+    {
+      "doc_id": "sec_RH_10-Q_2024-12-12_1",
+      "cik": "0001528849",
+      "issuer": "RH",
+      "form": "10-Q",
+      "filing_date": "2024-12-12",
+      "report_date": "2024-11-02",
+      "accession_number": "0001558370-24-016185",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000155837024016185/rh-20241102x10q.htm",
+      "fetched_at": "2026-12-01T20:07:02.194538+00:00",
+      "raw_sha256": "f8675e2959e1e8a8a350cd62a476f1fd0a5b9b61241b2318ca64062537e46c28",
+      "text_sha256": "1b5a1f28f5924ad41a0aae285d1842ba9ebfe92b4863fead4f301a423c4af7b9",
+      "text_chars": 174187,
+      "local_text_path": "corpora\\task_110\\text\\sec_RH_10-Q_2024-12-12_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 348,
+  "chunks_sha256": "5992414158ad4200b078390e2f30aa1bca265d8b81c996dc136b4bbbfd1d70cc"
+}

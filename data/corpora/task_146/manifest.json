@@ -1,0 +1,41 @@
+{
+  "dataset_id": 146,
+  "issuer_query": "CECONY",
+  "cik": "0000023632",
+  "ticker": "ED",
+  "docs": [
+    {
+      "doc_id": "sec_ED_10-Q_2021-05-06_0",
+      "cik": "0000023632",
+      "issuer": "CECONY",
+      "form": "10-Q",
+      "filing_date": "2021-05-06",
+      "report_date": "2021-03-31",
+      "accession_number": "0001047862-21-000118",
+      "url": "https://www.sec.gov/Archives/edgar/data/23632/000104786221000118/ed-20210331.htm",
+      "fetched_at": "2026-12-01T20:11:09.397290+00:00",
+      "raw_sha256": "552abe4ea15f15e38dade4a09b4367aa605ad515cc671d8b28fb3980e1d3d81a",
+      "text_sha256": "a674e76857edacf908c53374da0952f4daec1948661c7707cdf10615e80388a5",
+      "text_chars": 234733,
+      "local_text_path": "corpora\\task_146\\text\\sec_ED_10-Q_2021-05-06_0.txt"
+    },
+    {
+      "doc_id": "sec_ED_10-Q_2021-11-04_1",
+      "cik": "0000023632",
+      "issuer": "CECONY",
+      "form": "10-Q",
+      "filing_date": "2021-11-04",
+      "report_date": "2021-09-30",
+      "accession_number": "0001047862-21-000256",
+      "url": "https://www.sec.gov/Archives/edgar/data/23632/000104786221000256/ed-20210930.htm",
+      "fetched_at": "2026-12-01T20:11:10.798368+00:00",
+      "raw_sha256": "c60b244ab1a13fd14f16a07bb92ebcb769fb9e9a033321112cf7ea3f3ee36f85",
+      "text_sha256": "b5afb76753432fb43f5e7e28b6ba77bce08fe8628b4c17b60e0d3f8cf62df84d",
+      "text_chars": 312605,
+      "local_text_path": "corpora\\task_146\\text\\sec_ED_10-Q_2021-11-04_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 283,
+  "chunks_sha256": "92212fb90edcec3527196fda49a780004aaa2e4250e87715b757ace6fad63795"
+}

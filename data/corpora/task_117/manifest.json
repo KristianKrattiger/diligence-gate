@@ -1,0 +1,41 @@
+{
+  "dataset_id": 117,
+  "issuer_query": "Yum!",
+  "cik": "0001041061",
+  "ticker": "YUM",
+  "docs": [
+    {
+      "doc_id": "sec_YUM_10-K_2024-02-20_0",
+      "cik": "0001041061",
+      "issuer": "Yum!",
+      "form": "10-K",
+      "filing_date": "2024-02-20",
+      "report_date": "2023-12-31",
+      "accession_number": "0001041061-24-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1041061/000104106124000011/yum-20231231.htm",
+      "fetched_at": "2026-12-01T20:07:10.764472+00:00",
+      "raw_sha256": "f08892306545f196c7e286726f49be84005379986e0e879cf8a3d9c9d276fa66",
+      "text_sha256": "49606359d5e3231a7dc6eee7c888f77cf8e76dd30724d1c0817a217734a22379",
+      "text_chars": 402826,
+      "local_text_path": "corpora\\task_117\\text\\sec_YUM_10-K_2024-02-20_0.txt"
+    },
+    {
+      "doc_id": "sec_YUM_10-Q_2023-11-07_1",
+      "cik": "0001041061",
+      "issuer": "Yum!",
+      "form": "10-Q",
+      "filing_date": "2023-11-07",
+      "report_date": "2023-09-30",
+      "accession_number": "0001041061-23-000050",
+      "url": "https://www.sec.gov/Archives/edgar/data/1041061/000104106123000050/yum-20230930.htm",
+      "fetched_at": "2026-12-01T20:07:11.507068+00:00",
+      "raw_sha256": "9615de7f44e89a47e7bdf544499277520a35ad97c8ef15b17bc61147bb01fb12",
+      "text_sha256": "b8ee683c2beaf454923950d5d2a765386f32fe6ddbc25d235fa50cfa7580619a",
+      "text_chars": 116926,
+      "local_text_path": "corpora\\task_117\\text\\sec_YUM_10-Q_2023-11-07_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 273,
+  "chunks_sha256": "2cc222a0cd863093ef50d39bd4bb6eeea80e1907a6eaaa8c21442b5015a6b6fb"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 80,
+  "issuer_query": "RLI Corp.",
+  "cik": "0000084246",
+  "ticker": "RLI",
+  "docs": [
+    {
+      "doc_id": "sec_RLI_10-K_2025-02-21_0",
+      "cik": "0000084246",
+      "issuer": "RLI Corp.",
+      "form": "10-K",
+      "filing_date": "2025-02-21",
+      "report_date": "2024-12-31",
+      "accession_number": "0001558370-25-001301",
+      "url": "https://www.sec.gov/Archives/edgar/data/84246/000155837025001301/rli-20241231x10k.htm",
+      "fetched_at": "2026-12-01T20:06:36.569473+00:00",
+      "raw_sha256": "97f90612b34e3a2005815770ce5b96cbc2029527242b5270db35efca90e17dec",
+      "text_sha256": "8900fbe4c66ae51d78b917f2cd46c4b8e143aad96481085ab6da07da9a2c7e5b",
+      "text_chars": 415870,
+      "local_text_path": "corpora\\task_080\\text\\sec_RLI_10-K_2025-02-21_0.txt"
+    },
+    {
+      "doc_id": "sec_RLI_10-Q_2024-10-23_1",
+      "cik": "0000084246",
+      "issuer": "RLI Corp.",
+      "form": "10-Q",
+      "filing_date": "2024-10-23",
+      "report_date": "2024-09-30",
+      "accession_number": "0001558370-24-013506",
+      "url": "https://www.sec.gov/Archives/edgar/data/84246/000155837024013506/rli-20240930x10q.htm",
+      "fetched_at": "2026-12-01T20:06:37.458827+00:00",
+      "raw_sha256": "e44409bf372267d85e8e67f2c060f212926873a6c33dfd072a00809327de757c",
+      "text_sha256": "e28e1004b979baa2d8eb99f1dbd28751e8ccb23b4c7b0d840b7595a2ed174dff",
+      "text_chars": 132395,
+      "local_text_path": "corpora\\task_080\\text\\sec_RLI_10-Q_2024-10-23_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 285,
+  "chunks_sha256": "940f04700e3cd59314a5525e1c8afc5fee08313063b75a64c346de423e47ca09"
+}

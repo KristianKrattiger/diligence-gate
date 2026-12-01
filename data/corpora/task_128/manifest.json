@@ -1,0 +1,41 @@
+{
+  "dataset_id": 128,
+  "issuer_query": "Ultra Clean Holdings",
+  "cik": "0001275014",
+  "ticker": "UCTT",
+  "docs": [
+    {
+      "doc_id": "sec_UCTT_10-Q_2026-10-28_0",
+      "cik": "0001275014",
+      "issuer": "Ultra Clean Holdings",
+      "form": "10-Q",
+      "filing_date": "2026-10-28",
+      "report_date": "2026-09-25",
+      "accession_number": "0001628280-26-067880",
+      "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026067880/uctt-20260925.htm",
+      "fetched_at": "2026-12-01T20:10:58.463016+00:00",
+      "raw_sha256": "5da242c2e9b4d24dcea265ddf500a31323ffd4b49602ea000ed2c30fa2b594d6",
+      "text_sha256": "c76995cbcacbbe8081d4867bb65a79f247c2af8a7576b6fb2bdf9177e9fcf4cc",
+      "text_chars": 124517,
+      "local_text_path": "corpora\\task_128\\text\\sec_UCTT_10-Q_2026-10-28_0.txt"
+    },
+    {
+      "doc_id": "sec_UCTT_10-Q_2026-08-04_1",
+      "cik": "0001275014",
+      "issuer": "Ultra Clean Holdings",
+      "form": "10-Q",
+      "filing_date": "2026-08-04",
+      "report_date": "2026-06-26",
+      "accession_number": "0001628280-26-052540",
+      "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026052540/uctt-20260626.htm",
+      "fetched_at": "2026-12-01T20:10:58.866827+00:00",
+      "raw_sha256": "466b3991aef3e4d3639b627bbf5179f46a7bf861d40368896e94bb6dcf560e42",
+      "text_sha256": "e87edb2cd0f10de1197eb1d247685f7eee2985a7d5457bc978f87b4added1d94",
+      "text_chars": 119652,
+      "local_text_path": "corpora\\task_128\\text\\sec_UCTT_10-Q_2026-08-04_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 127,
+  "chunks_sha256": "baea367cba6ae827dd10fbdef38cc9553d6fce9af899d73b4c48ea3e3654c6ec"
+}

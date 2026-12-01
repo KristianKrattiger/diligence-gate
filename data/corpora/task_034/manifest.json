@@ -1,0 +1,41 @@
+{
+  "dataset_id": 34,
+  "issuer_query": "Arrowhead",
+  "cik": "0000879407",
+  "ticker": "ARWR",
+  "docs": [
+    {
+      "doc_id": "sec_ARWR_10-K_2026-11-12_0",
+      "cik": "0000879407",
+      "issuer": "Arrowhead",
+      "form": "10-K",
+      "filing_date": "2026-11-12",
+      "report_date": "2026-09-30",
+      "accession_number": "0000879407-26-000078",
+      "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/arwr-20260930.htm",
+      "fetched_at": "2026-12-01T20:06:17.659148+00:00",
+      "raw_sha256": "328d0e8d39bc8ace26848487268e4c6ea229f531e944054de33efe137e573d1a",
+      "text_sha256": "6bc40b3214237a48a75e607fa4e6efad86b4483dd4ddcb25f5c59ee15368b83a",
+      "text_chars": 606040,
+      "local_text_path": "corpora\\task_034\\text\\sec_ARWR_10-K_2026-11-12_0.txt"
+    },
+    {
+      "doc_id": "sec_ARWR_10-Q_2026-08-04_1",
+      "cik": "0000879407",
+      "issuer": "Arrowhead",
+      "form": "10-Q",
+      "filing_date": "2026-08-04",
+      "report_date": "2026-06-30",
+      "accession_number": "0000879407-26-000057",
+      "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000057/arwr-20260630.htm",
+      "fetched_at": "2026-12-01T20:06:18.192099+00:00",
+      "raw_sha256": "c6206292421ec3764a60f921cb4d026199c569a106ff71451bd6806891e418f0",
+      "text_sha256": "99ab406dbcc383d6df9a5bae7c3fcd86b11c9248d8582b490c5b46784f9f963d",
+      "text_chars": 169415,
+      "local_text_path": "corpora\\task_034\\text\\sec_ARWR_10-Q_2026-08-04_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 401,
+  "chunks_sha256": "317b523447f16676f622c265b1440918a7ba32de604973b32bc60b2db869008b"
+}

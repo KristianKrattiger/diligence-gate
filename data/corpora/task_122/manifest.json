@@ -1,0 +1,41 @@
+{
+  "dataset_id": 122,
+  "issuer_query": "UiPath",
+  "cik": "0001734722",
+  "ticker": "PATH",
+  "docs": [
+    {
+      "doc_id": "sec_PATH_10-K_2024-03-27_0",
+      "cik": "0001734722",
+      "issuer": "UiPath",
+      "form": "10-K",
+      "filing_date": "2024-03-27",
+      "report_date": "2024-01-31",
+      "accession_number": "0001734722-24-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472224000011/path-20240131.htm",
+      "fetched_at": "2026-12-01T20:07:14.523420+00:00",
+      "raw_sha256": "43723dabd09a535584e8f09513baa17877b699e29060dffe7ff977bd1305f4b5",
+      "text_sha256": "7df3d2bb1e8605ff59a99126e2e9ad8803e4ccc326076ae77bff94465ab52a23",
+      "text_chars": 460285,
+      "local_text_path": "corpora\\task_122\\text\\sec_PATH_10-K_2024-03-27_0.txt"
+    },
+    {
+      "doc_id": "sec_PATH_10-Q_2024-12-09_1",
+      "cik": "0001734722",
+      "issuer": "UiPath",
+      "form": "10-Q",
+      "filing_date": "2024-12-09",
+      "report_date": "2024-10-31",
+      "accession_number": "0001734722-24-000059",
+      "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472224000059/path-20241031.htm",
+      "fetched_at": "2026-12-01T20:07:15.040053+00:00",
+      "raw_sha256": "7100a0f90cc31095ec08b31e8d4b06a7e6626ea558f2fa1ba905ddf70cb93f8d",
+      "text_sha256": "767116de5058327daaaeb1d00b111387059fc5ab9b4af2a40247d5a7b36df0a4",
+      "text_chars": 147877,
+      "local_text_path": "corpora\\task_122\\text\\sec_PATH_10-Q_2024-12-09_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 315,
+  "chunks_sha256": "1a44c90444a70f5029c6506b18899cc105013c8b1a1c84948be135d4ed1577c8"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset_id": 84,
+  "issuer_query": "Digital World Acquisition",
+  "cik": "0001849635",
+  "ticker": "DJT",
+  "docs": [
+    {
+      "doc_id": "sec_DJT_10-K_2025-02-14_0",
+      "cik": "0001849635",
+      "issuer": "Digital World Acquisition",
+      "form": "10-K",
+      "filing_date": "2025-02-14",
+      "report_date": "2024-12-31",
+      "accession_number": "0001140361-25-004822",
+      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000114036125004822/ef20039039_10k.htm",
+      "fetched_at": "2026-12-01T20:10:26.234809+00:00",
+      "raw_sha256": "8884e2a570e433ce202e708477401451eba9405a300e8ab9b991ec1e4d4f4d6d",
+      "text_sha256": "7694dc61104453b597787a7545d5ed18b74d6af276ed27ea288ef2dfd04f7e85",
+      "text_chars": 544251,
+      "local_text_path": "corpora\\task_084\\text\\sec_DJT_10-K_2025-02-14_0.txt"
+    },
+    {
+      "doc_id": "sec_DJT_10-Q_2024-11-05_1",
+      "cik": "0001849635",
+      "issuer": "Digital World Acquisition",
+      "form": "10-Q",
+      "filing_date": "2024-11-05",
+      "report_date": "2024-09-30",
+      "accession_number": "0001140361-24-045260",
+      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000114036124045260/ef20034529_10q.htm",
+      "fetched_at": "2026-12-01T20:10:27.166555+00:00",
+      "raw_sha256": "a53a224b05d491f9c2994d1f9a8cc970a902b10d17b60a2f88a21509f7ccb6db",
+      "text_sha256": "531e29e5527d13d37162bb6d2b01141ea97ede5626bad2e277e5dab21106be0a",
+      "text_chars": 244464,
+      "local_text_path": "corpora\\task_084\\text\\sec_DJT_10-Q_2024-11-05_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 421,
+  "chunks_sha256": "67bd10cbdda22f48d4359eb486f43a240dc41869351bf879027b81a578396b96"
+}

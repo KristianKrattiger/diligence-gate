@@ -1,0 +1,41 @@
+{
+  "dataset_id": 119,
+  "issuer_query": "Brookdale",
+  "cik": "0001332349",
+  "ticker": "BKD",
+  "docs": [
+    {
+      "doc_id": "sec_BKD_10-K_2024-02-21_0",
+      "cik": "0001332349",
+      "issuer": "Brookdale",
+      "form": "10-K",
+      "filing_date": "2024-02-21",
+      "report_date": "2023-12-31",
+      "accession_number": "0001332349-24-000041",
+      "url": "https://www.sec.gov/Archives/edgar/data/1332349/000133234924000041/bkd-20231231.htm",
+      "fetched_at": "2026-12-01T20:07:12.717268+00:00",
+      "raw_sha256": "4a215a74e94c630d7c9b542da920d9d734f9dab318f47d1992c7d1fb17bfeab6",
+      "text_sha256": "83aefe179cb5a7692a6a823c223d7d2c99b9919dfc98e57d2d933fbb40110d62",
+      "text_chars": 430446,
+      "local_text_path": "corpora\\task_119\\text\\sec_BKD_10-K_2024-02-21_0.txt"
+    },
+    {
+      "doc_id": "sec_BKD_10-Q_2023-11-07_1",
+      "cik": "0001332349",
+      "issuer": "Brookdale",
+      "form": "10-Q",
+      "filing_date": "2023-11-07",
+      "report_date": "2023-09-30",
+      "accession_number": "0001332349-23-000104",
+      "url": "https://www.sec.gov/Archives/edgar/data/1332349/000133234923000104/bkd-20230930.htm",
+      "fetched_at": "2026-12-01T20:07:13.268904+00:00",
+      "raw_sha256": "c96e9c0248529fb3417d01e54541f7cd42cf6ca5427b27138f7e2fb373b7eaf8",
+      "text_sha256": "fc085dce57877069a44e594cebb46652ffdb770a45cf3ab3dcced63038986973",
+      "text_chars": 158941,
+      "local_text_path": "corpora\\task_119\\text\\sec_BKD_10-Q_2023-11-07_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 307,
+  "chunks_sha256": "dfcb089a402e29242c0baa4c86fa5f21c7e3aeaf195d74c8b19379f095979238"
+}

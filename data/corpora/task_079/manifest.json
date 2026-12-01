@@ -1,0 +1,41 @@
+{
+  "dataset_id": 79,
+  "issuer_query": "Markel",
+  "cik": "0001096343",
+  "ticker": "MKL",
+  "docs": [
+    {
+      "doc_id": "sec_MKL_10-K_2024-02-23_0",
+      "cik": "0001096343",
+      "issuer": "Markel",
+      "form": "10-K",
+      "filing_date": "2024-02-23",
+      "report_date": "2023-12-31",
+      "accession_number": "0001096343-24-000025",
+      "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm",
+      "fetched_at": "2026-12-01T20:06:33.156495+00:00",
+      "raw_sha256": "fc686e1705d66d4e0ca4a95f1aad60f4f4b0cb8f7f68be439449e331418373df",
+      "text_sha256": "34fde7f0d3d14b6b9c42866a39fd2bf1cb2d512fc291f25aab74bf037bcacc1a",
+      "text_chars": 542076,
+      "local_text_path": "corpora\\task_079\\text\\sec_MKL_10-K_2024-02-23_0.txt"
+    },
+    {
+      "doc_id": "sec_MKL_10-Q_2023-11-01_1",
+      "cik": "0001096343",
+      "issuer": "Markel",
+      "form": "10-Q",
+      "filing_date": "2023-11-01",
+      "report_date": "2023-09-30",
+      "accession_number": "0001096343-23-000201",
+      "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634323000201/mkl-20230930.htm",
+      "fetched_at": "2026-12-01T20:06:34.018837+00:00",
+      "raw_sha256": "e9505dceee3d555c2c413c6a15eea984e18088ef0a29f7491be40b109aac47ab",
+      "text_sha256": "f93f1de839ea05be2955b7194ab6fae7c97ddaa294d4355bc3f505e97f70065f",
+      "text_chars": 207043,
+      "local_text_path": "corpora\\task_079\\text\\sec_MKL_10-Q_2023-11-01_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 390,
+  "chunks_sha256": "d65946042a5ac9fcc0d4a4f6fa0bd8e81ef78679b6c9c9c45e36b2cadea87b15"
+}

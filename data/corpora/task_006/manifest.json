@@ -1,0 +1,41 @@
+{
+  "dataset_id": 6,
+  "issuer_query": "Truist",
+  "cik": "0000092230",
+  "ticker": "TFC",
+  "docs": [
+    {
+      "doc_id": "sec_TFC_10-Q_2023-05-01_0",
+      "cik": "0000092230",
+      "issuer": "Truist",
+      "form": "10-Q",
+      "filing_date": "2023-05-01",
+      "report_date": "2023-03-31",
+      "accession_number": "0000092230-23-000047",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223023000047/tfc-20230331.htm",
+      "fetched_at": "2026-12-01T20:05:47.676345+00:00",
+      "raw_sha256": "c769e609e8b19b52bdc52511b4eaf108a73e5c3ec26a8dda47803a79d7987842",
+      "text_sha256": "8acf15bb9c4dabe9b6bb41b766f9021205de416a6f4fe81f5c7c3e420db8f439",
+      "text_chars": 228566,
+      "local_text_path": "corpora\\task_006\\text\\sec_TFC_10-Q_2023-05-01_0.txt"
+    },
+    {
+      "doc_id": "sec_TFC_10-Q_2022-05-05_1",
+      "cik": "0000092230",
+      "issuer": "Truist",
+      "form": "10-Q",
+      "filing_date": "2022-05-05",
+      "report_date": "2022-03-31",
+      "accession_number": "0000092230-22-000057",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223022000057/tfc-20220331.htm",
+      "fetched_at": "2026-12-01T20:05:49.027778+00:00",
+      "raw_sha256": "b503c4a180c1860c7c6aeda9ef1e71afea2351fc3d4722aa4627f3fd6980747f",
+      "text_sha256": "0ccc96ddac780a49dc72088203b44fbaa88a2c3c06cc686aa94b53ce7b43d2b1",
+      "text_chars": 216157,
+      "local_text_path": "corpora\\task_006\\text\\sec_TFC_10-Q_2022-05-05_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 226,
+  "chunks_sha256": "4d4f8e81fccc29b1b7199f5acc8b93ab075a50ca342645030f2573484e20325b"
+}

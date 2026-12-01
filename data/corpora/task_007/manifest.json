@@ -1,0 +1,41 @@
+{
+  "dataset_id": 7,
+  "issuer_query": "Citigroup",
+  "cik": "0000831001",
+  "ticker": "C",
+  "docs": [
+    {
+      "doc_id": "sec_C_10-K_2026-02-20_0",
+      "cik": "0000831001",
+      "issuer": "Citigroup",
+      "form": "10-K",
+      "filing_date": "2026-02-20",
+      "report_date": "2025-12-31",
+      "accession_number": "0000831001-26-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm",
+      "fetched_at": "2026-12-01T20:09:38.380757+00:00",
+      "raw_sha256": "0962eaabe3b3b92cb241c84f2ea34a525054a85e68815732bfe74f69931b8476",
+      "text_sha256": "464024c3ffeb6867a3edcab03f705dc3271a84bfb26fa0a4dd4a31152cceab51",
+      "text_chars": 1210897,
+      "local_text_path": "corpora\\task_007\\text\\sec_C_10-K_2026-02-20_0.txt"
+    },
+    {
+      "doc_id": "sec_C_10-Q_2025-11-06_1",
+      "cik": "0000831001",
+      "issuer": "Citigroup",
+      "form": "10-Q",
+      "filing_date": "2025-11-06",
+      "report_date": "2025-09-30",
+      "accession_number": "0000831001-25-000154",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100125000154/c-20250930.htm",
+      "fetched_at": "2026-12-01T20:09:43.449400+00:00",
+      "raw_sha256": "24d13cf62f22fe76c19e79b0b9b55877576017bc59efb42e6de62be95f4f30d0",
+      "text_sha256": "2670d3e6ca2e9bc27898f24b700dab0e23df99a80277407619d261a9077bd1fa",
+      "text_chars": 716555,
+      "local_text_path": "corpora\\task_007\\text\\sec_C_10-Q_2025-11-06_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 994,
+  "chunks_sha256": "a4a6cd30e3f68bfedde9b5b586ca26506aba4187c7c63e347597906b452674ff"
+}

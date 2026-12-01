@@ -1,0 +1,41 @@
+{
+  "dataset_id": 102,
+  "issuer_query": "Ready Capital",
+  "cik": "0001527590",
+  "ticker": "RC",
+  "docs": [
+    {
+      "doc_id": "sec_RC_10-K_2022-02-28_0",
+      "cik": "0001527590",
+      "issuer": "Ready Capital",
+      "form": "10-K",
+      "filing_date": "2022-02-28",
+      "report_date": "2021-12-31",
+      "accession_number": "0001558370-22-002392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527590/000155837022002392/rc-20211231x10k.htm",
+      "fetched_at": "2026-12-01T20:06:52.382333+00:00",
+      "raw_sha256": "195f3d7e541dd2b98597af695a4ded5aba4e71e23bc41d98f7c2143ccf1511cd",
+      "text_sha256": "646e57be2d7c89ad1e0ddddac115cc8032aeb21b76285f8df39b5a7a86729a38",
+      "text_chars": 829409,
+      "local_text_path": "corpora\\task_102\\text\\sec_RC_10-K_2022-02-28_0.txt"
+    },
+    {
+      "doc_id": "sec_RC_10-Q_2021-11-05_1",
+      "cik": "0001527590",
+      "issuer": "Ready Capital",
+      "form": "10-Q",
+      "filing_date": "2021-11-05",
+      "report_date": "2021-09-30",
+      "accession_number": "0001558370-21-014843",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527590/000155837021014843/rc-20210930x10q.htm",
+      "fetched_at": "2026-12-01T20:06:54.580941+00:00",
+      "raw_sha256": "d9d6e4e2635b83d1dbfc0987883e744ec41a8404e8ea72bd1b20bca8bbdea010",
+      "text_sha256": "82357a82d1567d59d8c1accc2a842439db0e1c0025c966b6b6ff6156a76d7e23",
+      "text_chars": 447453,
+      "local_text_path": "corpora\\task_102\\text\\sec_RC_10-Q_2021-11-05_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 676,
+  "chunks_sha256": "6bacd4c6b33a6705158c9da6549b98af526a14ff5859dea7b8b8fc56c6d63e4b"
+}

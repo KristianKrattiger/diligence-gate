@@ -1,0 +1,41 @@
+{
+  "dataset_id": 93,
+  "issuer_query": "New Residential",
+  "cik": "0001556593",
+  "ticker": "RITM",
+  "docs": [
+    {
+      "doc_id": "sec_RITM_10-Q_2020-07-27_0",
+      "cik": "0001556593",
+      "issuer": "New Residential",
+      "form": "10-Q",
+      "filing_date": "2020-07-27",
+      "report_date": "2020-06-30",
+      "accession_number": "0001556593-20-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1556593/000155659320000011/nrz-20200630.htm",
+      "fetched_at": "2026-12-01T20:10:33.284342+00:00",
+      "raw_sha256": "cb9c507e57b30ba955a07adaaa2fa4713e1cde7e454867ffae8283749b506701",
+      "text_sha256": "aa3f7966418c5205cc7e3fa461f53e6864814ca80c864ea217b1414b46eb6ce8",
+      "text_chars": 742616,
+      "local_text_path": "corpora\\task_093\\text\\sec_RITM_10-Q_2020-07-27_0.txt"
+    },
+    {
+      "doc_id": "sec_RITM_10-Q_2019-08-01_1",
+      "cik": "0001556593",
+      "issuer": "New Residential",
+      "form": "10-Q",
+      "filing_date": "2019-08-01",
+      "report_date": "2019-06-30",
+      "accession_number": "0001556593-19-000015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1556593/000155659319000015/nrz-2019630x10xq.htm",
+      "fetched_at": "2026-12-01T20:10:36.676758+00:00",
+      "raw_sha256": "6611e99dfa71bdedfd4b4f32f360a4da4a15ba1b3ea8d015a80c5d5167b33945",
+      "text_sha256": "e537299d1a39a22f36f51822144bea40bd295ffa924c7f80cf5ea0e82bc895f6",
+      "text_chars": 668578,
+      "local_text_path": "corpora\\task_093\\text\\sec_RITM_10-Q_2019-08-01_1.txt"
+    }
+  ],
+  "failures": [],
+  "chunk_count": 734,
+  "chunks_sha256": "df016ce7f76667ba6d6fe6bb4132f6688fff696c402fa02840eb7db2a19b1782"
+}
