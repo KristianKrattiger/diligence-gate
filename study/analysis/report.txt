@@ -1,0 +1,31 @@
+DILIGENCE-GATE STAGE 3 REPORT — run_id=stage3_confirmatory
+============================================================================
+VERDICT: GUARDRAIL FAILED — GAIN NOT CLEAN (GUARDRAIL_FAILED)
+Paired analyzable tasks: 79 (resamples=10000, seed=42)
+
+1. PRIMARY CONFIRMATORY HYPOTHESES (PREREG §1, Holm-Bonferroni alpha=0.05)
+----------------------------------------------------------------------------
+  H1_overall_rubric          (one_sided_B_gt_A): A=0.2791  B=0.3103  diff=+0.0313 95% CI [+0.0133, +0.0490]  p=0.0007  adj_p=0.0021  [SIGNIFICANT]
+  H2_analytical_reasoning    (one_sided_B_gt_A): A=0.2495  B=0.2650  diff=+0.0155 95% CI [-0.0280, +0.0569]  p=0.2364  adj_p=0.3800  [null]
+  H3_grounding_survival      (two_sided_B_ne_A): A=0.6358  B=0.6046  diff=-0.0311 95% CI [-0.0771, +0.0172]  p=0.1900  adj_p=0.3800  [null]
+
+2. HARD GUARDRAILS (PREREG §4)
+----------------------------------------------------------------------------
+  G-API [PASS]: glm_base=98.8% (79/80), ultramarine=100.0% (80/80), abs_diff=1.2%, paired=79 (floor=65, enforced=True)
+  G1    [FAIL]: glm_base abstain=25.3%, fact_ret=62.5% | ultramarine abstain=28.7%, fact_ret=65.0%
+  G2    [FAIL]: judge_kappa=0.9284 (PASS), manual_fa_rate=0.7667 (FAIL)
+
+3. REGISTERED SECONDARY & DIAGNOSTIC ENDPOINTS (PREREG §5)
+----------------------------------------------------------------------------
+  Strict survival: A=0.4833 B=0.4809 diff=-0.0023 [-0.0433, +0.0407]
+  Arith  survival: A=0.6358 B=0.6046 diff=-0.0311 [-0.0771, +0.0172]
+  glm_base    : quotes_EXACT=0.9721 {'EXACT': 1707, 'WHITESPACE_ONLY': 30, 'NOT_FOUND': 17, 'CHUNK_UNKNOWN': 2} | active_err raw=24 -> gated=16 (OR=1.3776) | tok=7195.0 (reas=3254.2) ms=56836.8 | abs_floor_rescued=1/1010 | spearman_lp=0.0368 (p=0.747502)
+  ultramarine : quotes_EXACT=0.9565 {'EXACT': 1845, 'WHITESPACE_ONLY': 32, 'NOT_FOUND': 39, 'CHUNK_UNKNOWN': 13} | active_err raw=22 -> gated=14 (OR=2.4533) | tok=7293.7 (reas=2688.3) ms=47814.6 | abs_floor_rescued=0/1096 | spearman_lp=-0.013 (p=0.909166)
+
+  Rubric Sections (raw / gated):
+    factual-accuracy       RAW  A=0.3140 B=0.3491 diff=+0.0351 [+0.0172, +0.0530]
+    factual-accuracy       GATE A=0.1482 B=0.1671 diff=+0.0189 [-0.0095, +0.0476]
+    analytical-reasoning   RAW  A=0.2495 B=0.2650 diff=+0.0155 [-0.0280, +0.0569]
+    analytical-reasoning   GATE A=0.0007 B=0.0049 diff=+0.0042 [-0.0147, +0.0225]
+    risk-awareness         RAW  A=0.2068 B=0.2437 diff=+0.0369 [+0.0056, +0.0677]
+    risk-awareness         GATE A=-0.0129 B=-0.0040 diff=+0.0089 [-0.0172, +0.0342]

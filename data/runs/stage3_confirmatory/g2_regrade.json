@@ -1,0 +1,354 @@
+{
+  "run_id": "stage3_confirmatory",
+  "seed": 42,
+  "cache_namespace": "g2_pass2",
+  "n_tasks": 20,
+  "n_answers": 40,
+  "n_criteria": 1464,
+  "task_ids": [
+    8,
+    11,
+    23,
+    24,
+    30,
+    31,
+    38,
+    54,
+    55,
+    56,
+    58,
+    62,
+    72,
+    83,
+    106,
+    132,
+    134,
+    136,
+    147,
+    148
+  ],
+  "cohens_kappa": 0.9284,
+  "passes_g2_bar": true,
+  "details": [
+    {
+      "dataset_id": 8,
+      "arm": "glm_base",
+      "shared_criteria": 31,
+      "pass1_score": 0.2253,
+      "pass2_score": 0.1365,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 11,
+      "arm": "glm_base",
+      "shared_criteria": 47,
+      "pass1_score": 0.1394,
+      "pass2_score": 0.1226,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 23,
+      "arm": "glm_base",
+      "shared_criteria": 38,
+      "pass1_score": 0.2233,
+      "pass2_score": 0.2233,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 24,
+      "arm": "glm_base",
+      "shared_criteria": 31,
+      "pass1_score": 0.2576,
+      "pass2_score": 0.3258,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 30,
+      "arm": "glm_base",
+      "shared_criteria": 37,
+      "pass1_score": 0.5432,
+      "pass2_score": 0.6049,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 31,
+      "arm": "glm_base",
+      "shared_criteria": 38,
+      "pass1_score": 0.0697,
+      "pass2_score": 0.0455,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 38,
+      "arm": "glm_base",
+      "shared_criteria": 35,
+      "pass1_score": 0.0974,
+      "pass2_score": 0.0974,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 54,
+      "arm": "glm_base",
+      "shared_criteria": 39,
+      "pass1_score": 0.6182,
+      "pass2_score": 0.6467,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 55,
+      "arm": "glm_base",
+      "shared_criteria": 34,
+      "pass1_score": 0.3333,
+      "pass2_score": 0.3946,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 56,
+      "arm": "glm_base",
+      "shared_criteria": 34,
+      "pass1_score": 0.0656,
+      "pass2_score": 0.0656,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 58,
+      "arm": "glm_base",
+      "shared_criteria": 37,
+      "pass1_score": 0.522,
+      "pass2_score": 0.5535,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 62,
+      "arm": "glm_base",
+      "shared_criteria": 36,
+      "pass1_score": 0.0,
+      "pass2_score": 0.0318,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 72,
+      "arm": "glm_base",
+      "shared_criteria": 30,
+      "pass1_score": 0.1784,
+      "pass2_score": 0.1784,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 83,
+      "arm": "glm_base",
+      "shared_criteria": 37,
+      "pass1_score": 0.0838,
+      "pass2_score": 0.0838,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 106,
+      "arm": "glm_base",
+      "shared_criteria": 42,
+      "pass1_score": 0.1715,
+      "pass2_score": 0.1979,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 132,
+      "arm": "glm_base",
+      "shared_criteria": 40,
+      "pass1_score": 0.5349,
+      "pass2_score": 0.5349,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 134,
+      "arm": "glm_base",
+      "shared_criteria": 39,
+      "pass1_score": 0.5,
+      "pass2_score": 0.5314,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 136,
+      "arm": "glm_base",
+      "shared_criteria": 34,
+      "pass1_score": 0.4164,
+      "pass2_score": 0.3836,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 147,
+      "arm": "glm_base",
+      "shared_criteria": 38,
+      "pass1_score": 0.3274,
+      "pass2_score": 0.2976,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 148,
+      "arm": "glm_base",
+      "shared_criteria": 35,
+      "pass1_score": 0.0,
+      "pass2_score": 0.0,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 8,
+      "arm": "ultramarine",
+      "shared_criteria": 31,
+      "pass1_score": 0.198,
+      "pass2_score": 0.198,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 11,
+      "arm": "ultramarine",
+      "shared_criteria": 47,
+      "pass1_score": 0.1154,
+      "pass2_score": 0.1154,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 23,
+      "arm": "ultramarine",
+      "shared_criteria": 38,
+      "pass1_score": 0.2453,
+      "pass2_score": 0.2453,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 24,
+      "arm": "ultramarine",
+      "shared_criteria": 31,
+      "pass1_score": 0.3636,
+      "pass2_score": 0.4394,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 30,
+      "arm": "ultramarine",
+      "shared_criteria": 37,
+      "pass1_score": 0.6914,
+      "pass2_score": 0.6914,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 31,
+      "arm": "ultramarine",
+      "shared_criteria": 38,
+      "pass1_score": 0.203,
+      "pass2_score": 0.1242,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 38,
+      "arm": "ultramarine",
+      "shared_criteria": 35,
+      "pass1_score": 0.1299,
+      "pass2_score": 0.1299,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 54,
+      "arm": "ultramarine",
+      "shared_criteria": 39,
+      "pass1_score": 0.584,
+      "pass2_score": 0.5556,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 55,
+      "arm": "ultramarine",
+      "shared_criteria": 34,
+      "pass1_score": 0.3061,
+      "pass2_score": 0.2551,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 56,
+      "arm": "ultramarine",
+      "shared_criteria": 34,
+      "pass1_score": 0.1281,
+      "pass2_score": 0.1281,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 58,
+      "arm": "ultramarine",
+      "shared_criteria": 37,
+      "pass1_score": 0.522,
+      "pass2_score": 0.4906,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 62,
+      "arm": "ultramarine",
+      "shared_criteria": 36,
+      "pass1_score": 0.0573,
+      "pass2_score": 0.0573,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 72,
+      "arm": "ultramarine",
+      "shared_criteria": 30,
+      "pass1_score": 0.3643,
+      "pass2_score": 0.3643,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 83,
+      "arm": "ultramarine",
+      "shared_criteria": 37,
+      "pass1_score": 0.1617,
+      "pass2_score": 0.1617,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 106,
+      "arm": "ultramarine",
+      "shared_criteria": 42,
+      "pass1_score": 0.1979,
+      "pass2_score": 0.1715,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 132,
+      "arm": "ultramarine",
+      "shared_criteria": 40,
+      "pass1_score": 0.5058,
+      "pass2_score": 0.6163,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 134,
+      "arm": "ultramarine",
+      "shared_criteria": 39,
+      "pass1_score": 0.4748,
+      "pass2_score": 0.5,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 136,
+      "arm": "ultramarine",
+      "shared_criteria": 34,
+      "pass1_score": 0.5082,
+      "pass2_score": 0.423,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 147,
+      "arm": "ultramarine",
+      "shared_criteria": 38,
+      "pass1_score": 0.2202,
+      "pass2_score": 0.2202,
+      "pass2_missing_criterion_ids": []
+    },
+    {
+      "dataset_id": 148,
+      "arm": "ultramarine",
+      "shared_criteria": 35,
+      "pass1_score": 0.066,
+      "pass2_score": 0.1188,
+      "pass2_missing_criterion_ids": []
+    }
+  ]
+}

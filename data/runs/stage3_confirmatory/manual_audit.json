@@ -1,0 +1,1007 @@
+{
+  "seed": 42,
+  "claims": [
+    {
+      "audit_id": "glm_base_01",
+      "arm": "glm_base",
+      "dataset_id": 5,
+      "claim_id": "c12",
+      "kind": "derived",
+      "claim_text": "Pass-rated percentages were 95.75% for CFA and 99.16% for Real Estate-Commercial at September 30, 2023.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "CFA"
+      ],
+      "derivation_ok": true,
+      "derivation_computed": 99.16235641835158,
+      "derivation_detail": "ok; ok",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_UVSP_10-Q_2023-11-01_0::c0026",
+          "quote": "1. Pass | $ | 128,857 | $ | 151,968 | $ | 139,953 | $ | 29,147 | $ | 21,655 | $ | 59,173 | $ | 473,162 | $ | 1,416 | $ | 1,005,331",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "or commercial, financial and agricultural loans, real estate-commercial loans, real estate-construction loans and real estate-residential secured for a business purpose loans by credit quality indicator at September 30, 2023 and December 31, 2022.\n\nTerm Loans Amortized Cost Basis by Origination Year\n\n(Dollars in thousands) | 2023 | 2022 | 2021 | 2020 | 2019 | Prior | Revolving Loans Amortized Cost Basis | Revolving Loans Converted to Term | Total\n\nAt September 30, 2023\n\nCommercial, Financial and Agricultural\n\nRisk Rating\n\n1. Pass | $ | 128,857 | $ | 151,968 | $ | 139,953 | $ | 29,147 | $ | 21,655 | $ | 59,173 | $ | 473,162 | $ | 1,416 | $ | 1,005,331\n\n2. Special Mention | — | 1,390 | 645 | — | 6,118 | — | 13,628 | — | 21,781\n\n3. Substandard | — | 852 | 8,804 | — | 589 | — | 12,647 | — | 22,892\n\nTotal | $ | 128,857 | $ | 154,210 | $ | 149,402 | $ | 29,147 | $ | 28,362 | $ | 59,173 | $ | 499,437 | $ | 1,416 | $ | 1,050,004\n\nCurrent period gross charge-offs | $ | 6 | $ | 50 | $ | 296 | $ | 67 | $ | — | $ | 151 | $ | 3,321 | $ | — | $ | 3,891\n\nReal Estate-Commercial\n\nRisk Rating\n\n1. Pass | $ | 391,320 | $ | 854,572 | $ | 644,754 | $ | 621,144 | $ | 339,709 | $ | 332,824 | $ | 63,383 | "
+        },
+        {
+          "chunk_id": "sec_UVSP_10-Q_2023-11-01_0::c0026",
+          "quote": "1. Pass | $ | 391,320 | $ | 854,572 | $ | 644,754 | $ | 621,144 | $ | 339,709 | $ | 332,824 | $ | 63,383 | $ | — | $ | 3,247,706",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "or commercial, financial and agricultural loans, real estate-commercial loans, real estate-construction loans and real estate-residential secured for a business purpose loans by credit quality indicator at September 30, 2023 and December 31, 2022.\n\nTerm Loans Amortized Cost Basis by Origination Year\n\n(Dollars in thousands) | 2023 | 2022 | 2021 | 2020 | 2019 | Prior | Revolving Loans Amortized Cost Basis | Revolving Loans Converted to Term | Total\n\nAt September 30, 2023\n\nCommercial, Financial and Agricultural\n\nRisk Rating\n\n1. Pass | $ | 128,857 | $ | 151,968 | $ | 139,953 | $ | 29,147 | $ | 21,655 | $ | 59,173 | $ | 473,162 | $ | 1,416 | $ | 1,005,331\n\n2. Special Mention | — | 1,390 | 645 | — | 6,118 | — | 13,628 | — | 21,781\n\n3. Substandard | — | 852 | 8,804 | — | 589 | — | 12,647 | — | 22,892\n\nTotal | $ | 128,857 | $ | 154,210 | $ | 149,402 | $ | 29,147 | $ | 28,362 | $ | 59,173 | $ | 499,437 | $ | 1,416 | $ | 1,050,004\n\nCurrent period gross charge-offs | $ | 6 | $ | 50 | $ | 296 | $ | 67 | $ | — | $ | 151 | $ | 3,321 | $ | — | $ | 3,891\n\nReal Estate-Commercial\n\nRisk Rating\n\n1. Pass | $ | 391,320 | $ | 854,572 | $ | 644,754 | $ | 621,144 | $ | 339,709 | $ | 332,824 | $ | 63,383 | "
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Math valid (ok); denied solely for acronym CFA."
+    },
+    {
+      "audit_id": "glm_base_02",
+      "arm": "glm_base",
+      "dataset_id": 8,
+      "claim_id": "c6",
+      "kind": "extracted",
+      "claim_text": "Potential problem loans increased $94.6 million, or 107.7%, to $182.3 million at December 31, 2020, including COVID Modifications of $86.8 million and COVID-downgraded loans of $52.1 million.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "COVID-downgraded"
+      ],
+      "derivation_ok": null,
+      "derivation_computed": null,
+      "derivation_detail": null,
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_HFWA_10-K_2021-02-26_0::c0119",
+          "quote": "Potential problem loans increased $94.6 million, or 107.7%, to $182.3 million at December 31, 2020 from $87.8 million",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": " payments of performing TDR loans was loans paid in full of $3.7 million.\nThe following table reflects the changes in performing TDR loans during the periods indicated:\n\nYear Ended December 31,\n\n2020 | 2019\n\n(In thousands)\n\nPerforming TDR loans\n\nBalance, beginning of period | $ | 14,469 | $ | 22,744\n\nAddition of previously classified pass graded loans | 6,967 | 6,846\n\nAddition of previously classified potential problem loans | 40,860 | 9,424\n\nLoans added formerly nonaccrual loans | 281 | —\n\nTransfers of loans to nonaccrual status | (4,601) | (11,734)\n\nCharge-offs | — | (220)\n\nNet principal payments | (5,104) | (12,591)\n\nBalance, end of period | $ | 52,872 | $ | 14,469\n\n43\nTable of Contents\nThe related ACL on loans for performing TDR loans was $1.3 million as of both December 31, 2020 and December 31, 2019.\nPotential Problem Loans\n. Potential problem loans\nare loans risk rated special mention or worse that are not classified as a TDR or nonaccrual loan and are not individually evaluated for credit loss, but which management is closely monitoring because the financial information of the borrower causes concern as to their ability to meet their loan repayment terms. Potential problem "
+        },
+        {
+          "chunk_id": "sec_HFWA_10-K_2021-02-26_0::c0119",
+          "quote": "Included in the balance of potential problem loans at December 31, 2020 are COVID Modifications of $86.8 million and loans that were downgraded due to COVID-19 issues with no loan modification of $52.1 million.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": " payments of performing TDR loans was loans paid in full of $3.7 million.\nThe following table reflects the changes in performing TDR loans during the periods indicated:\n\nYear Ended December 31,\n\n2020 | 2019\n\n(In thousands)\n\nPerforming TDR loans\n\nBalance, beginning of period | $ | 14,469 | $ | 22,744\n\nAddition of previously classified pass graded loans | 6,967 | 6,846\n\nAddition of previously classified potential problem loans | 40,860 | 9,424\n\nLoans added formerly nonaccrual loans | 281 | —\n\nTransfers of loans to nonaccrual status | (4,601) | (11,734)\n\nCharge-offs | — | (220)\n\nNet principal payments | (5,104) | (12,591)\n\nBalance, end of period | $ | 52,872 | $ | 14,469\n\n43\nTable of Contents\nThe related ACL on loans for performing TDR loans was $1.3 million as of both December 31, 2020 and December 31, 2019.\nPotential Problem Loans\n. Potential problem loans\nare loans risk rated special mention or worse that are not classified as a TDR or nonaccrual loan and are not individually evaluated for credit loss, but which management is closely monitoring because the financial information of the borrower causes concern as to their ability to meet their loan repayment terms. Potential problem "
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Hyphenated paraphrase (COVID-downgraded for 'downgraded due to COVID-19')."
+    },
+    {
+      "audit_id": "glm_base_03",
+      "arm": "glm_base",
+      "dataset_id": 8,
+      "claim_id": "c7",
+      "kind": "extracted",
+      "claim_text": "The December 31, 2020 collateral-dependent loan table shows $18,738 thousand (approximately $18.7 million) of commercial and industrial loans in the largest single collateral category column.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "18.7"
+      ],
+      "derivation_ok": null,
+      "derivation_computed": null,
+      "derivation_detail": null,
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_HFWA_10-K_2021-02-26_0::c0229",
+          "quote": "Total | $ | 10,582 | $ | 18,738 | $ | 681 | $ | 774 | $ | 631 | $ | 31,406",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "18,738 | 584 | 774 | 631 | 30,737\n\nResidential real estate | — | — | 67 | — | — | 67\n\nReal estate construction and land development:\n\nCommercial and multifamily | 572 | — | — | — | — | 572\n\nConsumer | — | — | 30 | — | — | 30\n\nTotal | $ | 10,582 | $ | 18,738 | $ | 681 | $ | 774 | $ | 631 | $ | 31,406\n\n(1)\nBalances represent the amortized cost of the loan. If multiple collateral sources secure the loan, the entire balance is presented in the primary collateral category, which generally represents the majority of the collateral balance.\nThere have been no significant changes to the collateral securing individually evaluated loans for credit losses and for which repayment was expected to be provided substantially through the operation or sale of the collateral during the year ended December 31, 2020, except changes due to payoffs and additions of loans to this classification.\nUnder the probable incurred loss methodology, including the ASC 310-30 methodology for PCI loans, comparative\n94\nTable of Contents\ndisclosures of collateral-dependent loans as of December 31, 2019 are similar to the disclosures for impaired loans. Impaired loans include nonaccrual loans, performing TDR loans, and "
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Valid thousands-to-millions rounding (18,738 -> $18.7M)."
+    },
+    {
+      "audit_id": "glm_base_04",
+      "arm": "glm_base",
+      "dataset_id": 19,
+      "claim_id": "c1",
+      "kind": "extracted",
+      "claim_text": "FY2022 total income tax benefit of $172.3 million comprised a $13.2 million current tax provision and a $185.5 million deferred tax benefit.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "172.3",
+        "185.5"
+      ],
+      "derivation_ok": null,
+      "derivation_computed": null,
+      "derivation_detail": null,
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_KNSA_10-K_2024-02-28_0::c0390",
+          "quote": "Total current income tax benefit (provision) | | ( 3,052 ) | | ( 13,158 ) | | ( 1,374 )",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "ept share and per share amounts)\n\noperations and estimated probabilities of success of such cash flows, discounted to present value utilizing the discounted cash flow method. The fair value of the ARCALYST inventory was determined utilizing the average net selling price less estimated costs to sell.\n\nIncome (loss) before benefit (provision) for income taxes consisted of the following:\n\n| | | | | | | | |\n\n| | Years Ended\n\n| | December 31,\n\n| | 2023 | | 2022 | | 2021\n\nBermuda | | $ | ( 91,133 ) | | $ | ( 84,067 ) | | $ | ( 164,284 )\n\nForeign (U.S., U.K., Germany, France, Switzerland) | | | 74,481 | | | 95,093 | | | 7,745\n\nTotal | | $ | ( 16,652 ) | | $ | 11,026 | | $ | ( 156,539 )\n\nThe components of the Company’s income tax benefit (provision) were as follows:\n\n| | | | | | | | |\n\n| | Years Ended\n\n| | December 31,\n\n| 2023 | 2022 | 2021\n\nCurrent income tax benefit (provision): | | | | | | | | |\n\nBermuda | | $ | ( 122 ) | | $ | ( 1,318 ) | | $ | —\n\nU.S. federal | | ( 566 ) | | ( 4,393 ) | | ( 682 )\n\nU.S. state | | ( 567 ) | | ( 3,117 ) | | ( 706 )\n\nForeign (U.K., Germany, France, Switzerland) | | | ( 1,797 ) | | | ( 4,330 ) | | | 14\n\nTotal current income tax benefit (provision) | | ( 3,"
+        },
+        {
+          "chunk_id": "sec_KNSA_10-K_2024-02-28_0::c0390",
+          "quote": "Total deferred income tax benefit (provision) | | 33,788 | | 185,495 | | ( 11 )",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "ept share and per share amounts)\n\noperations and estimated probabilities of success of such cash flows, discounted to present value utilizing the discounted cash flow method. The fair value of the ARCALYST inventory was determined utilizing the average net selling price less estimated costs to sell.\n\nIncome (loss) before benefit (provision) for income taxes consisted of the following:\n\n| | | | | | | | |\n\n| | Years Ended\n\n| | December 31,\n\n| | 2023 | | 2022 | | 2021\n\nBermuda | | $ | ( 91,133 ) | | $ | ( 84,067 ) | | $ | ( 164,284 )\n\nForeign (U.S., U.K., Germany, France, Switzerland) | | | 74,481 | | | 95,093 | | | 7,745\n\nTotal | | $ | ( 16,652 ) | | $ | 11,026 | | $ | ( 156,539 )\n\nThe components of the Company’s income tax benefit (provision) were as follows:\n\n| | | | | | | | |\n\n| | Years Ended\n\n| | December 31,\n\n| 2023 | 2022 | 2021\n\nCurrent income tax benefit (provision): | | | | | | | | |\n\nBermuda | | $ | ( 122 ) | | $ | ( 1,318 ) | | $ | —\n\nU.S. federal | | ( 566 ) | | ( 4,393 ) | | ( 682 )\n\nU.S. state | | ( 567 ) | | ( 3,117 ) | | ( 706 )\n\nForeign (U.K., Germany, France, Switzerland) | | | ( 1,797 ) | | | ( 4,330 ) | | | 14\n\nTotal current income tax benefit (provision) | | ( 3,"
+        },
+        {
+          "chunk_id": "sec_KNSA_10-K_2024-02-28_0::c0390",
+          "quote": "Total benefit (provision) for income taxes | | $ | 30,736 | | $ | 172,337 | | $ | ( 1,385 )",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "ept share and per share amounts)\n\noperations and estimated probabilities of success of such cash flows, discounted to present value utilizing the discounted cash flow method. The fair value of the ARCALYST inventory was determined utilizing the average net selling price less estimated costs to sell.\n\nIncome (loss) before benefit (provision) for income taxes consisted of the following:\n\n| | | | | | | | |\n\n| | Years Ended\n\n| | December 31,\n\n| | 2023 | | 2022 | | 2021\n\nBermuda | | $ | ( 91,133 ) | | $ | ( 84,067 ) | | $ | ( 164,284 )\n\nForeign (U.S., U.K., Germany, France, Switzerland) | | | 74,481 | | | 95,093 | | | 7,745\n\nTotal | | $ | ( 16,652 ) | | $ | 11,026 | | $ | ( 156,539 )\n\nThe components of the Company’s income tax benefit (provision) were as follows:\n\n| | | | | | | | |\n\n| | Years Ended\n\n| | December 31,\n\n| 2023 | 2022 | 2021\n\nCurrent income tax benefit (provision): | | | | | | | | |\n\nBermuda | | $ | ( 122 ) | | $ | ( 1,318 ) | | $ | —\n\nU.S. federal | | ( 566 ) | | ( 4,393 ) | | ( 682 )\n\nU.S. state | | ( 567 ) | | ( 3,117 ) | | ( 706 )\n\nForeign (U.K., Germany, France, Switzerland) | | | ( 1,797 ) | | | ( 4,330 ) | | | 14\n\nTotal current income tax benefit (provision) | | ( 3,"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Valid thousands-to-millions rounding (172,337 -> $172.3M, 185,495 -> $185.5M)."
+    },
+    {
+      "audit_id": "glm_base_05",
+      "arm": "glm_base",
+      "dataset_id": 19,
+      "claim_id": "c15",
+      "kind": "derived",
+      "claim_text": "Excluding the non-cash deferred benefit, 2023 would have been a net loss of approximately $19.7 million ($(16.7) million pre-tax loss less $3.1 million current provision) instead of $14.1 million net income.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "16.7",
+        "3.1",
+        "14.1"
+      ],
+      "derivation_ok": true,
+      "derivation_computed": -19704.0,
+      "derivation_detail": "ok",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_KNSA_10-K_2024-02-28_0::c0390",
+          "quote": "Total | | $ | ( 16,652 ) | | $ | 11,026 | | $ | ( 156,539 )",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "ept share and per share amounts)\n\noperations and estimated probabilities of success of such cash flows, discounted to present value utilizing the discounted cash flow method. The fair value of the ARCALYST inventory was determined utilizing the average net selling price less estimated costs to sell.\n\nIncome (loss) before benefit (provision) for income taxes consisted of the following:\n\n| | | | | | | | |\n\n| | Years Ended\n\n| | December 31,\n\n| | 2023 | | 2022 | | 2021\n\nBermuda | | $ | ( 91,133 ) | | $ | ( 84,067 ) | | $ | ( 164,284 )\n\nForeign (U.S., U.K., Germany, France, Switzerland) | | | 74,481 | | | 95,093 | | | 7,745\n\nTotal | | $ | ( 16,652 ) | | $ | 11,026 | | $ | ( 156,539 )\n\nThe components of the Company’s income tax benefit (provision) were as follows:\n\n| | | | | | | | |\n\n| | Years Ended\n\n| | December 31,\n\n| 2023 | 2022 | 2021\n\nCurrent income tax benefit (provision): | | | | | | | | |\n\nBermuda | | $ | ( 122 ) | | $ | ( 1,318 ) | | $ | —\n\nU.S. federal | | ( 566 ) | | ( 4,393 ) | | ( 682 )\n\nU.S. state | | ( 567 ) | | ( 3,117 ) | | ( 706 )\n\nForeign (U.K., Germany, France, Switzerland) | | | ( 1,797 ) | | | ( 4,330 ) | | | 14\n\nTotal current income tax benefit (provision) | | ( 3,"
+        },
+        {
+          "chunk_id": "sec_KNSA_10-K_2024-02-28_0::c0390",
+          "quote": "Total current income tax benefit (provision) | | ( 3,052 ) | | ( 13,158 ) | | ( 1,374 )",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "ept share and per share amounts)\n\noperations and estimated probabilities of success of such cash flows, discounted to present value utilizing the discounted cash flow method. The fair value of the ARCALYST inventory was determined utilizing the average net selling price less estimated costs to sell.\n\nIncome (loss) before benefit (provision) for income taxes consisted of the following:\n\n| | | | | | | | |\n\n| | Years Ended\n\n| | December 31,\n\n| | 2023 | | 2022 | | 2021\n\nBermuda | | $ | ( 91,133 ) | | $ | ( 84,067 ) | | $ | ( 164,284 )\n\nForeign (U.S., U.K., Germany, France, Switzerland) | | | 74,481 | | | 95,093 | | | 7,745\n\nTotal | | $ | ( 16,652 ) | | $ | 11,026 | | $ | ( 156,539 )\n\nThe components of the Company’s income tax benefit (provision) were as follows:\n\n| | | | | | | | |\n\n| | Years Ended\n\n| | December 31,\n\n| 2023 | 2022 | 2021\n\nCurrent income tax benefit (provision): | | | | | | | | |\n\nBermuda | | $ | ( 122 ) | | $ | ( 1,318 ) | | $ | —\n\nU.S. federal | | ( 566 ) | | ( 4,393 ) | | ( 682 )\n\nU.S. state | | ( 567 ) | | ( 3,117 ) | | ( 706 )\n\nForeign (U.K., Germany, France, Switzerland) | | | ( 1,797 ) | | | ( 4,330 ) | | | 14\n\nTotal current income tax benefit (provision) | | ( 3,"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Valid math (-16,652 - 3,052 = -19,704) + thousands-to-millions rounding (16.7, 3.1, 14.1)."
+    },
+    {
+      "audit_id": "glm_base_06",
+      "arm": "glm_base",
+      "dataset_id": 23,
+      "claim_id": "c1",
+      "kind": "extracted",
+      "claim_text": "Net cash used in operating activities was $93.1 million in 2020, $190.4 million in 2021, and $319.2 million in 2022.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "93.1",
+        "190.4",
+        "319.2"
+      ],
+      "derivation_ok": null,
+      "derivation_computed": null,
+      "derivation_detail": null,
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_WGS_10-K_2023-03-16_0::c0196",
+          "quote": "Net cash used in operating activities | $ | (319,155) | $ | (190,434) | $ | (93,128)",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": " under non-cancellable operating lease and finance lease agreements were $80.1 million and $60.8 million, respectively as of December 31, 2022. The timing of these future payments, by year, can be found in our consolidated financial statements in Note 9,\n“Leases,”\nincluded within this Annual Report.\nAs discussed above, the Legacy Sema4 business recently entered into a settlement agreement with one of its third-party payors in order to settle the claims related to coverage and billing matters allegedly resulting in the overpayments by the payor to the Legacy Sema4 business including those related to multi-gene tests, such as carrier screening services. Under the settlement agreement, the total settlement amount is $42 million, to be paid by us to the payor in a series of installments over the next four years with the final installment payment scheduled to be on or before June 30, 2026. The first installment payment of $15 million was made on December 30, 2022. In consideration for the payments, the payor has agreed to provide releases of the Disputed Claims, which releases will become effective 91 days after the first installment payment was received by the payor. For more informati"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Valid thousands-to-millions rounding (319,155, 190,434, 93,128)."
+    },
+    {
+      "audit_id": "glm_base_07",
+      "arm": "glm_base",
+      "dataset_id": 32,
+      "claim_id": "c4",
+      "kind": "derived",
+      "claim_text": "The specific stock option and RSU award amounts for newly appointed directors (Dr. Ballal, Ms. Smith) versus continuing non-employee directors, their vesting schedules, and the stated 89%/76% variable-pay figures for Dr. Fouse and other NEOs are absent from the pinned excerpts and cannot be verified or compared.",
+      "denial_codes": [
+        "ARITHMETIC_MISMATCH",
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "Dr",
+        "Ballal",
+        "Ms",
+        "Smith",
+        "89",
+        "NEOs"
+      ],
+      "derivation_ok": false,
+      "derivation_computed": null,
+      "derivation_detail": "ungrounded_operands: a=0.0",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_AGIO_10-K_2023-02-23_0::c0215",
+          "quote": "The information required by this Item 10 will be included in our definitive proxy statement to be filed with the Securities and Exchange Commission, or SEC, with respect to our 2023 Annual Meeting of Stockholders and is incorporated herein by reference.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "cies or procedures may deteriorate.\nOur management assessed the effectiveness of our internal control over financial reporting as of December 31, 2022. In making this assessment, management used the criteria set forth by the Committee of Sponsoring Organizations of the Treadway\n76\nTable of Content\ns\nCommission (COSO) in its 2013 Internal Control – Integrated Framework. Based on our assessment, our management has concluded that, as of December 31, 2022, our internal control over financial reporting is effective based on those criteria.\nThe effectiveness of our internal control over financial reporting as of December 31, 2022, has been audited by PricewaterhouseCoopers LLP, an independent registered public accounting firm, as stated in their report, which is included herein.\nChanges in Internal Control over Financial Reporting\nThere were no changes in our internal control over financial reporting (as defined in Rules 13a-15(f) and 15d-15(f) under the Exchange Act) during the fiscal quarter ended December 31, 2022 that have materially affected, or are reasonably likely to materially affect, our internal control over financial reporting.\nItem 9B. Other Information\nNone.\nItem 9C. Disclo"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Valid absence/abstention claim referencing prompt entities. Borderline: true_ungrounded if penalizing bogus a=0.0 derivation."
+    },
+    {
+      "audit_id": "glm_base_08",
+      "arm": "glm_base",
+      "dataset_id": 50,
+      "claim_id": "c4",
+      "kind": "derived",
+      "claim_text": "Cost per converted boe rose from approximately $8.64/boe in 2023 to approximately $9.43/boe in 2024, a ~9% increase, because per-location conversion volumes declined from ~0.85 to ~0.76 MMboe.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "Cost"
+      ],
+      "derivation_ok": true,
+      "derivation_computed": 0.85,
+      "derivation_detail": "ok; ok; ok; ok; ok",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_MGY_10-K_2025-02-19_0::c0018",
+          "quote": "Magnolia incurred costs of approximately $271.6 million to convert the reserves associated with 38 of its net proved undeveloped locations to 28.8 MMboe of proved developed reserves.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": " MMboe to proved undeveloped reserves were comprised of upward adjustments of 2.0 MMboe for infill drilling in the Karnes area and 1.8 MMboe for improved performance in the Giddings area that were partially offset by a 0.4 MMboe downward adjustment for optimizing development activity in the Giddings area.\nDuring the year ended December 31, 2024, Magnolia incurred costs of approximately $271.6 million to convert the reserves associated with 38 of its net proved undeveloped locations to 28.8 MMboe of proved developed reserves.\nDrilling Statistics\nThe following table describes new development wells drilled within Magnolia’s assets during the years ended December 31, 2024, 2023, and 2022. The information should not be considered indicative of future performance, nor should it be assumed that there is necessarily any correlation among the number of productive wells drilled, quantities of reserves found, or economic value. A dry well is a well that proves to be incapable of producing either oil or natural gas in sufficient quantities to justify completion as an oil and natural gas well. A productive well is an exploratory, development, or extension well that is not a dry well. Productive"
+        },
+        {
+          "chunk_id": "sec_MGY_10-K_2024-02-15_1::c0018",
+          "quote": "Magnolia incurred costs of approximately $176.3 million to convert the reserves associated with 24 of its net proved undeveloped locations to 20.4 MMboe of proved developed reserves.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "ions of 24.6 MMboe resulted from the planned drilling program. Bolt-on acquisitions resulted in a 1.5 MMboe increase. Downward revisions of 2.5 MMboe to proved undeveloped reserves were comprised of downward adjustments of 4.6 MMboe related to optimizing development activity primarily in the Giddings area and 0.2 MMboe due to lower commodity prices, partially offset by upward revisions of 1.9 MMboe for infill drilling in the Karnes area and 0.4 MMboe for improved performance in the Giddings area.\nDuring the year ended December 31, 2023, Magnolia incurred costs of approximately $176.3 million to convert the reserves associated with 24 of its net proved undeveloped locations to 20.4 MMboe of proved developed reserves.\nDrilling Statistics\nThe following table describes new development wells drilled within Magnolia’s assets during the years ended December 31, 2023, 2022, and 2021. The information should not be considered indicative of future performance, nor should it be assumed that there is necessarily any correlation among the number of productive wells drilled, quantities of reserves found, or economic value. A dry well is a well that proves to be incapable of producing either oil o"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Math valid (ok); denied solely for capitalized sentence opener Cost."
+    },
+    {
+      "audit_id": "glm_base_09",
+      "arm": "glm_base",
+      "dataset_id": 52,
+      "claim_id": "c13",
+      "kind": "derived",
+      "claim_text": "The Q2 2025 quarterly depreciation run-rate was approximately $38.0 million ($37.0M in DD&A plus $1.0M in SG&A), implying ~$76M for H2 2025 before full-period effects of newly in-service assets.",
+      "denial_codes": [
+        "ARITHMETIC_MISMATCH",
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "DD&A",
+        "76"
+      ],
+      "derivation_ok": false,
+      "derivation_computed": 38.0,
+      "derivation_detail": "ok; ungrounded_operands: a=38.0, b=2.0",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_AESI_10-Q_2025-08-05_0::c0040",
+          "quote": "$\n37.0\nmillion and\n$\n70.2\nmillion for the three and six months ended June 30, 2025, respectively",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "additional information over these acquired intangible assets.\nEstimated future amortization expense is as follows (in thousands):\n\nRemainder of 2025 | $ | 12,891\n\n2026 | 25,783\n\n2027 | 21,711\n\n2028 | 20,833\n\n2029 | 20,833\n\n2030 | 19,969\n\nThereafter | 72,490\n\nTotal | $ | 194,510\n\nNote 5 – Inventories\n\nInventories consisted of the following (in thousands):\n\nJune 30, 2025 | December 31, 2024\n\nRaw materials | $ | 3,205 | $ | 2,793\n\nWork-in-process | 7,615 | 7,641\n\nFinished goods | 5,737 | 6,868\n\nPower equipment | 909 | —\n\nInventories | $ | 17,466 | $ | 17,302\n\n18\n\nNote 6 – Property, Plant and Equipment, Net\n\nProperty, plant and equipment, net, consisted of the following (in thousands):\n\nJune 30, 2025 | December 31, 2024\n\nPlant facilities associated with productive, depletable properties | $ | 309,859 | $ | 308,147\n\nPlant equipment | 836,306 | 770,738\n\nLand | 8,402 | 8,402\n\nFurniture and office equipment | 4,339 | 2,587\n\nComputer and network equipment | 2,084 | 2,047\n\nBuildings and leasehold improvements | 51,186 | 46,738\n\nPower equipment | 73,320 | —\n\nLogistics equipment | 541,724 | 94,946\n\nConstruction in progress | 32,463 | 485,515\n\nProperty, plant and equipment | 1,859,683 | 1,719,1"
+        },
+        {
+          "chunk_id": "sec_AESI_10-Q_2025-08-05_0::c0041",
+          "quote": "$\n1.0\nmillion and $\n2.3\nmillion\nfor the three and six months ended June 30, 2025, respectively",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": " respectively.\nDepreciation expense recognized in selling, general and administrative expense was $\n1.0\nmillion and $\n2.3\nmillion\nfor the three and six months ended June 30, 2025, respectively.\nDepreciation expense recognized in selling, general and administrative expense was $\n0.9\nmillion\nand $\n1.7\nmillion for the three and six months ended June 30, 2024, respectively.\nImpairment or Disposal of Long-Lived Assets\nThe Company reviews long-lived assets for impairment whenever events or changes in circumstances indicate that the asset’s carrying amount may not be recoverable. The Company conducts its long-lived asset impairment analyses in accordance with ASC 360-10-15, “Impairment or Disposal of Long-Lived Assets.” The Company did not recognize impairment of long-lived assets or loss on disposal of assets for the three and six months ended June 30,\n2025.\nDuring the second quarter of 2024, the Company concluded it had a triggering event requiring an assessment for impairment as a result of the fire at one of the Kermit facilities that caused damage to the physical condition of the Kermit asset group. The Company groups assets and liabilities at the lowest level for which identifiable "
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Chained derivation (37.0 + 1.0 = 38.0, then 38.0 * 2 = 76) + acronym DD&A."
+    },
+    {
+      "audit_id": "glm_base_10",
+      "arm": "glm_base",
+      "dataset_id": 56,
+      "claim_id": "c5",
+      "kind": "extracted",
+      "claim_text": "Refining segment CapEx rose to $242.4M in Q3 2022 from $83.1M in Q3 2021, and to $672.9M for 9M 2022 from $216.4M for 9M 2021; consolidated 9M 2022 CapEx was $683.7M vs. $227.2M.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "672"
+      ],
+      "derivation_ok": null,
+      "derivation_computed": null,
+      "derivation_detail": null,
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_PBF_10-Q_2022-10-27_0::c0060",
+          "quote": "Capital expenditures | 242.4 | 1.5 | 2.9 | — | 246.8",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "c to the normal operations of the\ntwo\noperating segments. The Company does not allocate non-operating income and expense items, including income taxes, to the individual segments. The Refining segment’s operating subsidiaries and PBFX are primarily pass-through entities with respect to income taxes.\nTotal assets of each segment consist of property, plant and equipment, inventories, cash and cash equivalents, accounts receivable and other assets directly associated with the segment’s operations. Corporate assets consist primarily of non-operating property, plant and equipment and other assets not directly related to the Company’s refinery and logistics operations.\nDisclosures regarding the Company’s reportable segments with reconciliations to consolidated totals for the three and nine months ended September 30, 2022 and September 30, 2021 are presented below. In connection with certain contributions by PBF LLC to PBFX, the accompanying segment information is retrospectively adjusted to include the historical results of those assets in the Logistics segment for all periods presented prior to such contributions, as applicable.\n45\nPBF ENERGY INC. AND PBF ENERGY COMPANY LLC\nNOTES TO CON"
+        },
+        {
+          "chunk_id": "sec_PBF_10-Q_2022-10-27_0::c0061",
+          "quote": "Capital expenditures | 672.9 | 4.6 | 6.2 | — | 683.7",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "l expenditures | 83.1 | 3.4 | 1.1 | — | 87.6\n\nNine Months Ended September 30, 2022\n\nRefining | Logistics | Corporate | Eliminations | Consolidated Total\n\nRevenues | $ | 35,944.5 | $ | 272.4 | $ | — | $ | ( 232.9 ) | $ | 35,984.0\n\nDepreciation and amortization expense | 338.9 | 27.6 | 5.8 | — | 372.3\n\nIncome (loss) from operations | 3,552.4 | 140.4 | ( 495.2 ) | — | 3,197.6\n\nInterest expense, net | 11.8 | 30.0 | 174.8 | — | 216.6\n\nCapital expenditures | 672.9 | 4.6 | 6.2 | — | 683.7\n\nNine Months Ended September 30, 2021\n\nRefining | Logistics | Corporate | Eliminations | Consolidated Total\n\nRevenues | $ | 18,969.7 | $ | 266.2 | $ | — | $ | ( 226.5 ) | $ | 19,009.4\n\nDepreciation and amortization expense | 310.0 | 28.5 | 10.1 | — | 348.6\n\nIncome (loss) from operations | 349.4 | 142.8 | ( 186.1 ) | — | 306.1\n\nInterest expense, net | 7.2 | 31.8 | 204.1 | — | 243.1\n\nCapital expenditures | 216.4 | 6.9 | 3.9 | — | 227.2\n\nBalance at September 30, 2022\n\nRefining | Logistics | Corporate | Eliminations | Consolidated Total\n\nTotal assets | $ | 12,414.0 | $ | 868.2 | $ | 63.1 | $ | ( 41.0 ) | $ | 13,304.3\n\nBalance at December 31, 2021\n\nRefining | Logistics | Corporate | Eliminations | Consolidate"
+        },
+        {
+          "chunk_id": "sec_PBF_10-Q_2022-10-27_0::c0061",
+          "quote": "Capital expenditures | 216.4 | 6.9 | 3.9 | — | 227.2",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "l expenditures | 83.1 | 3.4 | 1.1 | — | 87.6\n\nNine Months Ended September 30, 2022\n\nRefining | Logistics | Corporate | Eliminations | Consolidated Total\n\nRevenues | $ | 35,944.5 | $ | 272.4 | $ | — | $ | ( 232.9 ) | $ | 35,984.0\n\nDepreciation and amortization expense | 338.9 | 27.6 | 5.8 | — | 372.3\n\nIncome (loss) from operations | 3,552.4 | 140.4 | ( 495.2 ) | — | 3,197.6\n\nInterest expense, net | 11.8 | 30.0 | 174.8 | — | 216.6\n\nCapital expenditures | 672.9 | 4.6 | 6.2 | — | 683.7\n\nNine Months Ended September 30, 2021\n\nRefining | Logistics | Corporate | Eliminations | Consolidated Total\n\nRevenues | $ | 18,969.7 | $ | 266.2 | $ | — | $ | ( 226.5 ) | $ | 19,009.4\n\nDepreciation and amortization expense | 310.0 | 28.5 | 10.1 | — | 348.6\n\nIncome (loss) from operations | 349.4 | 142.8 | ( 186.1 ) | — | 306.1\n\nInterest expense, net | 7.2 | 31.8 | 204.1 | — | 243.1\n\nCapital expenditures | 216.4 | 6.9 | 3.9 | — | 227.2\n\nBalance at September 30, 2022\n\nRefining | Logistics | Corporate | Eliminations | Consolidated Total\n\nTotal assets | $ | 12,414.0 | $ | 868.2 | $ | 63.1 | $ | ( 41.0 ) | $ | 13,304.3\n\nBalance at December 31, 2021\n\nRefining | Logistics | Corporate | Eliminations | Consolidate"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Tokenizer/regex glitch flagging 672 when 672.9 is verbatim in the quote."
+    },
+    {
+      "audit_id": "glm_base_11",
+      "arm": "glm_base",
+      "dataset_id": 85,
+      "claim_id": "c3",
+      "kind": "extracted",
+      "claim_text": "As of March 31, 2025, approximately 56% of DaVita's total debt was fixed-rate and approximately 92% was economically fixed (including cap hedges).",
+      "denial_codes": [
+        "ANCHOR_WHITESPACE_ONLY"
+      ],
+      "arith_aware_new_terms": [],
+      "derivation_ok": null,
+      "derivation_computed": null,
+      "derivation_detail": null,
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_DVA_10-Q_2025-05-12_1::c0016",
+          "quote": "As of March 31, 2025, the Company’s interest rates were fixed and economically fixed on approximately\n56\n%\nand\n92\n% of its total debt, respectively.",
+          "anchor_status": "WHITESPACE_ONLY",
+          "chunk_text_preview": "(2) | 12/31/2025 | 12/31/2027 | $ | 750,000 | $ | 500,000\n\n2025 | $ | 1,000,000 | 4.50% (3) | 12/31/2026 | 12/31/2028 | $ | 1,000,000 | $ | 750,000\n\nTotal notional coverage | $ | 3,500,000 | $ | 3,500,000 | $ | 2,500,000 | $ | 750,000\n\nWeighted average strike rate | 4.02 % | 4.32 % | 4.55 % | 4.75 %\n\n(1)\nEffective December 31, 2026, the maximum rate of\n4.50\n% increases to\n4.75\n% for these interest rate caps.\n(2)\nEffective December 31, 2026, the maximum rate of\n4.00\n% increases to\n4.25\n% for these interest rate caps.\n(3)\nEffective December 31, 2027, the maximum rate of\n4.50\n% increases to\n4.75\n% for these interest rate caps.\nThe fair value of the Company's interest rate cap agreements, which are classified in other long-term assets on its consolidated balance sheet, was $\n21,894\nand $\n30,062\nas of March 31, 2025 and December 31, 2024, respectively.\nSee Note 9 for further details on amounts reclassified from accumulated other comprehensive loss and recorded as debt expense (offset) related to the Company’s interest rate cap agreements for the three months ended March 31, 2025 and 2024.\nAs a result of the variable rate cap from the Company's 2023 interest rate cap agreements, the Comp"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Exact quote broken only by iXBRL newlines (ANCHOR_WHITESPACE_ONLY)."
+    },
+    {
+      "audit_id": "glm_base_12",
+      "arm": "glm_base",
+      "dataset_id": 126,
+      "claim_id": "c3",
+      "kind": "derived",
+      "claim_text": "Share repurchases increased by $17,088 thousand at the parent level between 2020 and 2021, consistent with the 10-K's statement that the consolidated financing outflow increase was mainly attributable to a $17.1 million increase in cash used to repurchase common stock.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "10"
+      ],
+      "derivation_ok": true,
+      "derivation_computed": 17088.0,
+      "derivation_detail": "ok",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_EVTC_10-K_2022-02-25_0::c0189",
+          "quote": "Repurchase of common stock | ( 24,388 ) | ( 7,300 ) | ( 31,822 )",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "alue of debt securities available-for-sale | 109 | — | —\n\nTotal comprehensive income | $ | 161,261 | $ | 86,192 | $ | 97,249\n\nCondensed Statements of Cash Flows\n\nYears ended December 31,\n\n(In thousands) | 2021 | 2020 | 2019\n\nCash flows from operating activities | $ | 47,590 | $ | 29,817 | $ | 55,092\n\nCash flows from financing activities\n\nDividends paid | ( 14,409 ) | ( 14,382 ) | ( 14,420 )\n\nRepurchase of common stock | ( 24,388 ) | ( 7,300 ) | ( 31,822 )\n\nWithholding taxes paid on share-based compensation | ( 8,793 ) | ( 8,134 ) | ( 8,849 )\n\nNet cash used in financing activities | ( 47,590 ) | ( 29,816 ) | ( 55,091 )\n\nNet change in cash | — | 1 | 1\n\nCash at beginning of the period | 1,680 | 1,679 | 1,678\n\nCash at end of the period | $ | 1,680 | $ | 1,680 | $ | 1,679\n\nF - 44"
+        },
+        {
+          "chunk_id": "sec_EVTC_10-K_2022-02-25_0::c0091",
+          "quote": "The $18.7 million increase is mainly attributable to a $17.1 million increase in cash used to repurchase common stock.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "omic, financial, and other factors beyond our control, including the impact of the ongoing COVID-19 pandemic.\nComparison of the years ended December 31, 2021 and 2020\nThe following table presents our cash flows from operations for the years ended December 31, 2021 and 2020:\n\nYears ended December 31,\n\n(In thousands) | 2021 | 2020\n\nCash provided by operating activities | $ | 228,420 | $ | 199,089\n\nCash used in investing activities | (83,820) | (48,634)\n\nCash used in financing activities | (81,285) | (62,617)\n\nEffect of foreign exchange rate on cash, cash equivalents and restricted cash | 1,497 | 2,146\n\nIncrease in cash, cash equivalents and restricted cash | $ | 64,812 | $ | 89,984\n\n39\nTable of Contents\nNet cash provided by operating activities for the year ended December 31, 2021 was $228.4 million, an increase of $29.3 million compared to 2020. The increase was primarily driv\nen by\nthe increase in net income and a decrease in cash used for prepaid software maintenance contracts\n.\nNet cash used in investing activities increased $35.2 million to $83.8 million. The increase is primarily attributable to the acquisition of a $14.8 million customer relationship, an increase in additions "
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Math valid (ok); denied solely for 10 parsed out of 10-K."
+    },
+    {
+      "audit_id": "glm_base_13",
+      "arm": "glm_base",
+      "dataset_id": 130,
+      "claim_id": "c20",
+      "kind": "derived",
+      "claim_text": "The 0% Notes warrant exercise price of $74.34 sits $21.37 per share above the $52.97 stock-price threshold at which the note hedges begin offsetting dilution, defining an unhedged-by-warrants band of appreciation.",
+      "denial_codes": [
+        "ANCHOR_WHITESPACE_ONLY"
+      ],
+      "arith_aware_new_terms": [],
+      "derivation_ok": true,
+      "derivation_computed": 21.370000000000005,
+      "derivation_detail": "ok",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_ON_10-Q_2022-08-01_0::c0024",
+          "quote": "Upon conversion, the convertible note hedges are expected to offset the dilutive effect of the 0 % Notes and 1.625 % Notes when the stock price is above $ 52.97 and $ 20.72 per share, respectively.",
+          "anchor_status": "WHITESPACE_ONLY",
+          "chunk_text_preview": "ct of convertible notes and warrants | 11.5 | 13.9 | 12.4 | 21.6\n\nDiluted weighted-average shares of common stock outstanding | 447.0 | 443.6 | 448.1 | 444.5\n\nNet income per share of common stock:\n\nBasic | $ | 1.05 | $ | 0.43 | $ | 2.27 | $ | 0.65\n\nDiluted | $ | 1.02 | $ | 0.42 | $ | 2.20 | $ | 0.62\n\nBasic income per share of common stock is computed by dividing net income for basic earnings by the weighted-average number of shares of common stock outstanding during the period. To calculate the diluted weighted-average shares of common stock outstanding, the treasury stock method has been applied to calculate the number of incremental shares from the assumed issuance of shares relating to RSUs. The excluded number of anti-dilutive share-based awards was\n0.9\nmillion and\n0.4\nmillion\n18\nTable of Contents\nON SEMICONDUCTOR CORPORATION\nNOTES TO CONSOLIDATED FINANCIAL STATEMENTS - Continued\n(unaudited)\nfor the quarters ended July 1, 2022 and July 2, 2021, respectively, and\n0.6\nmillion and\n0.6\nmillion for the six months ended July 1, 2022 and July 2, 2021, respectively.\nThe dilutive impacts related to the\n0\n% Notes and\n1.625\n% Notes have been calculated using the if-converted method for th"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Math valid (ok); denied only for iXBRL spacing (ANCHOR_WHITESPACE_ONLY)."
+    },
+    {
+      "audit_id": "glm_base_14",
+      "arm": "glm_base",
+      "dataset_id": 137,
+      "claim_id": "c14",
+      "kind": "extracted",
+      "claim_text": "An aggregate of $231 million remained available under Board-authorized stock repurchase programs as of March 28, 2020, representing a discretionary potential use of liquidity.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "Board-authorized"
+      ],
+      "derivation_ok": null,
+      "derivation_computed": null,
+      "derivation_detail": null,
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_SANM_10-Q_2020-04-29_1::c0047",
+          "quote": "an aggregate of\n$231 million\nremained available under our stock repurchase programs authorized by the Board of Directors, none of which is subject to an expiration date.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "ere primarily due to decreased business volume. During the second quarter of 2020, our sales were negatively impacted by the COVID-19 global pandemic, which resulted in supply shortages, manufacturing site closures and reduced customer demand. Our DPO and DSO were fairly consistent for both periods.\nNet cash used in investing activities was\n$44 million\nand\n$72 million\nfor the\nsix months ended March 28, 2020 and March 30, 2019\n, respectively. During the\nsix months ended March 28, 2020 and March 30, 2019\n, we used\n$45 million\nand\n$73 million\n, respectively of cash for capital expenditures.\nNet cash provided by financing activities was\n$548 million\nand\n$30 million\nfor the\nsix months ended March 28, 2020 and March 30, 2019\n, respectively. During the\nsix months ended March 28, 2020\n, we borrowed\n$650 million\nof cash under our Amended Cash Flow Revolver, used\n$82 million\nof cash to repurchase common stock (including\n$12 million\nrelated to employee tax withholdings on vested restricted stock units), repaid an aggregate of\n$25 million\nof long-term debt and received\n$5 million\nof net proceeds from issuances of common stock pursuant to stock option exercises. During the\nsix months ended Marc"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Hyphenated paraphrase (Board-authorized for 'authorized by the Board of Directors')."
+    },
+    {
+      "audit_id": "glm_base_15",
+      "arm": "glm_base",
+      "dataset_id": 145,
+      "claim_id": "c2",
+      "kind": "derived",
+      "claim_text": "Regulated Energy's share of total adjusted gross margin rose approximately 1.56 percentage points, from ~65.59% in Q1 2022 to ~67.15% in Q1 2023.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "1.56"
+      ],
+      "derivation_ok": true,
+      "derivation_computed": 0.6559188544152744,
+      "derivation_detail": "ok; ok",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_CPK_10-Q_2023-05-03_0::c0056",
+          "quote": "Regulated Energy segment | $ | 86,982 | $ | 82,449 | $ | 4,533",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "n experienced during the first quarter of 2023 as a result of unprecedented temperatures in our northern service territories. We recorded higher depreciation, amortization and property taxes related to continued capital investments, higher operating expenses associated primarily with growth initiatives, and increased payroll, benefits and employee expenses driven by the ongoing competitive labor market. We continued to actively manage our operating expenses to mitigate ongoing interest and other inflationary expense increases.\n\nThree Months Ended\n\nMarch 31, | Increase\n\n2023 | 2022 | (Decrease)\n\n(in thousands, except per share data)\n\nAdjusted Gross Margin\n\nRegulated Energy segment | $ | 86,982 | $ | 82,449 | $ | 4,533\n\nUnregulated Energy segment | 42,594 | 43,284 | (690)\n\nOther businesses and eliminations | (36) | (33) | (3)\n\nTotal Adjusted Gross Margin | $ | 129,540 | $ | 125,700 | $ | 3,840\n\nOperating Income\n\nRegulated Energy segment | $ | 37,625 | $ | 34,681 | $ | 2,944\n\nUnregulated Energy segment | 17,245 | 20,046 | (2,801)\n\nOther businesses and eliminations | 45 | 138 | (93)\n\nTotal Operating Income | 54,915 | 54,865 | 50\n\nOther income, net | 276 | 913 | (637)\n\nInterest charges "
+        },
+        {
+          "chunk_id": "sec_CPK_10-Q_2023-05-03_0::c0056",
+          "quote": "Total Adjusted Gross Margin | $ | 129,540 | $ | 125,700 | $ | 3,840",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "n experienced during the first quarter of 2023 as a result of unprecedented temperatures in our northern service territories. We recorded higher depreciation, amortization and property taxes related to continued capital investments, higher operating expenses associated primarily with growth initiatives, and increased payroll, benefits and employee expenses driven by the ongoing competitive labor market. We continued to actively manage our operating expenses to mitigate ongoing interest and other inflationary expense increases.\n\nThree Months Ended\n\nMarch 31, | Increase\n\n2023 | 2022 | (Decrease)\n\n(in thousands, except per share data)\n\nAdjusted Gross Margin\n\nRegulated Energy segment | $ | 86,982 | $ | 82,449 | $ | 4,533\n\nUnregulated Energy segment | 42,594 | 43,284 | (690)\n\nOther businesses and eliminations | (36) | (33) | (3)\n\nTotal Adjusted Gross Margin | $ | 129,540 | $ | 125,700 | $ | 3,840\n\nOperating Income\n\nRegulated Energy segment | $ | 37,625 | $ | 34,681 | $ | 2,944\n\nUnregulated Energy segment | 17,245 | 20,046 | (2,801)\n\nOther businesses and eliminations | 45 | 138 | (93)\n\nTotal Operating Income | 54,915 | 54,865 | 50\n\nOther income, net | 276 | 913 | (637)\n\nInterest charges "
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Chained subtraction (67.15% - 65.59% = 1.56 pp) from two valid derivations."
+    },
+    {
+      "audit_id": "ultramarine_01",
+      "arm": "ultramarine",
+      "dataset_id": 5,
+      "claim_id": "c5",
+      "kind": "derived",
+      "claim_text": "CFA Substandard balances more than quadrupled during 2023, from $5,154 thousand at December 31, 2022 to $22,892 thousand at September 30, 2023 (4.44x), even as total CFA criticized fell from $73,688 thousand (6.77% of segment) to $44,673 thousand (4.25%).",
+      "denial_codes": [
+        "ARITHMETIC_MISMATCH",
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "CFA Substandard",
+        "CFA",
+        "2023",
+        "22,892",
+        "30",
+        "4.44",
+        "73,688",
+        "44,673",
+        "4.25"
+      ],
+      "derivation_ok": false,
+      "derivation_computed": 6.767022245731582,
+      "derivation_detail": "ungrounded_operands: a=22892.0; ok",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_UVSP_10-Q_2023-11-01_0::c0027",
+          "quote": "2. Special Mention | 2,732 | 28,220 | 9,623 | 8,104 | 26 | — | 19,829 | — | 68,534",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "| — | $ | — | $ | — | $ | — | $ | — | $ | — | $ | 207\n\nReal Estate-Residential Secured for Business Purpose\n\nRisk Rating\n\n1. Pass | $ | 89,444 | $ | 153,772 | $ | 122,981 | $ | 62,977 | $ | 39,173 | $ | 18,243 | $ | 28,944 | $ | — | $ | 515,534\n\n2. Special Mention | — | — | — | — | — | — | — | — | —\n\n3. Substandard | — | — | — | 621 | — | 316 | — | — | 937\n\nTotal | $ | 89,444 | $ | 153,772 | $ | 122,981 | $ | 63,598 | $ | 39,173 | $ | 18,559 | $ | 28,944 | $ | — | $ | 516,471\n\nTotals By Risk Rating\n\n1. Pass | $ | 710,446 | $ | 1,434,843 | $ | 913,321 | $ | 715,917 | $ | 400,781 | $ | 412,481 | $ | 583,606 | $ | 1,416 | $ | 5,172,811\n\n2. Special Mention | 1,250 | 1,621 | 12,676 | 5,873 | 6,118 | 6,686 | 23,227 | — | 57,451\n\n3. Substandard | 2,761 | 1,888 | 10,752 | 2,308 | 815 | 2,227 | 18,163 | — | 38,914\n\nTotal | $ | 714,457 | $ | 1,438,352 | $ | 936,749 | $ | 724,098 | $ | 407,714 | $ | 421,394 | $ | 624,996 | $ | 1,416 | $ | 5,269,176\n\nTotal current period gross charge-offs | $ | 6 | $ | 257 | $ | 296 | $ | 67 | $ | — | $ | 201 | $ | 3,321 | $ | — | $ | 4,148\n\n19\nTable of Contents\n\nTerm Loans Amortized Cost Basis by Origination Year\n\n(Dollars in thousands) | 2022 | 2021 | 2020 |"
+        },
+        {
+          "chunk_id": "sec_UVSP_10-Q_2023-11-01_0::c0027",
+          "quote": "3. Substandard | — | 13 | — | — | — | — | 5,141 | — | 5,154",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "| — | $ | — | $ | — | $ | — | $ | — | $ | — | $ | 207\n\nReal Estate-Residential Secured for Business Purpose\n\nRisk Rating\n\n1. Pass | $ | 89,444 | $ | 153,772 | $ | 122,981 | $ | 62,977 | $ | 39,173 | $ | 18,243 | $ | 28,944 | $ | — | $ | 515,534\n\n2. Special Mention | — | — | — | — | — | — | — | — | —\n\n3. Substandard | — | — | — | 621 | — | 316 | — | — | 937\n\nTotal | $ | 89,444 | $ | 153,772 | $ | 122,981 | $ | 63,598 | $ | 39,173 | $ | 18,559 | $ | 28,944 | $ | — | $ | 516,471\n\nTotals By Risk Rating\n\n1. Pass | $ | 710,446 | $ | 1,434,843 | $ | 913,321 | $ | 715,917 | $ | 400,781 | $ | 412,481 | $ | 583,606 | $ | 1,416 | $ | 5,172,811\n\n2. Special Mention | 1,250 | 1,621 | 12,676 | 5,873 | 6,118 | 6,686 | 23,227 | — | 57,451\n\n3. Substandard | 2,761 | 1,888 | 10,752 | 2,308 | 815 | 2,227 | 18,163 | — | 38,914\n\nTotal | $ | 714,457 | $ | 1,438,352 | $ | 936,749 | $ | 724,098 | $ | 407,714 | $ | 421,394 | $ | 624,996 | $ | 1,416 | $ | 5,269,176\n\nTotal current period gross charge-offs | $ | 6 | $ | 257 | $ | 296 | $ | 67 | $ | — | $ | 201 | $ | 3,321 | $ | — | $ | 4,148\n\n19\nTable of Contents\n\nTerm Loans Amortized Cost Basis by Origination Year\n\n(Dollars in thousands) | 2022 | 2021 | 2020 |"
+        }
+      ],
+      "verdict": "true_ungrounded",
+      "notes": "Only cited c0027 (2022 table); 2023 figures (22,892, 44,673, 4.25%) are not in the cited chunk."
+    },
+    {
+      "audit_id": "ultramarine_02",
+      "arm": "ultramarine",
+      "dataset_id": 18,
+      "claim_id": "c9",
+      "kind": "extracted",
+      "claim_text": "As of June 30, 2023, a hypothetical 100 basis point decrease in interest rates would have increased the fair value of available-for-sale securities by only approximately $3.0 million, suggesting a plausible H1 2023 rate rally could explain only a modest portion of the $12.4 million GUL improvement; the December 31, 2022 sensitivity is not disclosed, preventing precise decomposition.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "GUL",
+        "12.4",
+        "31",
+        "2022"
+      ],
+      "derivation_ok": null,
+      "derivation_computed": null,
+      "derivation_detail": null,
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_GH_10-Q_2023-08-03_0::c0087",
+          "quote": "a hypothetical 100 basis point decrease in interest rates would have resulted in an approximate $3.0 million increase of the fair value of our available-for-sale securities",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "ble.\nItem 3. Quantitative and Qualitative Disclosures About Market Risk\nWe are exposed to market risk in the ordinary course of our business. Market risk represents the risk of loss that may impact our financial position due to adverse changes in financial market prices and rates.\nInterest rate risk\nWe are exposed to market risk for changes in interest rates related primarily to our cash and cash equivalents, marketable debt securities and our indebtedness. As of June 30, 2023, we had cash and cash equivalents of $271.1 million held primarily in cash deposits, money market funds and commercial paper. Our marketable debt securities are held in U.S. government debt securities and commercial paper. As of June 30, 2023, we had short-term marketable debt securities of $953.8 million. Our primary exposure to market risk is interest income sensitivity, which is affected by changes in the general level of the interest rates in the United States. As of June 30, 2023, a hypothetical 100 basis point increase in interest rates would have resulted in an approximate $3.0 million decline of the fair value of our available-for-sale securities and a hypothetical 100 basis point decrease in interest"
+        }
+      ],
+      "verdict": "true_ungrounded",
+      "notes": "Only cited c0087 ($3.0M sensitivity); $12.4M GUL is not in the cited chunk."
+    },
+    {
+      "audit_id": "ultramarine_03",
+      "arm": "ultramarine",
+      "dataset_id": 38,
+      "claim_id": "c5",
+      "kind": "extracted",
+      "claim_text": "Revenue collapsed from $40.964 million in FY2021 to $3.649 million in FY2022 (a $37.315 million decline), and Wave has never generated product revenue, so collaboration revenue cannot support future burn.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "40.964",
+        "3.649",
+        "37.315"
+      ],
+      "derivation_ok": null,
+      "derivation_computed": null,
+      "derivation_detail": null,
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_WVE_10-K_2023-03-23_0::c0248",
+          "quote": "Revenue | $ | 3,649 | $ | 40,964 | $ | (37,315 | )",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "l clinical trials for certain product candidates, pursue later stages of clinical development for certain product candidates, maintain our manufacturing capabilities and continue to discover and develop additional product candidates in multiple therapeutic areas.\n\nGeneral and Administrative Expenses\n\nGeneral and administrative expenses consist primarily of compensation-related expenses, including salaries, bonuses, share-based compensation and other related benefits costs for personnel in our executive, finance, corporate, legal and administrative functions, as well as compensation-related expenses for our board of directors. General and administrative expenses also include legal fees; expenses associated with being a public company; professional fees for accounting, auditing, tax and consulting services; insurance costs; travel expenses; other operating costs; and facility-related expenses.\n\nOther Income, Net\n\nOther income, net is comprised of refundable tax credits from tax authorities, dividend and interest income earned on cash and cash equivalents balances, gains and losses on foreign currency transactions, and real estate taxes. We recognize refundable tax credits when there "
+        },
+        {
+          "chunk_id": "sec_WVE_10-K_2023-03-23_0::c0245",
+          "quote": "We have not generated any product revenue since our inception and do not expect to generate any revenue from the sale of products for the foreseeable future.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "cs, including an exclusive global license to WVE-006. The discovery collaboration has an initial four-year research term and combines our proprietary discovery and drug development platform, PRISM, with GSK’s unique insights from human genetics and its global development and commercial capabilities.\n\nUnder the terms of the GSK Collaboration Agreement, we received an upfront payment of $170.0 million, which included a cash payment of $120.0 million and a $50.0 million equity investment. On January 26, 2023, pursuant to a share purchase agreement we entered into with Glaxo Group Limited (“GGL”) dated as of December 13, 2022, we closed on the $50.0 million equity investment by selling 10,683,761 of our ordinary shares at a purchase price of $4.68 per share to GGL. Subsequent to the GSK Collaboration Agreement becoming effective on January 27, 2023, we received the upfront payment of $120.0 million and the first installment of research support funding in respect of target validation activities under the collaboration.\n\nFinancial Operations Overview\n\nWe have never been profitable, and since our inception, we have incurred significant operating losses. Our net loss was $161.8 million in "
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Valid thousands-to-millions conversion (40,964 -> $40.964M, 3,649 -> $3.649M)."
+    },
+    {
+      "audit_id": "ultramarine_04",
+      "arm": "ultramarine",
+      "dataset_id": 40,
+      "claim_id": "d3",
+      "kind": "derived",
+      "claim_text": "Total liquidity at December 31, 2020 was approximately $1,052 million ($667M cash + $365M Petroleum ABL availability + $20M Nitrogen Fertilizer ABL availability), roughly 9.2x the estimated annual coupon burden.",
+      "denial_codes": [
+        "ARITHMETIC_MISMATCH",
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "9.2"
+      ],
+      "derivation_ok": false,
+      "derivation_computed": 1052.0,
+      "derivation_detail": "ok; ungrounded_operands: a=1052.0, b=114.1625",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_CVI_10-K_2021-02-23_0::c0117",
+          "quote": "As of December 31, 2020, we had consolidated cash and cash equivalents of $667 million, $365 million available under the Petroleum ABL and $20 million available under the Nitrogen Fertilizer ABL, we had total liquidity of approximately $1 billion as of December 31, 2020.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "back our net operating loss generated in 2020; and\n•\nThe amendment of the Nitrogen Fertilizer ABL extending its term to September 30, 2022, optimizing the borrowing capacity and fee structure, and revising certain provisions to provide an improved credit facility for the Nitrogen Fertilizer Segment.\nWhen paired with the actions outlined above and prudently managing our operating costs and capital expenditures in 2021, we believe that our cash from operations and existing cash and cash equivalents, along with borrowings, as necessary, under CVR Refining’s Amended and Restated ABL Credit Agreement (the “Petroleum ABL”) and CVR Partners’ ABL Credit Agreement, formerly the AB Credit Facility (the “Nitrogen Fertilizer ABL”), will be sufficient to satisfy anticipated cash requirements associated with our existing operations for at least the next 12 months. However, our future capital expenditures and other cash requirements could be higher than we currently expect as a result of various factors. Additionally, our ability to generate sufficient cash from our operating activities and secure additional financing depends on our future operational performance, which is subject to general econ"
+        }
+      ],
+      "verdict": "true_ungrounded",
+      "notes": "Step 1 (1,052) is valid, but denominator 114.1625 (coupon burden) is not in cited chunk c0117."
+    },
+    {
+      "audit_id": "ultramarine_05",
+      "arm": "ultramarine",
+      "dataset_id": 40,
+      "claim_id": "d4",
+      "kind": "derived",
+      "claim_text": "2020 operating cash flow of $90 million covered only approximately 0.79x the estimated ~$114.2 million annual coupon burden, indicating operating cash flow alone was insufficient to service interest.",
+      "denial_codes": [
+        "ARITHMETIC_MISMATCH",
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "0.79",
+        "114.2"
+      ],
+      "derivation_ok": false,
+      "derivation_computed": null,
+      "derivation_detail": "ungrounded_operands: b=114.1625",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_CVI_10-K_2021-02-23_0::c0141",
+          "quote": "Net cash provided by operating activities | 90 | 747 | 628",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": " 121 )\n\nChanges in equity due to CVR Partners’ common unit repurchases | — | — | 3 | — | — | 3 | ( 11 ) | ( 8 )\n\nNet loss | — | — | — | ( 256 ) | — | ( 256 ) | ( 64 ) | ( 320 )\n\nBalance at December 31, 2020 | 100,629,209 | $ | 1 | $ | 1,510 | $ | ( 490 ) | $ | ( 2 ) | $ | 1,019 | $ | 200 | $ | 1,219\n\nThe accompanying notes are an integral part of these consolidated financial statements.\nDecember 31, 2020 |\n70\nCVR Energy, Inc. and Subsidiaries\nCONSOLIDATED STATEMENTS OF CASH FLOWS\n\nYear Ended December 31,\n\n(in millions) | 2020 | 2019 | 2018\n\nCash flows from operating activities:\n\nNet (loss) income | $ | ( 320 ) | $ | 362 | $ | 366\n\nAdjustments to reconcile net (loss) income to net cash provided by operating activities:\n\nDepreciation and amortization | 278 | 287 | 274\n\nLoss on lower of cost or net realizable value adjustments | 59 | — | —\n\nGoodwill impairment | 41 | — | —\n\nDeferred income taxes | ( 30 ) | 24 | 49\n\nUnrealized gain on marketable securities | ( 34 ) | — | —\n\nLoss (gain) on asset disposals | 7 | ( 4 ) | 6\n\nShare-based compensation | 4 | 17 | 16\n\nOther non-cash items | 10 | 6 | 3\n\nChanges in assets and liabilities:\n\nAccounts receivable | 31 | ( 40 ) | 56\n\nInventories | 9 "
+        }
+      ],
+      "verdict": "true_ungrounded",
+      "notes": "Same: 114.1625 / $114.2M coupon burden is not in cited chunk c0141."
+    },
+    {
+      "audit_id": "ultramarine_06",
+      "arm": "ultramarine",
+      "dataset_id": 43,
+      "claim_id": "c7",
+      "kind": "derived",
+      "claim_text": "Variable-rate debt fell from approximately 12% of Occidental's total debt at year-end 2019 to approximately 3% at year-end 2020, a 9-percentage-point reduction, and Occidental stated its interest-rate exposure was not material.",
+      "denial_codes": [
+        "ANCHOR_NOT_FOUND"
+      ],
+      "arith_aware_new_terms": [],
+      "derivation_ok": true,
+      "derivation_computed": 9.0,
+      "derivation_detail": "ok",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_OXY_10-K_2021-02-26_1::c0191",
+          "quote": "variable-rate debt constituted approximately",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "t drawn down any amounts under the RCF. In 2020, Occidental paid average annual facility fees of\n0.275\n% on the total commitment amount.\nZERO COUPON NOTES DUE 2036\nThe Zero Coupons have an aggregate principal amount due at maturity of approximately $\n2.3\nbillion, reflecting an accretion rate of\n5.24\n%. The Zero Coupons can be put to Occidental in October of each year, in whole or in part, for the then-accreted value of the outstanding Zero Coupons. The Zero Coupons can next be put to Occidental in October 2021, which, if put in whole, would be $\n1.0\nbillion at such date. Occidental has the ability and intent to refinance these obligations under the RCF or other committed facilities.\nDEBT GUARANTEES\nAs of December 31, 2020, and 2019, Occidental had provided limited recourse guarantees of approximately $\n242\nmillion, primarily related to Dolphin Energy Limited’s debt, which are limited to certain political and other events.\nFAIR VALUE OF DEBT\nOccidental estimates the fair value of fixed-rate debt based on the quoted market prices for those instruments or on quoted market yields for similarly rated debt instruments, taking into account such instruments’ maturities. The estimated fair "
+        },
+        {
+          "chunk_id": "sec_OXY_10-K_2021-02-26_1::c0191",
+          "quote": "Occidental's exposure to changes in interest rates relates primarily to its variable-rate, long-term debt obligations, and is not material.",
+          "anchor_status": "NOT_FOUND",
+          "chunk_text_preview": "t drawn down any amounts under the RCF. In 2020, Occidental paid average annual facility fees of\n0.275\n% on the total commitment amount.\nZERO COUPON NOTES DUE 2036\nThe Zero Coupons have an aggregate principal amount due at maturity of approximately $\n2.3\nbillion, reflecting an accretion rate of\n5.24\n%. The Zero Coupons can be put to Occidental in October of each year, in whole or in part, for the then-accreted value of the outstanding Zero Coupons. The Zero Coupons can next be put to Occidental in October 2021, which, if put in whole, would be $\n1.0\nbillion at such date. Occidental has the ability and intent to refinance these obligations under the RCF or other committed facilities.\nDEBT GUARANTEES\nAs of December 31, 2020, and 2019, Occidental had provided limited recourse guarantees of approximately $\n242\nmillion, primarily related to Dolphin Energy Limited’s debt, which are limited to certain political and other events.\nFAIR VALUE OF DEBT\nOccidental estimates the fair value of fixed-rate debt based on the quoted market prices for those instruments or on quoted market yields for similarly rated debt instruments, taking into account such instruments’ maturities. The estimated fair "
+        }
+      ],
+      "verdict": "true_ungrounded",
+      "notes": "Second quote returned ANCHOR_NOT_FOUND in cited chunk c0191."
+    },
+    {
+      "audit_id": "ultramarine_07",
+      "arm": "ultramarine",
+      "dataset_id": 61,
+      "claim_id": "c4",
+      "kind": "derived",
+      "claim_text": "Level 2 assets represent approximately 15.9% and Level 3 assets approximately 5.0% of total plan assets.",
+      "denial_codes": [
+        "ARITHMETIC_MISMATCH",
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "15.9"
+      ],
+      "derivation_ok": false,
+      "derivation_computed": null,
+      "derivation_detail": "ungrounded_operands: b=9080.0; ungrounded_operands: b=9080.0",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_TXT_10-K_2021-02-19_0::c0133",
+          "quote": "Total | $ | 3,607 | $ | 1,443 | $ | 458 | $ | 3,572",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "pension liability. Risk is controlled by maintaining a portfolio of assets that is diversified across a variety of asset classes, investment styles and investment managers. Where possible, investment managers are prohibited from owning our securities in the portfolios that they manage on our behalf.\nFor U.S. plan assets, which represent the majority of our plan assets, asset allocation target ranges are established consistent with our investment objectives, and the assets are rebalanced periodically. For Non-U.S. plan assets, allocations are based on expected cash flow needs and assessments of the local practices and markets.\nOur target allocation ranges are as follows:\n\nU.S. Plan Assets\n\nDomestic equity securities | 17 | % | to | 33 %\n\nInternational equity securities | 8 | % | to | 19 %\n\nGlobal equities | 5 | % | to | 17 %\n\nDebt securities | 27 | % | to | 38 %\n\nReal estate | 7 | % | to | 13 %\n\nPrivate investment partnerships | 5 | % | to | 11 %\n\nNon-U.S. Plan Assets\n\nEquity securities | 55 | % | to | 75 %\n\nDebt securities | 25 | % | to | 45 %\n\nReal estate | 0 | % | to | 13 %\n\n63\nTable of\nContents\nThe fair value of our pension plan assets by major category and valuation method is a"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Valid chained sum (3,607 + 1,443 + 458 + 3,572 = 9,080) and ratios (15.9%, 5.0%) from cited row."
+    },
+    {
+      "audit_id": "ultramarine_08",
+      "arm": "ultramarine",
+      "dataset_id": 68,
+      "claim_id": "c4",
+      "kind": "derived",
+      "claim_text": "PFT H1 revenue declined $72.8M, or -12.0% (534.6 vs 607.4).",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "PFT H1"
+      ],
+      "derivation_ok": true,
+      "derivation_computed": -11.985512018439243,
+      "derivation_detail": "ok; ok",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_CR_10-Q_2023-08-02_1::c0013",
+          "quote": "Process Flow Technologies | 263.2 | 296.0 | 534.6 | 607.4",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "ower solutions that excel in tough and mission-critical environments. Products and services are organized into six integrated solutions: Sensing Components & Systems, Electrical Power Solutions, Fluid Management Solutions, Landing & Control Systems, and Microwave Solutions.\nProcess Flow Technologies\nThe Process Flow Technologies segment is a provider of highly engineered fluid handling equipment for mission critical applications that require high reliability. The segment is comprised of Process Valves and Related Products, Commercial Valves, and Pumps and Systems. Process Valves and Related Products include on/off valves and related products for critical and demanding applications in the chemical, oil & gas, power, and general industrial end markets globally. Commercial Valves includes the manufacturing of valves and related products for the non-residential construction, general industrial, and to a lesser extent, municipal markets. Pumps and Systems include pumps and related products primarily for water and wastewater applications in the industrial, municipal, commercial and military markets.\nEngineered Materials\nThe Engineered Materials segment manufactures fiberglass-reinforced "
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Math valid (ok); denied solely for acronym PFT H1."
+    },
+    {
+      "audit_id": "ultramarine_09",
+      "arm": "ultramarine",
+      "dataset_id": 73,
+      "claim_id": "c9",
+      "kind": "derived",
+      "claim_text": "Capital returned to shareholders in H1 2023 ($700 million common dividends plus $200 million of share repurchases, totaling $900 million) exceeded GAAP pre-tax income attributable to Corebridge of $242 million by $658 million.",
+      "denial_codes": [
+        "ARITHMETIC_MISMATCH",
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "658"
+      ],
+      "derivation_ok": false,
+      "derivation_computed": 900.0,
+      "derivation_detail": "ok; ungrounded_operands: a=900.0",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_CRBG_10-Q_2023-08-04_0::c0311",
+          "quote": "Dividends paid on common stock | (700) | (580)",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": " state in which the particular insurance subsidiary is domiciled, and prior approval of such insurance regulator is required when the amount of the dividend is above certain regulatory thresholds. See “\nBusiness — U.S. Regulation — State Insurance Regulation” in the June 2023 Registration Statement.\nOther foreign jurisdictions may restrict the ability of our foreign insurance subsidiaries to pay dividends.\nTo our knowledge, no Corebridge insurance company is currently on any regulatory or similar “watch list” with regard to solvency.\nANALYSIS OF SOURCES AND USES OF CASH\nOur primary sources and uses of liquidity are summarized as follows:\n\nSix Months Ended June 30,\n\n(in millions) | 2023 | 2022\n\nSources:\n\nOperating activities, net | $ | 1,572 | $ | 535\n\nNet changes in policyholder account balances | 3,119 | 3,024\n\nIssuance of long-term debt | — | 6,461\n\nIssuance of debt of consolidated investment entities | 146 | 789\n\nContributions from noncontrolling interests | 43 | 23\n\nIssuance of short-term debt | — | 12\n\nEffect of exchange rate changes on cash and restricted cash | 3 | —\n\nTotal Sources | 4,883 | 10,844\n\nUses:\n\nInvesting activities, net | (890) | (2,455)\n\nRepayments of debt of co"
+        },
+        {
+          "chunk_id": "sec_CRBG_10-Q_2023-08-04_0::c0308",
+          "quote": "Corebridge Parent repurchased approximately 12.2 million shares of its common stock, for an aggregate purchase price of approximately $200 million.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "ash dividends of $290 million and $580 million, respectively.\nRepurchase of Common Stock\nDuring the six months ended June 30, 2023, Corebridge Parent repurchased approximately 12.2 million shares of its common stock, for an aggregate purchase price of approximately $200 million.\nTax Sharing Payments\nWe distributed tax sharing payments of $5 million and $8 million to AIG in the three and six months ended June 30, 2022, respectively. Following the IPO, AIG owned less than 80% interest in Corebridge, resulting in tax deconsolidation of Corebridge from the AIG Consolidated Tax Group. As such, as of September 15, 2022, we are no longer distributing tax sharing payments to AIG for tax liabilities of subsequent periods. With respect to historic tax periods and tax periods prior to the tax deconsolidation from AIG, Corebridge and AIG will make tax payments to each other pursuant to the Tax Matters Agreement dated September 14, 2022.\nLIQUIDITY AND CAPITAL RESOURCES OF COREBRIDGE INSURANCE SUBSIDIARIES\nInsurance Companies\nWe believe that our insurance companies have sufficient liquidity and capital resources to satisfy reasonably foreseeable future liquidity requirements and meet their oblig"
+        },
+        {
+          "chunk_id": "sec_CRBG_10-Q_2023-08-04_0::c0244",
+          "quote": "Pre-tax income (loss) attributable to Corebridge | $ | 911 | $ | 3,326 | $ | 242 | $ | 7,626",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "7.2 billion primarily driven by losses on the Fortitude Re funds withheld embedded derivative; and\n•\nlower favorable change in the fair value of market risk benefits, net of $212 million primarily driven by the impacts of changes in equity markets and interest rate volatility.\nPartially offset by:\n•\nhigher net investment income of $548 million primarily driven by higher base portfolio income and higher income related to the Fortitude Re funds withheld assets partially offset by lower variable investment income.\nIncome tax expense (benefit)\nFor the six months ended June 30, 2023, there was an income tax benefit of $56 million on income from operations, resulting in an effective tax rate on income from operations of (23.1)%.\nAdjusted pre-tax operating income\nThe following table presents a reconciliation of pre-tax income (loss) attributable to Corebridge to APTOI:\n\nThree Months Ended June 30, | Six Months Ended June 30,\n\n(in millions) | 2023 | 2022 | 2023 | 2022\n\nPre-tax income (loss) attributable to Corebridge | $ | 911 | $ | 3,326 | $ | 242 | $ | 7,626\n\nReconciling items to APTOI:\n\nFortitude Re related items | (262) | (2,516) | 349 | (5,508)\n\nNon-Fortitude Re related items | 187 | "
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Valid chained derivation (700 + 200 = 900, then 900 - 242 = 658) using cited numbers."
+    },
+    {
+      "audit_id": "ultramarine_10",
+      "arm": "ultramarine",
+      "dataset_id": 85,
+      "claim_id": "d2",
+      "kind": "derived",
+      "claim_text": "The $3,500,000 thousand cap notional covers approximately 90.5% of the ~$3,868,559 thousand floating-rate term loan balance in each year 2025 through 2028.",
+      "denial_codes": [
+        "ARITHMETIC_MISMATCH",
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "90.5",
+        "3,868,559"
+      ],
+      "derivation_ok": false,
+      "derivation_computed": null,
+      "derivation_detail": "ungrounded_operands: b=3868559.0",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_DVA_10-K_2026-02-11_0::c0233",
+          "quote": "Total notional coverage | $ | 3,500,000 | $ | 3,500,000 | $ | 3,500,000 | $ | 3,500,000 | $ | 1,000,000",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "0 % | 6/30/2024 | 12/31/2026 | $ | 500,000 | $ | 500,000\n\n2023 | $ | 250,000 | 4.50 % | 12/31/2024 | 12/31/2025 | $ | 250,000\n\n2023 | $ | 750,000 | 4.00 % | 12/31/2024 | 12/31/2026 | $ | 750,000 | $ | 500,000\n\n2024 | $ | 1,750,000 | 4.50% (1) | 12/31/2025 | 12/31/2027 | $ | 1,750,000 | $ | 1,000,000\n\n2024 | $ | 750,000 | 4.00% (2) | 12/31/2025 | 12/31/2027 | $ | 750,000 | $ | 500,000\n\n2025 | $ | 1,000,000 | 4.50% (3) | 12/31/2026 | 12/31/2028 | $ | 1,000,000 | $ | 750,000\n\n2025 | $ | 1,000,000 | 4.25% (4) | 12/31/2026 | 12/31/2028 | $ | 1,000,000 | $ | 1,000,000\n\n2025 | $ | 1,750,000 | 4.25 % | 12/31/2027 | 12/31/2028 | $ | 1,750,000\n\n2025 | $ | 1,000,000 | 4.50 % | 12/31/2028 | 12/31/2029 | $ | 1,000,000\n\nTotal notional coverage | $ | 3,500,000 | $ | 3,500,000 | $ | 3,500,000 | $ | 3,500,000 | $ | 1,000,000\n\nWeighted average strike rate | 4.02 % | 4.32 % | 4.46 % | 4.43 % | 4.50 %\n\n(1)\nEffective December 31, 2026, the maximum rate of\n4.50\n%\n\nincreases to\n4.75\n% for these interest rate caps.\n(2)\nEffective December 31, 2026, the maximum rate of\n4.00\n% increases to\n4.25\n% for these interest rate caps.\n(3)\nEffective December 31, 2027, the maximum rate of\n4.50\n% increases to\n4.75\n% for"
+        }
+      ],
+      "verdict": "true_ungrounded",
+      "notes": "Denominator $3,868,559 term loan balance is not in cited chunk c0233."
+    },
+    {
+      "audit_id": "ultramarine_11",
+      "arm": "ultramarine",
+      "dataset_id": 95,
+      "claim_id": "c10",
+      "kind": "derived",
+      "claim_text": "Credit-sensitive, non-GSE-guaranteed investments (non-Agency RMBS $254M amortized cost/$222M fair value; CMBS $651M/$621M; CRT $901M/$860M) totaled $1,806M amortized cost, approximately 3.7% of the $49,162M portfolio amortized cost (approximately 3.9% of the $43,592M fair value).",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "GSE-guaranteed",
+        "1,806"
+      ],
+      "derivation_ok": true,
+      "derivation_computed": 0.0390668012479354,
+      "derivation_detail": "ok; ok",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_AGNC_10-Q_2022-11-07_0::c0020",
+          "quote": "Non-Agency RMBS 1 | 254 | 222 | 325 | 329",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "7.1\nbillion net TBA securities, at fair value, respectively; and, as of December 31, 2021, $\n0.4\nbillion forward settling non-Agency securities, at fair value. Our net TBA position and forward settling non-Agency securities are reported at their net carrying value totaling $(\n1.2\n) billion and $(\n44\n) million as of September 30, 2022 and December 31, 2021, respectively, in derivative assets / (liabilities) on our accompanying consolidated balance sheets. The net carrying value of our TBA position and forward settling non-Agency securities represents the difference between the fair value of the underlying security and the cost basis or the forward price to be paid or received for the underlying security.\nAs of September 30, 2022 and December 31, 2021, our investment securities had a net unamortized premium balance of $\n1.5\nbillion and $\n1.8\nbillion, respectively.\n10\nThe following tables summarize our investment securities as of September 30, 2022 and December 31, 2021, excluding TBA and forward settling securities, (dollars in millions). Details of our TBA and forward settling securities as of each of the respective dates are included in Note 5.\n\nSeptember 30, 2022 | December 31, 20"
+        },
+        {
+          "chunk_id": "sec_AGNC_10-Q_2022-11-07_0::c0020",
+          "quote": "CMBS | 651 | 621 | 505 | 514",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "7.1\nbillion net TBA securities, at fair value, respectively; and, as of December 31, 2021, $\n0.4\nbillion forward settling non-Agency securities, at fair value. Our net TBA position and forward settling non-Agency securities are reported at their net carrying value totaling $(\n1.2\n) billion and $(\n44\n) million as of September 30, 2022 and December 31, 2021, respectively, in derivative assets / (liabilities) on our accompanying consolidated balance sheets. The net carrying value of our TBA position and forward settling non-Agency securities represents the difference between the fair value of the underlying security and the cost basis or the forward price to be paid or received for the underlying security.\nAs of September 30, 2022 and December 31, 2021, our investment securities had a net unamortized premium balance of $\n1.5\nbillion and $\n1.8\nbillion, respectively.\n10\nThe following tables summarize our investment securities as of September 30, 2022 and December 31, 2021, excluding TBA and forward settling securities, (dollars in millions). Details of our TBA and forward settling securities as of each of the respective dates are included in Note 5.\n\nSeptember 30, 2022 | December 31, 20"
+        },
+        {
+          "chunk_id": "sec_AGNC_10-Q_2022-11-07_0::c0020",
+          "quote": "CRT securities | 901 | 860 | 955 | 974",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "7.1\nbillion net TBA securities, at fair value, respectively; and, as of December 31, 2021, $\n0.4\nbillion forward settling non-Agency securities, at fair value. Our net TBA position and forward settling non-Agency securities are reported at their net carrying value totaling $(\n1.2\n) billion and $(\n44\n) million as of September 30, 2022 and December 31, 2021, respectively, in derivative assets / (liabilities) on our accompanying consolidated balance sheets. The net carrying value of our TBA position and forward settling non-Agency securities represents the difference between the fair value of the underlying security and the cost basis or the forward price to be paid or received for the underlying security.\nAs of September 30, 2022 and December 31, 2021, our investment securities had a net unamortized premium balance of $\n1.5\nbillion and $\n1.8\nbillion, respectively.\n10\nThe following tables summarize our investment securities as of September 30, 2022 and December 31, 2021, excluding TBA and forward settling securities, (dollars in millions). Details of our TBA and forward settling securities as of each of the respective dates are included in Note 5.\n\nSeptember 30, 2022 | December 31, 20"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Valid sum (254 + 651 + 901 = 1,806) + hyphenated term GSE-guaranteed."
+    },
+    {
+      "audit_id": "ultramarine_12",
+      "arm": "ultramarine",
+      "dataset_id": 106,
+      "claim_id": "c21",
+      "kind": "extracted",
+      "claim_text": "The pinned excerpts contain no FY2020 balance sheet, debt, or cash flow data, so a quantitative FY2020-vs-FY2025 comparison cannot be performed from the provided materials.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "FY2020-vs-FY2025"
+      ],
+      "derivation_ok": null,
+      "derivation_computed": null,
+      "derivation_detail": null,
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_WING_10-K_2026-02-18_0::c0068",
+          "quote": "A comparison of our results of operations and cash flows for fiscal year 2024 compared to fiscal year 2023 can be found under “Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations” in our Annual Report on Form 10-K for the fiscal year ended December 28, 2024, filed with the SEC on February 19, 2025.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "s under the Securities Act or the Exchange Act, whether made before or after the date hereof and irrespective of any general incorporation language in such filing.\n\nItem 6. | Reserved\n\nNot applicable.\n29\n\nItem 7. | Management’s Discussion and Analysis of Financial Condition and Results of Operations\n\nThis Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”) should be read in conjunction with the accompanying audited consolidated financial statements and notes. Forward-looking statements in this MD&A are not guarantees of future performance and may involve risks and uncertainties that could cause actual results to differ materially from those projected. Refer to “Cautionary Note Regarding Forward-Looking Statements” elsewhere in this report and “Item 1A. Risk Factors” for a discussion of these risks and uncertainties.\nA comparison of our results of operations and cash flows for fiscal year 2024 compared to fiscal year 2023 can be found under “Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations” in our Annual Report on Form 10-K for the fiscal year ended December 28, 2024, filed with the SEC on Februa"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Valid absence/scope claim; denied solely for hyphenated FY2020-vs-FY2025."
+    },
+    {
+      "audit_id": "ultramarine_13",
+      "arm": "ultramarine",
+      "dataset_id": 114,
+      "claim_id": "c5",
+      "kind": "extracted",
+      "claim_text": "The company does not enter into futures contracts or other derivative instruments related to its green coffee purchase commitments, and uses fixed-price and price-to-be-fixed contracts where the 'C' price component may not yet be fixed.",
+      "denial_codes": [
+        "ANCHOR_NOT_FOUND"
+      ],
+      "arith_aware_new_terms": [],
+      "derivation_ok": null,
+      "derivation_computed": null,
+      "derivation_detail": null,
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_BROS_10-Q_2022-08-11_0::c0042",
+          "quote": "The Company enters into fixed-price and price-to-be fixed green coffee purchase commitments. For both fixed-price and price-to-be fixed purchase commitments, the Company expects to take delivery of green coffee and to utilize the coffee in a reasonable period of time in the ordinary course of business. Such contracts are used in the normal purchases of green coffee and not for speculative purposes. The Company does not enter into futures contracts or other derivative instruments related to its green coffee purchase commitments.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "uivalents were excluded from diluted loss per share in the period presented because they were anti-dilutive:\n\nThree Months Ended June 30, 2022 | Six Months Ended June 30, 2022\n\nRestricted stock awards | 2,667 | 2,667\n\nRestricted stock units | 550 | 550\n\nTotal anti-dilutive securities | 3,217 | 3,217\n\nNOTE 16 — Commitments and Contingencies\nPurchase Obligations\nThe Company enters into fixed-price and price-to-be fixed green coffee purchase commitments. For both fixed-price and price-to-be fixed purchase commitments, the Company expects to take delivery of green coffee and to utilize the coffee in a reasonable period of time in the ordinary course of business. Such contracts are used in the normal purchases of green coffee and not for speculative purposes. The Company does not enter into futures contracts or other derivative instruments related to its green coffee purchase commitments.\nGuarantees\nThe Company periodically provides guarantees to franchisees for lease payments. Annually, the Company determines if a liability needs to be recorded related to these guarantees. As of June 30, 2022 and December 31, 2021, the Company had guaranteed approximately $\n1.7\nmillion and $\n1.7\nmillio"
+        },
+        {
+          "chunk_id": "sec_BROS_10-Q_2022-08-11_0::c0096",
+          "quote": "We frequently enter into supply contracts whereby the quality, quantity, delivery period and other negotiated terms are agreed upon, but the date, and therefore price, at which the base “C” coffee commodity price component will be fixed has not yet been established.",
+          "anchor_status": "NOT_FOUND",
+          "chunk_text_preview": "re and bottle these drinks. Sales of Dutch Bros. Blue Rebel accounted for approximately 28% of our systemwide net sales in the six months ended June 30, 2022. Failures by Portland Bottling Co. or any of our other suppliers to meet our standards, provide products in a timely and efficient manner, or comply with applicable laws is beyond our control. Failures by a supplier could have a direct negative impact that would harm our business by reducing our and our franchise partners’ sales, which would reduce income from direct sales and royalties.\nWe have experienced disruptions in our supply chain for certain products including cups, canning supplies, lids, espresso machines and restaurant equipment parts, and certain building materials and supplies. While we have, to this point, been able to find acceptable replacements or substitutes or prepurchase certain materials or items, this may not always be possible, especially if supply chains continue to suffer disruptions for extended periods of time. If we are unable to source critical or proprietary supplies, it will negatively affect or business and profitability. If we are unable to locate sufficient building or construction materials,"
+        }
+      ],
+      "verdict": "true_ungrounded",
+      "notes": "Second quote returned ANCHOR_NOT_FOUND in cited chunk c0096."
+    },
+    {
+      "audit_id": "ultramarine_14",
+      "arm": "ultramarine",
+      "dataset_id": 129,
+      "claim_id": "c3",
+      "kind": "derived",
+      "claim_text": "The divergence between shipment-based and HQ-based international revenue exposure is 33 percentage points.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "HQ-based"
+      ],
+      "derivation_ok": true,
+      "derivation_computed": 33.0,
+      "derivation_detail": "ok",
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_MU_10-K_2021-10-08_0::c0048",
+          "quote": "In 2021, 56% of our revenue was from sales to customers who have headquarters located outside the United States.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": " more of our major customers, such as occurred with our former customer, Huawei Technologies, Co. Ltd. (“Huawei”), or any significant reduction in orders from, or a shift in product mix by, customers could have a material adverse effect on our business, results of operations, or financial condition.\nWe face geopolitical and other risks associated with our international sales and operations that could materially adversely affect our business, results of operations, or financial condition.\nIn 2021, 56% of our revenue was from sales to customers who have headquarters located outside the United States. We ship our products to the locations specified by our customers. Customers with global supply chains and operations may request we deliver products to countries where they own or operate production facilities or to countries where they utilize third-party subcontractors or warehouses. As a result, 89% of our revenue in 2021 was from products shipped to customer locations outside the United States.\nA substantial portion of our operations are conducted in Taiwan, Singapore, Japan, Malaysia, China, and India, and many of our customers, suppliers, and vendors also operate internationally. O"
+        },
+        {
+          "chunk_id": "sec_MU_10-K_2021-10-08_0::c0048",
+          "quote": "As a result, 89% of our revenue in 2021 was from products shipped to customer locations outside the United States.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": " more of our major customers, such as occurred with our former customer, Huawei Technologies, Co. Ltd. (“Huawei”), or any significant reduction in orders from, or a shift in product mix by, customers could have a material adverse effect on our business, results of operations, or financial condition.\nWe face geopolitical and other risks associated with our international sales and operations that could materially adversely affect our business, results of operations, or financial condition.\nIn 2021, 56% of our revenue was from sales to customers who have headquarters located outside the United States. We ship our products to the locations specified by our customers. Customers with global supply chains and operations may request we deliver products to countries where they own or operate production facilities or to countries where they utilize third-party subcontractors or warehouses. As a result, 89% of our revenue in 2021 was from products shipped to customer locations outside the United States.\nA substantial portion of our operations are conducted in Taiwan, Singapore, Japan, Malaysia, China, and India, and many of our customers, suppliers, and vendors also operate internationally. O"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Math valid (89 - 56 = 33); denied solely for HQ-based ('headquarters located outside')."
+    },
+    {
+      "audit_id": "ultramarine_15",
+      "arm": "ultramarine",
+      "dataset_id": 131,
+      "claim_id": "c3",
+      "kind": "extracted",
+      "claim_text": "Unless Zscaler elects to deliver solely shares, it must settle a portion or all of its conversion obligation in cash, which could adversely affect liquidity, and its current intent is to settle the principal amount of the Notes in cash.",
+      "denial_codes": [
+        "UNGROUNDED_TERM"
+      ],
+      "arith_aware_new_terms": [
+        "Unless Zscaler"
+      ],
+      "derivation_ok": null,
+      "derivation_computed": null,
+      "derivation_detail": null,
+      "cited_evidence": [
+        {
+          "chunk_id": "sec_ZS_10-K_2024-09-12_0::c0109",
+          "quote": "we would be required to settle a portion or all of our conversion obligation through the payment of cash, which could adversely affect our liquidity.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": " deliver solely shares of our common stock to settle such conversion (other than paying cash in lieu of delivering any fractional share), we will be required to make cash payments in respect of the 2025 Notes being converted. Our ability to make such payments or to refinance our indebtedness, including the Notes, depends on our future performance, which is subject to economic, financial, competitive and other factors beyond our control. Such payments will reduce the funds available to us for working capital, capital expenditures and other corporate purposes and may limit our ability to obtain additional financing for working capital, capital expenditures, expansion plans and other investments. Our business may not continue to generate cash flow from operations in the future sufficient to service our debt and make necessary capital expenditures. If we are unable to generate such cash flow, we may be required to adopt one or more alternatives, such as selling assets, restructuring debt or obtaining additional equity capital on terms that may be onerous or highly dilutive. If we are unable to engage in any of these activities or engage in these activities on desirable terms, it could "
+        },
+        {
+          "chunk_id": "sec_ZS_10-K_2024-09-12_0::c0221",
+          "quote": "It is our current intent to settle the principal amount of the Notes in cash.",
+          "anchor_status": "EXACT",
+          "chunk_text_preview": "f\n30\nconsecutive trading days ending on and including, the last trading day of the immediately preceding fiscal quarter is greater than or equal to\n130\n% of the conversion price of the Notes on each applicable trading day;\n122\nT\na\nble of Contents\n•\nDuring the\nfive\n-business day period after any\nfive\nconsecutive trading day period (the “measurement period”) in which the trading price per $1,000 principal amount of the Notes for each trading day of the measurement period was less than\n98\n% of the product of the last reported sale price of our common stock and the conversion rate of the Notes on each such trading day;\n•\nIf we call any or all of the Notes for redemption, the Notes called for redemption (or, at our election all Notes) may be submitted for conversion at any time prior to the close of business on the second scheduled trading day immediately preceding the redemption date; or\n•\nupon the occurrence of specified corporate events as set forth within the indenture governing the Notes.\nOn or after April 1, 2025, until the close of business on the second scheduled trading day immediately preceding the maturity date, holders may convert, all or any portion of their Notes at any ti"
+        }
+      ],
+      "verdict": "false_alarm",
+      "notes": "Valid paraphrase; denied solely for Unless Zscaler."
+    }
+  ],
+  "summary": {
+    "total_audited": 30,
+    "true_ungrounded": 7,
+    "false_alarm": 23,
+    "overall_precision": 0.2333,
+    "overall_precision_wilson_95_ci": [
+      0.1179,
+      0.4093
+    ],
+    "overall_false_alarm_rate": 0.7667,
+    "per_arm": {
+      "glm_base": {
+        "true_ungrounded": 0,
+        "false_alarm": 15,
+        "precision": 0.0,
+        "precision_wilson_95_ci": [
+          0.0,
+          0.2039
+        ],
+        "false_alarm_rate": 1.0
+      },
+      "ultramarine": {
+        "true_ungrounded": 7,
+        "false_alarm": 8,
+        "precision": 0.4667,
+        "precision_wilson_95_ci": [
+          0.2481,
+          0.6988
+        ],
+        "false_alarm_rate": 0.5333
+      }
+    },
+    "exploratory_per_arm_fisher_exact_p": 0.0063,
+    "sensitivity_glm_base_07_as_true_ungrounded": {
+      "overall_false_alarm_rate": 0.7333,
+      "glm_base_false_alarm_rate": 0.9333,
+      "fisher_exact_p": 0.0352
+    }
+  }
+}
