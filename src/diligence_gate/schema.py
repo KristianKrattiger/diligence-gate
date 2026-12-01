@@ -157,6 +157,7 @@ class ClaimVerdict(BaseModel):
     derivation_ok: bool | None = None
     derivation_computed: float | None = None
     derivation_detail: str | None = None
+    rescued_by_abs_floor: bool = False
     nli_entailment: float | None = None
     nli_contradiction: float | None = None
     nli_ok: bool | None = None

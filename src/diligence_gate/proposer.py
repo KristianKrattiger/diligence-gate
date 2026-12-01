@@ -17,7 +17,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-from openai import BadRequestError, OpenAI
+from openai import OpenAI
 from pydantic import ValidationError
 
 from .schema import ModelProposalResponse, PinnedChunk
@@ -70,6 +70,28 @@ CRITICAL:
 - For `kind == "derived"`, put each separate calculation as its own entry in `derivations` with a single Python arithmetic expression (`formula`), numeric `operands`, and a single JSON number for `claimed_result` (never a string)."""
 
 
+PREREG_LOCKED_ENDPOINTS: dict[str, dict[str, str]] = {
+    "glm_base": {
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "model_id": "accounts/fireworks/models/glm-5p3-flash",
+    },
+    "ultramarine": {
+        "base_url": "https://api.paperinstruments.com/v1",
+        "model_id": "ultramarine-1-flash",
+    },
+}
+
+PREREG_LOCKED_SAMPLING: dict[str, Any] = {
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 32768,
+    "reasoning_effort": "high",
+    "request_logprobs": True,
+    "top_logprobs": 5,
+    "max_retries": 3,
+}
+
+
 @dataclass(frozen=True)
 class ArmConfig:
     arm_name: str
@@ -78,17 +100,105 @@ class ArmConfig:
     api_key: str
     temperature: float = 0.0
     seed: int = 42
-    max_tokens: int = 8192
-    reasoning_effort: str | None = "max"
+    max_tokens: int = 32768
+    reasoning_effort: str | None = "high"
     request_logprobs: bool = True
     top_logprobs: int = 5
+    max_retries: int = 3
+
+    def public_dict(self) -> dict[str, Any]:
+        """Serializable config view with API key redacted for run manifests."""
+        return {
+            "arm_name": self.arm_name,
+            "model_id": self.model_id,
+            "base_url": self.base_url,
+            "api_key_present": bool(self.api_key),
+            "temperature": self.temperature,
+            "seed": self.seed,
+            "max_tokens": self.max_tokens,
+            "reasoning_effort": self.reasoning_effort,
+            "request_logprobs": self.request_logprobs,
+            "top_logprobs": self.top_logprobs,
+            "max_retries": self.max_retries,
+            "response_format": {"type": "json_object"},
+        }
+
+
+def validate_prereg_config(
+    cfg: ArmConfig,
+    *,
+    top_k: int | None = None,
+    phi_abstain: float | None = None,
+    skip_nli: bool | None = None,
+) -> list[str]:
+    """Validate an ArmConfig (and optional CLI gate params) against PREREG.md §3."""
+    errors: list[str] = []
+    expected_ep = PREREG_LOCKED_ENDPOINTS.get(cfg.arm_name)
+    if expected_ep is None:
+        errors.append(f"Unknown arm '{cfg.arm_name}' not in PREREG_LOCKED_ENDPOINTS.")
+    else:
+        if cfg.base_url.rstrip("/") != expected_ep["base_url"].rstrip("/"):
+            errors.append(
+                f"{cfg.arm_name}: base_url={cfg.base_url!r} != PREREG {expected_ep['base_url']!r}"
+            )
+        if cfg.model_id != expected_ep["model_id"]:
+            errors.append(
+                f"{cfg.arm_name}: model_id={cfg.model_id!r} != PREREG {expected_ep['model_id']!r}"
+            )
+
+    if abs(cfg.temperature - PREREG_LOCKED_SAMPLING["temperature"]) > 1e-9:
+        errors.append(f"{cfg.arm_name}: temperature={cfg.temperature} != PREREG 0.0")
+    if cfg.seed != PREREG_LOCKED_SAMPLING["seed"]:
+        errors.append(f"{cfg.arm_name}: seed={cfg.seed} != PREREG 42")
+    if cfg.max_tokens != PREREG_LOCKED_SAMPLING["max_tokens"]:
+        errors.append(f"{cfg.arm_name}: max_tokens={cfg.max_tokens} != PREREG 32768")
+    if cfg.reasoning_effort != PREREG_LOCKED_SAMPLING["reasoning_effort"]:
+        errors.append(f"{cfg.arm_name}: reasoning_effort={cfg.reasoning_effort!r} != PREREG 'high'")
+    if cfg.request_logprobs is not PREREG_LOCKED_SAMPLING["request_logprobs"]:
+        errors.append(f"{cfg.arm_name}: request_logprobs={cfg.request_logprobs} != PREREG True")
+    if cfg.top_logprobs != PREREG_LOCKED_SAMPLING["top_logprobs"]:
+        errors.append(f"{cfg.arm_name}: top_logprobs={cfg.top_logprobs} != PREREG 5")
+    if cfg.max_retries != PREREG_LOCKED_SAMPLING["max_retries"]:
+        errors.append(f"{cfg.arm_name}: max_retries={cfg.max_retries} != PREREG 3")
+
+    if top_k is not None and top_k != 40:
+        errors.append(f"top_k={top_k} != PREREG 40")
+    if phi_abstain is not None and abs(phi_abstain - 0.50) > 1e-9:
+        errors.append(f"phi_abstain={phi_abstain} != PREREG 0.50")
+    if skip_nli is not None and skip_nli is not True:
+        errors.append(f"skip_nli={skip_nli} != PREREG True (purely deterministic gate locked in §3)")
+    return errors
+
+
+def assert_prereg_config(
+    configs: list[ArmConfig],
+    *,
+    top_k: int | None = None,
+    phi_abstain: float | None = None,
+    skip_nli: bool | None = None,
+) -> None:
+    """Raise ValueError if any resolved config deviates from PREREG.md §3."""
+    all_errors: list[str] = []
+    for i, cfg in enumerate(configs):
+        all_errors.extend(
+            validate_prereg_config(
+                cfg,
+                top_k=top_k if i == 0 else None,
+                phi_abstain=phi_abstain if i == 0 else None,
+                skip_nli=skip_nli if i == 0 else None,
+            )
+        )
+    if all_errors:
+        joined = "\n  - ".join(all_errors)
+        raise ValueError(f"PREREG.md §3 strict config check failed:\n  - {joined}")
 
 
 def arm_from_env(arm_name: str) -> ArmConfig:
     temp = float(os.getenv("INFERENCE_TEMPERATURE", "0.0"))
     seed = int(os.getenv("INFERENCE_SEED", "42"))
-    max_tokens = int(os.getenv("INFERENCE_MAX_TOKENS", "8192"))
-    reasoning = os.getenv("INFERENCE_REASONING_EFFORT", "max") or None
+    max_tokens = int(os.getenv("INFERENCE_MAX_TOKENS", "32768"))
+    reasoning = os.getenv("INFERENCE_REASONING_EFFORT", "high") or None
+    max_retries = int(os.getenv("INFERENCE_MAX_RETRIES", "3"))
 
     if arm_name == "ultramarine":
         api_key = os.getenv("PAPERINSTRUMENTS_API_KEY", "")
@@ -103,6 +213,7 @@ def arm_from_env(arm_name: str) -> ArmConfig:
             seed=seed,
             max_tokens=max_tokens,
             reasoning_effort=reasoning,
+            max_retries=max_retries,
         )
     if arm_name == "glm_base":
         api_key = os.getenv("BASE_MODEL_API_KEY", "")
@@ -110,13 +221,14 @@ def arm_from_env(arm_name: str) -> ArmConfig:
             raise OSError("BASE_MODEL_API_KEY is not set.")
         return ArmConfig(
             arm_name="glm_base",
-            model_id=os.getenv("BASE_MODEL_ID", "z-ai/glm-5.3-flash"),
-            base_url=os.getenv("BASE_MODEL_BASE_URL", "https://openrouter.ai/api/v1"),
+            model_id=os.getenv("BASE_MODEL_ID", "accounts/fireworks/models/glm-5p3-flash"),
+            base_url=os.getenv("BASE_MODEL_BASE_URL", "https://api.fireworks.ai/inference/v1"),
             api_key=api_key,
             temperature=temp,
             seed=seed,
             max_tokens=max_tokens,
             reasoning_effort=reasoning,
+            max_retries=max_retries,
         )
     raise ValueError(f"Unknown arm '{arm_name}'. Expected 'ultramarine' or 'glm_base'.")
 
@@ -156,7 +268,11 @@ class CachedProposerClient:
         self.config = config
         self.cache_dir = cache_dir / config.arm_name
         self.cache_dir.mkdir(parents=True, exist_ok=True)
-        self._client = OpenAI(base_url=config.base_url, api_key=config.api_key)
+        self._client = OpenAI(
+            base_url=config.base_url,
+            api_key=config.api_key,
+            max_retries=config.max_retries,
+        )
 
     def propose(
         self,
@@ -208,15 +324,9 @@ class CachedProposerClient:
             kwargs["extra_body"] = extra_body
 
         t0 = time.monotonic()
-        try:
-            completion = self._client.chat.completions.create(**kwargs)
-        except BadRequestError:
-            # Fallback retry without optional params only if provider returns HTTP 400 rejecting them
-            kwargs.pop("logprobs", None)
-            kwargs.pop("top_logprobs", None)
-            kwargs.pop("extra_body", None)
-            kwargs.pop("response_format", None)
-            completion = self._client.chat.completions.create(**kwargs)
+        # No silent BadRequestError fallback: dropping response_format/logprobs/reasoning_effort
+        # would break cross-arm parity; fail hard so the call is logged and counted against G-API.
+        completion = self._client.chat.completions.create(**kwargs)
         elapsed_ms = int((time.monotonic() - t0) * 1000)
 
         choice = completion.choices[0]
@@ -271,6 +381,17 @@ class CachedProposerClient:
             "raw_content": content,
             "parsed": parsed,
             "parse_error": parse_error,
+            "degraded_request": False,
+            "request_params": {
+                "temperature": self.config.temperature,
+                "seed": self.config.seed,
+                "max_tokens": self.config.max_tokens,
+                "reasoning_effort": self.config.reasoning_effort,
+                "response_format": {"type": "json_object"},
+                "logprobs": self.config.request_logprobs,
+                "top_logprobs": self.config.top_logprobs,
+                "max_retries": self.config.max_retries,
+            },
             "logprobs_present": logprobs_summary is not None,
             "logprobs_summary": logprobs_summary,
             "chunk_ids": [c.chunk_id for c in chunks],

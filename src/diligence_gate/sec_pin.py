@@ -406,7 +406,8 @@ class SecEdgarPinner:
                 score += 20
             scored.append((score, r["filingDate"], r))
 
-        scored.sort(key=lambda x: (-x[0], x[1]), reverse=False)
+        # Higher score first; on ties prefer most recent filingDate descending
+        scored.sort(key=lambda x: (x[0], x[1], x[2].get("accessionNumber", "")), reverse=True)
         chosen: list[dict] = []
         seen_acc: set[str] = set()
         for _, _, r in scored:

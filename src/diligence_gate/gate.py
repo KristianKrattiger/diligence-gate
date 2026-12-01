@@ -181,7 +181,7 @@ def ungrounded_terms(
             # Allow exact, sign-flipped, percent/bps (100x / 10000x), and million<->billion (1000x) scaling
             for scale in (1.0, 100.0, 10000.0, 0.001, 1000.0):
                 target = abs(ex) * scale
-                tol = max(0.02 * max(target, 1.0), 0.1)
+                tol = max(0.02 * target, 0.01)
                 if abs(abs(v) - target) <= tol:
                     return True
         return False
@@ -278,7 +278,7 @@ def verify_derivation(derivation: Derivation, evidence_text: str) -> tuple[bool,
         # Match raw value, absolute value, or unit-scaled (millions <-> billions: 1000x)
         candidates = {abs(val), abs(val) * 1000.0, abs(val) / 1000.0, abs(val) * 100.0}
         matched = any(
-            any(abs(p - c) <= max(0.01 * max(c, 1.0), 0.05) for c in candidates)
+            any(abs(p - c) <= max(0.01 * c, 0.01) for c in candidates)
             for p in pool_numbers
         )
         if not matched:
@@ -292,20 +292,29 @@ def verify_derivation(derivation: Derivation, evidence_text: str) -> tuple[bool,
     claimed = derivation.claimed_result
     unit_low = (derivation.unit or "").lower()
     is_pct_or_bp = any(tok in unit_low for tok in ("%", "pct", "percent", "bp", "basis"))
-    tol = max(0.02 * max(abs(computed), 1.0), 0.05)
-    tol_100 = max(0.02 * max(abs(computed) * 100.0, 1.0), 0.1)
-    # Allow exact, sign-flipped, or 100x percent/bps scaling (e.g. computed 0.1337 vs claimed 13.37%)
-    value_matches = (
-        abs(computed - claimed) <= tol
-        or abs(abs(computed) - abs(claimed)) <= tol
-        or (is_pct_or_bp and abs(abs(computed) * 100.0 - abs(claimed)) <= tol_100)
-        or (abs(computed) <= 2.0 and abs(abs(computed) * 100.0 - abs(claimed)) <= tol_100)
-    )
+    rel_tol = max(0.02 * abs(computed), 1e-9)
+    rel_tol_100 = max(0.02 * abs(computed) * 100.0, 1e-9)
+    tol = max(rel_tol, 0.01)
+    tol_100 = max(rel_tol_100, 0.05)
+
+    def _matches(t: float, t100: float) -> bool:
+        return (
+            abs(computed - claimed) <= t
+            or abs(abs(computed) - abs(claimed)) <= t
+            or (is_pct_or_bp and abs(abs(computed) * 100.0 - abs(claimed)) <= t100)
+            or (abs(computed) <= 2.0 and abs(abs(computed) * 100.0 - abs(claimed)) <= t100)
+        )
+
+    matches_rel = _matches(rel_tol, rel_tol_100)
+    value_matches = matches_rel or _matches(tol, tol_100)
+    rescued_by_abs_floor = (not matches_rel) and value_matches
 
     if missing_ops:
         return False, computed, f"ungrounded_operands: {', '.join(missing_ops)}"
     if not value_matches:
         return False, computed, f"computed={computed:.6g} != claimed={claimed:.6g}"
+    if rescued_by_abs_floor:
+        return True, computed, "ok (rescued_by_abs_floor)"
     return True, computed, "ok"
 
 
@@ -400,38 +409,50 @@ def verify_response(
         deriv_ok: bool | None = None
         deriv_computed: float | None = None
         deriv_detail: str | None = None
+        rescued_by_abs_floor = False
         exempt_nums: set[float] = set()
         derivs = claim.all_derivations
-        if claim.kind == "derived" and derivs and cited_chunks:
-            all_ok = True
-            details: list[str] = []
-            for d_item in derivs:
-                ok_i, comp_i, det_i = verify_derivation(d_item, evidence_text)
-                details.append(det_i)
-                if ok_i and comp_i is not None:
-                    deriv_computed = comp_i
-                    exempt_nums.add(d_item.claimed_result)
-                    exempt_nums.add(comp_i)
-                    # Also exempt deterministic delta/sum/ratio/multiple/pct-change/months from the exact same verified operands
-                    op_vals = list(d_item.operands.values())
-                    if len(op_vals) == 2:
-                        v0, v1 = op_vals
-                        exempt_nums.add(abs(v0 - v1))
-                        exempt_nums.add(abs(v0 + v1))
-                        for num, den in ((v0 - v1, v1), (v1 - v0, v0)):
-                            if abs(den) > 1e-12:
-                                exempt_nums.add(abs(num / den) * 100.0)
-                        for num, den in ((v0, v1), (v1, v0)):
-                            if abs(den) > 1e-12:
-                                exempt_nums.add(abs(num / den))
-                    if d_item.unit and "year" in d_item.unit.lower():
-                        exempt_nums.add(abs(comp_i) * 12.0)
-                else:
-                    all_ok = False
-            deriv_ok = all_ok
-            deriv_detail = "; ".join(details)
-            if not all_ok:
+        if claim.kind == "derived":
+            if not derivs:
+                deriv_ok = False
+                deriv_detail = "missing_derivation"
                 codes.append(DenialCode.ARITHMETIC_MISMATCH)
+            elif not cited_chunks:
+                deriv_ok = False
+                deriv_detail = "no_evidence"
+                codes.append(DenialCode.ARITHMETIC_MISMATCH)
+            else:
+                all_ok = True
+                details: list[str] = []
+                for d_item in derivs:
+                    ok_i, comp_i, det_i = verify_derivation(d_item, evidence_text)
+                    details.append(det_i)
+                    if "rescued_by_abs_floor" in det_i:
+                        rescued_by_abs_floor = True
+                    if ok_i and comp_i is not None:
+                        deriv_computed = comp_i
+                        exempt_nums.add(d_item.claimed_result)
+                        exempt_nums.add(comp_i)
+                        # Also exempt deterministic delta/sum/ratio/multiple/pct-change/months from the exact same verified operands
+                        op_vals = list(d_item.operands.values())
+                        if len(op_vals) == 2:
+                            v0, v1 = op_vals
+                            exempt_nums.add(abs(v0 - v1))
+                            exempt_nums.add(abs(v0 + v1))
+                            for num, den in ((v0 - v1, v1), (v1 - v0, v0)):
+                                if abs(den) > 1e-12:
+                                    exempt_nums.add(abs(num / den) * 100.0)
+                            for num, den in ((v0, v1), (v1, v0)):
+                                if abs(den) > 1e-12:
+                                    exempt_nums.add(abs(num / den))
+                        if d_item.unit and "year" in d_item.unit.lower():
+                            exempt_nums.add(abs(comp_i) * 12.0)
+                    else:
+                        all_ok = False
+                deriv_ok = all_ok
+                deriv_detail = "; ".join(details)
+                if not all_ok:
+                    codes.append(DenialCode.ARITHMETIC_MISMATCH)
 
         arith_missing = (
             ungrounded_terms(
@@ -486,6 +507,7 @@ def verify_response(
                 derivation_ok=deriv_ok,
                 derivation_computed=deriv_computed,
                 derivation_detail=deriv_detail,
+                rescued_by_abs_floor=rescued_by_abs_floor,
                 nli_entailment=nli_ent,
                 nli_contradiction=nli_con,
                 nli_ok=nli_ok,
@@ -509,10 +531,8 @@ def verify_response(
         )
     else:
         admitted_lines = [v.text for v in verdicts if v.arith_aware_admitted]
+        # Exclude unverified response.assumptions so ungrounded text cannot bypass the deterministic gate
         gated_answer = " ".join(admitted_lines)
-        if response.assumptions:
-            assump_block = " ".join(response.assumptions)
-            gated_answer = f"{gated_answer}\n\nExplicit Assumptions & Data Gaps: {assump_block}"
 
     return GateReport(
         dataset_id=dataset_id,
