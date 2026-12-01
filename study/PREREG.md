@@ -1,7 +1,7 @@
 # PREREG: Does Non-Verifiable Rubric RL (`Ultramarine-1-Flash`) Improve Analytical Quality Without Eroding Deterministic Source Grounding Relative to Base `GLM-5.3-Flash`? (`diligence-gate`)
 
-**STATUS:** `DRAFT — READY FOR STAGE 2 REGISTRATION COMMIT (Monday)`  
-This registration becomes **binding** from the commit that sets `STATUS: REGISTERED` and records the Monday 3-task `G-API` smoke pass (`study: PREREG registration`). That commit's SHA-1 hash and timestamp are the registration; the held-out test split (`data/splits/test.jsonl`) is drawn deterministically from its first 16 hex digits via `scripts/draw_test_split.py`. **Zero test tasks have been pinned, inspected, or sent to any model prior to registration.**
+**STATUS:** `REGISTERED (2026-11-30)`  
+This registration is **binding** from the commit `study: PREREG registration` (which locks this file and records the 6-task Monday `G-API` smoke pass below). That commit's SHA-1 hash and timestamp are the registration; the held-out test split (`data/splits/test.jsonl`) is drawn deterministically from its first 16 hex digits via `scripts/draw_test_split.py`. **Zero test tasks have been pinned, inspected, or sent to any model prior to registration.**
 
 > **How to read this document:**
 > - **Confirmatory** = fixed here before any test task is drawn or called; decides the study verdict.
@@ -33,10 +33,13 @@ All Stage 1 development and gate calibration used a frozen 15-task dev split (`d
   - *G-API parse failures (3/30 calls):* Multi-metric comparative derivations caused string `claimed_result` (Task 105) and malformed JSON (Tasks 87, 94). Fixed via `response_format={"type": "json_object"}` and `derivations: list[Derivation]` schema/prompt contract.
   - *G-Cal false alarms:* Period shorthand (`9M`, `YE2019`, `H2`), `"percent"` unit scaling, million↔billion scaling, `a - b` numerator alongside `(a - b) / b`, and SEC `"we"`/`"the Company"` issuer-alias provenance were fixed and verified offline (`$0` replay on dev cache), lifting arithmetic-aware survival from `51.0% → 67.3%` (`glm_base`) and `51.9% → 69.9%` (`ultramarine`), and cutting abstentions to `4/14` and `3/13`.
 
-### Monday Pre-Registration Gate (Must Pass Before Committing `STATUS: REGISTERED`)
-Before drawing `data/splits/test.jsonl`, run the updated `proposer.py` on the **3 previously failed dev tasks** (`105`, `87`, `94`) plus a 3-task sanity replay (`1`, `25`, `49`) on dev:
-- **Pass bar:** `6/6` parse cleanly (`G-API >= 95%` projected across both arms) with no regression in `EXACT` quote rate or calibrated survival.
-- **If fail:** Fix prompt/schema on dev before registering; do not touch `pool_remaining.jsonl`.
+### Monday Pre-Registration Gate (`PASSED — 2026-11-30`, Run `stage1_gapi_smoke6`)
+Before drawing `data/splits/test.jsonl`, the updated `proposer.py` (`response_format={"type": "json_object"}` + `derivations[]`) was run on the **3 previously failed dev tasks** (`87`, `94`, `105`) plus 3 sanity dev tasks (`1`, `25`, `49`):
+- **Pass bar:** `6/6` parse cleanly on both arms (`G-API >= 95%` projected) with no regression in `EXACT` quote rate or calibrated survival.
+- **Measured result (`PASSED`):**
+  - `glm_base` (Fireworks FP8): **`6/6` (`100%`)** parsed cleanly, `6/6` `logprobs` + `reasoning_tokens` (`2,216` mean), **`132/135` (`97.8%`)** `EXACT` quotes, `66.7%` strict / **`85.5%`** arithmetic-aware survival, **`0/6` (`0.0%`)** abstained.
+  - `ultramarine` (Paper Instruments FP8): **`6/6` (`100%`)** parsed cleanly, `6/6` `logprobs` + `reasoning_tokens` (`2,510` mean), **`157/160` (`98.1%`)** `EXACT` quotes, `57.8%` strict / **`77.8%`** arithmetic-aware survival, **`1/6` (`16.7%`)** abstained (Task 87).
+  - Both providers accepted `response_format={"type": "json_object"}` alongside `logprobs=True, top_logprobs=5` and `reasoning_effort="high"` with zero HTTP-400 fallbacks. `pool_remaining.jsonl` remained untouched.
 
 ---
 
@@ -53,7 +56,7 @@ All three primary hypotheses are **family-wise error controlled via Holm-Bonferr
   Mean task-level `analytical-reasoning` rubric section score is higher for `ultramarine` than `glm_base` (testing the `+5.4 pp` Stage 1 dev signal).  
   *Test:* Paired sign-flip permutation test (10,000 resamples, one-sided `B > A`) + paired bootstrap 95% CI.
 - **H3 (Deterministic Grounding Survival Delta — Two-Sided, `B != A`):**  
-  Mean task-level arithmetic-aware deterministic gate survival rate (`arith_aware_survival_rate`: byte-offset `EXACT` quote anchor + verbatim name/number + safe AST arithmetic check [+ frozen DeBERTa-v3 NLI if enabled in §3]) differs between `ultramarine` and `glm_base`.  
+  Mean task-level arithmetic-aware deterministic gate survival rate (`arith_aware_survival_rate`: byte-offset `EXACT` quote anchor + verbatim name/number + safe AST arithmetic check; purely deterministic `skip_nli=True` locked in §3) differs between `ultramarine` and `glm_base`.  
   *Test:* Paired sign-flip permutation test (10,000 resamples, two-sided) + paired bootstrap 95% CI.  
   *Directional interpretation (registered):*
   - Significant `B > A`: non-verifiable rubric RL improves strict source grounding alongside synthesis.
@@ -87,7 +90,7 @@ All three primary hypotheses are **family-wise error controlled via Holm-Bonferr
 | **Arm B (`ultramarine`)** | Paper Instruments (`https://api.paperinstruments.com/v1`), `ultramarine-1-flash` (native FP8) |
 | **Sampling** | `temperature = 0.0`, `seed = 42`, `max_tokens = 32768`, `reasoning_effort = "high"`, `response_format = {"type": "json_object"}`, `logprobs = True`, `top_logprobs = 5` |
 | **Retrieval** | Deterministic BM25 (`sec_pin.py::retrieve_top_chunks`), `top_k = 40`, `pin_first_per_doc = True` |
-| **Deterministic Gate** | `gate.py::verify_response` (`phi_abstain = 0.50`, `issuer_aliases` from `manifest.json`, calibrated `OPENERS`/`FIN_VOCAB`/`PERIOD_SHORTHAND_RE`, multi-derivation `derivations[]`). **Owner choice before Monday commit:** `[ ] skip_nli=True (purely deterministic)` vs. `[ ] DeBERTa-v3 NLI (tau=0.50)` — lock one checkbox in the registration commit. |
+| **Deterministic Gate** | `gate.py::verify_response` (`phi_abstain = 0.50`, `issuer_aliases` from `manifest.json`, calibrated `OPENERS`/`FIN_VOCAB`/`PERIOD_SHORTHAND_RE`, multi-derivation `derivations[]`). **Locked choice:** `[x] skip_nli=True (purely deterministic)` (`[ ] DeBERTa-v3 NLI (tau=0.50)` deferred to §6 Phase 4c exploratory sensitivity analysis on cached outputs if warranted). |
 | **Rubric Judge** | Google AI Studio `gemini-3.8-flash`, `temperature = 0.0`, structured binary `MET`/`UNMET` schema (`judge.py`) |
 | **Replay Cache** | All proposer & judge responses cached by SHA-256 request key under `data/cache/` |
 | **Retry Policy** | Transient network/5xx errors retry up to 3×; JSON/schema parse failures are **not** silently retried or repaired—they are logged and counted against `G-API`. |
@@ -125,6 +128,7 @@ Reported in `study/analysis/report.txt` alongside confirmatory verdicts:
 Only executed **after** Stage 3 confirmatory analysis is frozen and committed:
 - **Phase 4a (Static LoRA Forensics — $0 GPU):** Accept Hugging Face auto-gate on `paperinstruments/Ultramarine-1-Flash-LoRA` (10.15 GB), inspect `adapter_config.json` and `adapter_model.safetensors` on CPU to quantify where non-verifiable RL moved weights across attention vs. MoE routers/experts, contextualizing the behavioral H1–H3 results.
 - **Phase 4b (`assay/openai` Relation-Check Side Study):** Implement an OpenAI-compatible `ProposalClient` + `MeasureVerifier` in sibling repo [`C:\Users\krist\Projects\assay`](file:///C:/Users/krist/Projects/assay) and re-run the existing 36-row hand-labelled relation benchmark (`#receipts-relation-check`, where `claude-opus-5` scored 30/30 negatives, 2/5 positives against a bar of 4) on `GLM-5.3-Flash` vs. `Ultramarine-1-Flash`.
+- **Phase 4c (Exploratory DeBERTa-v3 NLI Sensitivity Check — $0 API):** If Stage 3 reveals a grounding pattern where semantic entailment/contradiction beyond verbatim anchoring and safe AST arithmetic warrants testing, install `torch`/`transformers` and replay `cross-encoder/nli-deberta-v3-base` (`tau = 0.50`) offline on the frozen Stage 3 replay cache (reported strictly under the exploratory label).
 
 ---
 
@@ -136,3 +140,13 @@ Only executed **after** Stage 3 confirmatory analysis is frozen and committed:
 | **H1 or H2 pass + H3 significant `B < A` + all guardrails pass** | **Faithfulness-vs-Synthesis Tradeoff:** Rubric RL improves analytical synthesis while increasing ungrounded/unverifiable claims—directly validating the need for deterministic admission gates in front of RL-tuned models. |
 | **H1 & H2 null + H3 null (narrow CIs) + all guardrails pass** | **Clean Null (Harness Attribution):** Paper Instruments' reported DiligenceBench gain does not appear under fixed pinned context, pointing to agent-harness/search behavior rather than single-pass grounded synthesis. |
 | **Any guardrail (`G-API`, `G1`, `G2`) fails** | **Guardrail Failed — Gain Not Clean:** Reported transparently with failure diagnosis; no confirmatory promotion claim made. |
+
+---
+
+## 8. Scope Limits, Residual Confounds, & "Does Not Show"
+
+To keep every claim aligned with strict *"Shows / Does not show"* reporting:
+
+1. **Serving-stack residual confound:** Confirmatory arms isolate **`Ultramarine-1-Flash` weights + Paper Instruments' serving stack** (`api.paperinstruments.com`) relative to **base `GLM-5.3-Flash` on Fireworks** (`api.fireworks.ai`) over identical pinned excerpts. Although both serve native FP8 with matched `temperature`, `seed`, `max_tokens`, `reasoning_effort`, and `response_format`, subtle provider differences in chat template, reasoning-effort calibration, or sampler kernels cannot be ruled out without running both checkpoints on an identical inference engine.
+2. **Single-pass vs. agentic regime:** Fixing shared BM25 excerpts (`top_k = 40`) isolates single-pass grounded synthesis over identical filings, **not** multi-turn agentic search/tool trajectories (`Feather` harness). A null on H1/H2 therefore points to harness/retrieval attribution rather than disproving Paper Instruments' published agent benchmark scores.
+3. **Deterministic gate limits ("Does not show"):** Passing byte-offset `EXACT` quote anchoring, verbatim name/number matching, and safe AST arithmetic proves provenance to cited text, **not** that a quote is a fair reading in context, **not** that material disclosures outside BM25 `top_k = 40` (~23% of dev rubric numbers) were captured, and **not** that qualitative analytical judgment is sound.
